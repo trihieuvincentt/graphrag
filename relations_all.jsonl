@@ -1,0 +1,745 @@
+{"source": "p_khuc_thua_du", "type": "FATHER_OF", "target": "p_khuc_hao", "year": 907, "year_to": null, "evidence_chunk_ids": ["c1-012"], "relation_id": "r_001"}
+{"source": "p_khuc_hao", "type": "FATHER_OF", "target": "p_khuc_thua_my", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-016"], "relation_id": "r_002"}
+{"source": "p_khuc_thua_du", "type": "SUCCEEDED_BY", "target": "p_khuc_hao", "year": 907, "year_to": null, "evidence_chunk_ids": ["c1-012"], "relation_id": "r_003"}
+{"source": "p_khuc_hao", "type": "SUCCEEDED_BY", "target": "p_khuc_thua_my", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-017"], "relation_id": "r_004"}
+{"source": "p_khuc_thua_du", "type": "MEMBER_OF", "target": "g_ho_khuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-011"], "relation_id": "r_005"}
+{"source": "p_khuc_hao", "type": "MEMBER_OF", "target": "g_ho_khuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-012"], "relation_id": "r_006"}
+{"source": "p_khuc_thua_my", "type": "MEMBER_OF", "target": "g_ho_khuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-018"], "relation_id": "r_007"}
+{"source": "p_khuc_thua_du", "type": "BASED_AT", "target": "pl_hong_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-011"], "relation_id": "r_008"}
+{"source": "p_khuc_thua_du", "type": "SEIZED", "target": "pl_dai_la", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-011"], "relation_id": "r_009"}
+{"source": "p_khuc_thua_du", "type": "LED", "target": "e_khuc_gianh_tu_chu_905", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-011"], "relation_id": "r_010"}
+{"source": "e_khuc_gianh_tu_chu_905", "type": "HAPPENED_AT", "target": "pl_dai_la", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-011"], "relation_id": "r_011"}
+{"source": "p_khuc_thua_du", "type": "HELD_OFFICE", "target": "a_tinh_hai_quan", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-011"], "office": "Tĩnh Hải quân Tiết độ sứ", "relation_id": "r_012"}
+{"source": "g_nha_duong", "type": "APPOINTED", "target": "p_khuc_thua_du", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-011"], "note": "công nhận chức Tiết độ sứ; đầu 906 phong thêm Đồng bình chương sự", "relation_id": "r_013"}
+{"source": "p_khuc_hao", "type": "HELD_OFFICE", "target": "a_tinh_hai_quan", "year": 907, "year_to": null, "evidence_chunk_ids": ["c1-012"], "office": "Tĩnh Hải Tiết độ sứ", "relation_id": "r_014"}
+{"source": "g_hau_luong", "type": "APPOINTED", "target": "p_khuc_hao", "year": 907, "year_to": null, "evidence_chunk_ids": ["c1-012"], "office": "Tĩnh Hải Tiết độ sứ", "note": "Hậu Lương buộc phải công nhận", "relation_id": "r_015"}
+{"source": "g_hau_luong", "type": "APPOINTED", "target": "p_khuc_thua_my", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-017"], "office": "Tiết độ sứ Giao Châu", "relation_id": "r_016"}
+{"source": "p_khuc_hao", "type": "LED", "target": "e_khuc_hao_cai_cach", "year": 907, "year_to": null, "evidence_chunk_ids": ["c1-013", "c1-014"], "relation_id": "r_017"}
+{"source": "p_khuc_thua_my", "type": "VISITED", "target": "pl_quang_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-016"], "note": "được Khúc Hạo sai sang làm Khuyến Hảo sứ để dò xét hư thực", "relation_id": "r_018"}
+{"source": "c_cat_cu", "type": "CONTRIBUTED_TO", "target": "c_duong_suy_yeu", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-002", "c1-010"], "relation_id": "r_019"}
+{"source": "c_hoan_quan", "type": "CONTRIBUTED_TO", "target": "c_duong_suy_yeu", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-010"], "relation_id": "r_020"}
+{"source": "e_nong_dan_860", "type": "CONTRIBUTED_TO", "target": "c_duong_suy_yeu", "year": 860, "year_to": null, "evidence_chunk_ids": ["c1-002", "c1-010"], "relation_id": "r_021"}
+{"source": "e_hoang_sao", "type": "CONTRIBUTED_TO", "target": "c_duong_suy_yeu", "year": 875, "year_to": null, "evidence_chunk_ids": ["c1-010"], "relation_id": "r_022"}
+{"source": "c_chia_cat_tieu_quoc", "type": "CONTRIBUTED_TO", "target": "c_duong_suy_yeu", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-002"], "relation_id": "r_023"}
+{"source": "p_hoang_sao", "type": "LED", "target": "e_hoang_sao", "year": 875, "year_to": null, "evidence_chunk_ids": ["c1-010"], "relation_id": "r_024"}
+{"source": "c_duong_suy_yeu", "type": "LED_TO", "target": "c_duong_bat_luc_an_nam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-002", "c1-003", "c1-004"], "relation_id": "r_025"}
+{"source": "c_duong_suy_yeu", "type": "MANIFESTED_IN", "target": "c_bo_may_do_ho_bat_tai", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-010"], "relation_id": "r_026"}
+{"source": "c_duong_suy_yeu", "type": "ENABLED", "target": "e_khuc_gianh_tu_chu_905", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-002", "c1-010"], "note": "tạo điều kiện khách quan thuận lợi cho đấu tranh giành độc lập", "relation_id": "r_027"}
+{"source": "p_chu_toan_trung", "type": "PARTICIPATED_IN", "target": "e_hoang_sao", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-009", "c1-012"], "role": "tướng khởi nghĩa, sau đầu hàng nhà Đường", "relation_id": "r_028"}
+{"source": "p_chu_toan_trung", "type": "FOUNDED", "target": "g_hau_luong", "year": 907, "year_to": null, "evidence_chunk_ids": ["c1-012"], "note": "cướp ngôi nhà Đường", "relation_id": "r_029"}
+{"source": "g_hau_luong", "type": "PART_OF", "target": "g_ngu_dai", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-012", "c1-015"], "relation_id": "r_030"}
+{"source": "g_nam_han", "type": "PART_OF", "target": "g_ngu_dai", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-015"], "relation_id": "r_031"}
+{"source": "g_cha_va", "type": "INVADED", "target": "pl_an_nam", "year": 767, "year_to": 866, "evidence_chunk_ids": ["c1-002", "c1-005"], "note": "cướp phá, chiếm đóng khoảng gần một thế kỷ", "relation_id": "r_032"}
+{"source": "g_chiem_thanh", "type": "INVADED", "target": "pl_an_nam", "year": 767, "year_to": 866, "evidence_chunk_ids": ["c1-002", "c1-005"], "relation_id": "r_033"}
+{"source": "g_nam_chieu", "type": "INVADED", "target": "pl_an_nam", "year": 862, "year_to": null, "evidence_chunk_ids": ["c1-002", "c1-003"], "note": "các đợt 832, 846, 858, 862", "relation_id": "r_034"}
+{"source": "g_nam_chieu", "type": "RULED", "target": "pl_an_nam", "year": 862, "year_to": 865, "evidence_chunk_ids": ["c1-002", "c1-003"], "relation_id": "r_035"}
+{"source": "g_nam_chieu", "type": "CAPTURED", "target": "pl_dai_la", "year": 863, "year_to": null, "evidence_chunk_ids": ["c1-003"], "relation_id": "r_036"}
+{"source": "g_nam_chieu", "type": "HAS_CAPITAL", "target": "pl_dai_hoa", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-003"], "relation_id": "r_037"}
+{"source": "p_duong_tu_tan", "type": "MEMBER_OF", "target": "g_nam_chieu", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-004"], "relation_id": "r_038"}
+{"source": "p_thai_tap", "type": "DEFENDED", "target": "pl_dai_la", "year": 863, "year_to": null, "evidence_chunk_ids": ["c1-003"], "outcome": "thành bị phá, Thái Tập chết đuối", "relation_id": "r_039"}
+{"source": "p_phan_suoc", "type": "SERVED_UNDER", "target": "p_thai_tap", "year": 863, "year_to": null, "evidence_chunk_ids": ["c1-006"], "relation_id": "r_040"}
+{"source": "p_cao_bien", "type": "DEFEATED", "target": "g_nam_chieu", "year": 865, "year_to": null, "evidence_chunk_ids": ["c1-004"], "relation_id": "r_041"}
+{"source": "p_cao_bien", "type": "REBUILT", "target": "pl_dai_la", "year": 866, "year_to": null, "evidence_chunk_ids": ["c1-005", "c2-001", "c4-008"], "relation_id": "r_042"}
+{"source": "p_cao_bien", "type": "HELD_OFFICE", "target": "a_tinh_hai_quan", "year": 866, "year_to": 874, "evidence_chunk_ids": ["c1-005", "c1-008"], "office": "Tĩnh Hải quân Tiết độ sứ", "relation_id": "r_043"}
+{"source": "a_an_nam_do_ho_phu", "type": "RENAMED_TO", "target": "a_tinh_hai_quan", "year": 866, "year_to": null, "evidence_chunk_ids": ["c1-005"], "relation_id": "r_044"}
+{"source": "g_nha_duong", "type": "APPOINTED", "target": "p_truong_nhan", "year": 864, "year_to": null, "evidence_chunk_ids": ["c1-004"], "office": "coi việc An Nam", "relation_id": "r_045"}
+{"source": "g_nha_duong", "type": "APPOINTED", "target": "p_cao_bien", "year": 864, "year_to": null, "evidence_chunk_ids": ["c1-004"], "office": "An Nam Đô hộ tổng quản kinh lược Chiêu thảo sứ", "relation_id": "r_046"}
+{"source": "p_duong_y_tong", "type": "APPOINTED", "target": "p_cao_bien", "year": 866, "year_to": null, "evidence_chunk_ids": ["c1-005"], "office": "Tĩnh Hải quân Tiết độ sứ", "relation_id": "r_047"}
+{"source": "p_duong_hy_tong", "type": "APPOINTED", "target": "p_tang_con", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-008"], "office": "Tiết độ sứ", "relation_id": "r_048"}
+{"source": "g_nha_duong", "type": "APPOINTED", "target": "p_chu_toan_duc", "year": 892, "year_to": null, "evidence_chunk_ids": ["c1-009"], "office": "Tiết độ sứ; Đồng bình chương sự", "relation_id": "r_049"}
+{"source": "p_duong_ai_de", "type": "APPOINTED", "target": "p_doc_co_ton", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-009"], "office": "Tĩnh Hải quân Tiết độ sứ", "relation_id": "r_050"}
+{"source": "p_truong_nhan", "type": "SUCCEEDED_BY", "target": "p_cao_bien", "year": 864, "year_to": null, "evidence_chunk_ids": ["c1-004"], "relation_id": "r_051"}
+{"source": "p_cao_bien", "type": "SUCCEEDED_BY", "target": "p_cao_tam", "year": 875, "year_to": null, "evidence_chunk_ids": ["c1-008"], "relation_id": "r_052"}
+{"source": "p_cao_tam", "type": "SUCCEEDED_BY", "target": "p_tang_con", "year": 878, "year_to": null, "evidence_chunk_ids": ["c1-008"], "relation_id": "r_053"}
+{"source": "p_tang_con", "type": "SUCCEEDED_BY", "target": "p_chu_toan_duc", "year": 892, "year_to": null, "evidence_chunk_ids": ["c1-009"], "relation_id": "r_054"}
+{"source": "p_chu_toan_duc", "type": "SUCCEEDED_BY", "target": "p_doc_co_ton", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-009"], "relation_id": "r_055"}
+{"source": "p_cao_bien", "type": "RECOMMENDED", "target": "p_cao_tam", "year": 874, "year_to": null, "evidence_chunk_ids": ["c1-008"], "relation_id": "r_056"}
+{"source": "p_cao_tam", "type": "RELATIVE_OF", "target": "p_cao_bien", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-008"], "note": "cháu họ", "relation_id": "r_057"}
+{"source": "p_tang_con", "type": "SERVED_UNDER", "target": "p_cao_bien", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-008"], "relation_id": "r_058"}
+{"source": "p_chu_toan_duc", "type": "SERVED_UNDER", "target": "p_cao_bien", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-009"], "relation_id": "r_059"}
+{"source": "p_chu_toan_duc", "type": "SIBLING_OF", "target": "p_chu_toan_trung", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-009"], "note": "Chu Toàn Dục là anh", "relation_id": "r_060"}
+{"source": "p_chu_toan_trung", "type": "REQUESTED_DISMISSAL_OF", "target": "p_chu_toan_duc", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-009"], "relation_id": "r_061"}
+{"source": "p_doc_co_ton", "type": "EXILED_TO", "target": "pl_hai_nam", "year": 905, "year_to": null, "evidence_chunk_ids": ["c1-009"], "relation_id": "r_062"}
+{"source": "g_nam_chieu", "type": "INVADED", "target": "pl_an_nam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-008"], "note": "thời Tăng Cổn; Tăng Cổn phải chạy sang Ung, Quảng", "relation_id": "r_063"}
+{"source": "p_tang_con", "type": "FLED_TO", "target": "pl_ung_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-008"], "relation_id": "r_064"}
+{"source": "p_tang_con", "type": "AUTHOR_OF", "target": "s_giao_chau_ky", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-008"], "relation_id": "r_065"}
+{"source": "p_luu_an", "type": "SUCCEEDED_BY", "target": "p_luu_nghiem", "year": 911, "year_to": null, "evidence_chunk_ids": ["c1-015"], "relation_id": "r_066"}
+{"source": "p_luu_nghiem", "type": "SIBLING_OF", "target": "p_luu_an", "year": 911, "year_to": null, "evidence_chunk_ids": ["c1-015"], "note": "em của Lưu Ân", "relation_id": "r_067"}
+{"source": "g_hau_luong", "type": "APPOINTED", "target": "p_luu_an", "year": 906, "year_to": null, "evidence_chunk_ids": ["c1-015"], "office": "Tiết độ sứ Quảng Châu kiêm Tĩnh Hải quân Tiết độ sứ An Nam đô hộ phủ", "relation_id": "r_068"}
+{"source": "p_luu_nghiem", "type": "FOUNDED", "target": "g_nam_han", "year": 917, "year_to": null, "evidence_chunk_ids": ["c1-015"], "note": "xưng Hoàng đế, niên hiệu Càn Hanh", "relation_id": "r_069"}
+{"source": "p_luu_nghiem", "type": "FATHER_OF", "target": "p_hoang_thao", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-038", "c1-040"], "relation_id": "r_070"}
+{"source": "g_nam_han", "type": "INVADED", "target": "pl_giao_chau", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-016", "c1-017"], "relation_id": "r_071"}
+{"source": "g_nam_han", "type": "DEFEATED", "target": "g_ho_khuc", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-017", "c1-018"], "relation_id": "r_072"}
+{"source": "p_luong_khac_trinh", "type": "LED", "target": "e_nam_han_xam_luoc_930", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-017"], "role": "tướng tiên phong", "relation_id": "r_073"}
+{"source": "p_ly_thu_dung", "type": "PARTICIPATED_IN", "target": "e_nam_han_xam_luoc_930", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-017"], "role": "tướng tiên phong", "relation_id": "r_074"}
+{"source": "p_luong_khac_trinh", "type": "CAPTURED", "target": "p_khuc_thua_my", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-017", "c1-018"], "note": "đưa về Quảng Châu; Việt sử tiêu án chép tên Lý Khắc Chính", "relation_id": "r_075"}
+{"source": "p_luong_khac_trinh", "type": "ATTACKED", "target": "g_chiem_thanh", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-018"], "relation_id": "r_076"}
+{"source": "p_luong_khac_trinh", "type": "GARRISONED", "target": "pl_dai_la", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-018"], "relation_id": "r_077"}
+{"source": "p_ly_tien", "type": "GARRISONED", "target": "pl_dai_la", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-018"], "relation_id": "r_078"}
+{"source": "e_nam_han_xam_luoc_930", "type": "HAPPENED_AT", "target": "pl_giao_chau", "year": 930, "year_to": null, "evidence_chunk_ids": ["c1-017"], "relation_id": "r_079"}
+{"source": "e_nam_han_xam_luoc_930", "type": "LED_TO", "target": "e_tran_dai_la_931", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-020", "c1-021"], "note": "Dương Đình Nghệ chuẩn bị báo thù cho họ Khúc", "relation_id": "r_080"}
+{"source": "p_duong_dinh_nghe", "type": "MEMBER_OF", "target": "g_ho_duong", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019"], "relation_id": "r_081"}
+{"source": "p_duong_dinh_nghe", "type": "SERVED_UNDER", "target": "g_ho_khuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019", "c1-025"], "relation_id": "r_082"}
+{"source": "p_duong_dinh_nghe", "type": "GOVERNED", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-020"], "relation_id": "r_083"}
+{"source": "p_duong_dinh_nghe", "type": "LED", "target": "e_tran_dai_la_931", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021", "c1-025"], "relation_id": "r_084"}
+{"source": "e_tran_dai_la_931", "type": "HAPPENED_AT", "target": "pl_dai_la", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021"], "relation_id": "r_085"}
+{"source": "p_duong_dinh_nghe", "type": "DEFEATED", "target": "g_nam_han", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021"], "relation_id": "r_086"}
+{"source": "p_duong_dinh_nghe", "type": "KILLED", "target": "p_tran_bao", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021", "c1-033"], "relation_id": "r_087"}
+{"source": "p_duong_dinh_nghe", "type": "DROVE_OUT", "target": "p_ly_tien", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021"], "relation_id": "r_088"}
+{"source": "p_duong_dinh_nghe", "type": "CAPTURED", "target": "pl_dai_la", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021"], "relation_id": "r_089"}
+{"source": "p_duong_dinh_nghe", "type": "RULED", "target": "pl_dai_la", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-022"], "office": "Tiết độ sứ", "relation_id": "r_090"}
+{"source": "p_tran_bao", "type": "PARTICIPATED_IN", "target": "e_tran_dai_la_931", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021"], "role": "cứu viện Đại La, tử trận", "relation_id": "r_091"}
+{"source": "p_ly_tien", "type": "PARTICIPATED_IN", "target": "e_tran_dai_la_931", "year": 931, "year_to": null, "evidence_chunk_ids": ["c1-021"], "role": "Thứ sử, bỏ chạy về nước", "relation_id": "r_092"}
+{"source": "p_duong_dinh_nghe", "type": "APPOINTED", "target": "p_dinh_cong_tru", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-022"], "office": "Thứ sử Hoan Châu", "relation_id": "r_093"}
+{"source": "p_duong_dinh_nghe", "type": "APPOINTED", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-022", "c1-025"], "office": "coi giữ Ái Châu", "relation_id": "r_094"}
+{"source": "p_dinh_cong_tru", "type": "GOVERNED", "target": "pl_hoan_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-022", "c1-027", "c2-007", "c2-013"], "relation_id": "r_095"}
+{"source": "p_dinh_cong_tru", "type": "BASED_AT", "target": "pl_hoa_lu", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_096"}
+{"source": "p_ngo_quyen", "type": "GOVERNED", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-022", "c1-025"], "relation_id": "r_097"}
+{"source": "p_kieu_cong_tien", "type": "SUBORDINATE_OF", "target": "p_duong_dinh_nghe", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-022"], "relation_id": "r_098"}
+{"source": "p_kieu_cong_tien", "type": "KILLED", "target": "p_duong_dinh_nghe", "year": 937, "year_to": null, "evidence_chunk_ids": ["c1-022", "c1-023"], "relation_id": "r_099"}
+{"source": "p_kieu_cong_tien", "type": "LED", "target": "e_kieu_sat_hai_937", "year": 937, "year_to": null, "evidence_chunk_ids": ["c1-022"], "role": "thủ phạm", "relation_id": "r_100"}
+{"source": "e_kieu_sat_hai_937", "type": "LED_TO", "target": "e_ngo_quyen_diet_kieu_938", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-023", "c1-026", "c1-028"], "relation_id": "r_101"}
+{"source": "p_kieu_cong_tien", "type": "ASKED_HELP_FROM", "target": "g_nam_han", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-028"], "relation_id": "r_102"}
+{"source": "p_kieu_cong_han", "type": "NEPHEW_OF", "target": "p_kieu_cong_tien", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_103"}
+{"source": "p_kieu_cong_han", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_104"}
+{"source": "p_kieu_cong_han", "type": "BASED_AT", "target": "pl_phong_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_105"}
+{"source": "p_ngo_quyen", "type": "SON_IN_LAW_OF", "target": "p_duong_dinh_nghe", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-023", "c1-025", "c1-026", "c2-010"], "relation_id": "r_106"}
+{"source": "p_duong_tam_kha", "type": "SON_OF", "target": "p_duong_dinh_nghe", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027", "c2-010"], "relation_id": "r_107"}
+{"source": "p_duong_tam_kha", "type": "BROTHER_IN_LAW_OF", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_108"}
+{"source": "p_ngo_quyen", "type": "SPOUSE_OF", "target": "p_duong_phuong_lan", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-031"], "relation_id": "r_109"}
+{"source": "p_ngo_xuong_ngap", "type": "SON_OF", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-031", "c2-006", "c2-009"], "relation_id": "r_110"}
+{"source": "p_ngo_quyen", "type": "SON_OF", "target": "p_ngo_man", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-024"], "relation_id": "r_111"}
+{"source": "p_ngo_man", "type": "GOVERNED", "target": "pl_duong_lam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-024"], "note": "Châu mục châu Đường Lâm", "relation_id": "r_112"}
+{"source": "p_ngo_quyen", "type": "BORN_AT", "target": "pl_duong_lam", "year": 898, "year_to": null, "evidence_chunk_ids": ["c1-024"], "relation_id": "r_113"}
+{"source": "p_ngo_quyen", "type": "MEMBER_OF", "target": "g_ho_ngo", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019", "c1-024"], "relation_id": "r_114"}
+{"source": "p_man_thien", "type": "ASSOCIATED_WITH", "target": "pl_duong_lam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-024"], "relation_id": "r_115"}
+{"source": "p_phung_hung", "type": "ASSOCIATED_WITH", "target": "pl_duong_lam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-024"], "relation_id": "r_116"}
+{"source": "p_man_thien", "type": "MOTHER_OF", "target": "p_trung_trac", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-024"], "relation_id": "r_117"}
+{"source": "p_man_thien", "type": "MOTHER_OF", "target": "p_trung_nhi", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-024"], "relation_id": "r_118"}
+{"source": "g_ho_ngo", "type": "CONTROLLED", "target": "pl_duong_lam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019"], "note": "duy trì lực lượng riêng sau khi Nam Hán chiếm Đại La", "relation_id": "r_119"}
+{"source": "g_ho_kieu", "type": "CONTROLLED", "target": "pl_phong_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019", "c2-008"], "note": "duy trì lực lượng riêng sau khi Nam Hán chiếm Đại La", "relation_id": "r_120"}
+{"source": "g_ho_ly", "type": "CONTROLLED", "target": "pl_co_phap", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019", "c2-008"], "note": "duy trì lực lượng riêng sau khi Nam Hán chiếm Đại La", "relation_id": "r_121"}
+{"source": "g_ho_dinh", "type": "CONTROLLED", "target": "pl_hoa_lu", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019"], "note": "duy trì lực lượng riêng sau khi Nam Hán chiếm Đại La", "relation_id": "r_122"}
+{"source": "g_ho_le", "type": "CONTROLLED", "target": "pl_boi_ly", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019"], "note": "duy trì lực lượng riêng sau khi Nam Hán chiếm Đại La", "relation_id": "r_123"}
+{"source": "g_ho_duong", "type": "CONTROLLED", "target": "pl_duong_xa", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019"], "note": "duy trì lực lượng riêng sau khi Nam Hán chiếm Đại La", "relation_id": "r_124"}
+{"source": "g_ho_duong", "type": "INFLUENTIAL_IN", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-019"], "relation_id": "r_125"}
+{"source": "p_la_minh", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_126"}
+{"source": "p_pham_bach_ho", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_127"}
+{"source": "p_do_canh_thac", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_128"}
+{"source": "p_pham_chiem", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_129"}
+{"source": "p_dinh_cong_tru", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_130"}
+{"source": "p_duong_tam_kha", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_131"}
+{"source": "p_nguyen_khoan", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_132"}
+{"source": "p_nguyen_thu_tiep", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_133"}
+{"source": "p_nguyen_sieu", "type": "SUPPORTED", "target": "p_ngo_quyen", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "relation_id": "r_134"}
+{"source": "p_ngo_quyen", "type": "APPOINTED", "target": "p_pham_bach_ho", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-027"], "office": "Đô chỉ huy sứ Tiền đạo tướng quân", "relation_id": "r_135"}
+{"source": "p_do_canh_thac", "type": "BASED_AT", "target": "pl_do_dong", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-027", "c1-031"], "relation_id": "r_136"}
+{"source": "p_la_minh", "type": "BASED_AT", "target": "pl_sieu_loai", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-031"], "relation_id": "r_137"}
+{"source": "p_pham_bach_ho", "type": "BASED_AT", "target": "pl_dang_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-031"], "relation_id": "r_138"}
+{"source": "p_ngo_quyen", "type": "DEFEATED", "target": "p_kieu_cong_tien", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-028", "c1-030"], "relation_id": "r_139"}
+{"source": "p_ngo_quyen", "type": "KILLED", "target": "p_kieu_cong_tien", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-039"], "note": "theo Lê Tung: giết được nghịch thần Công Tiễn", "relation_id": "r_140"}
+{"source": "p_ngo_quyen", "type": "LED", "target": "e_ngo_quyen_diet_kieu_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-028"], "relation_id": "r_141"}
+{"source": "e_ngo_quyen_diet_kieu_938", "type": "HAPPENED_AT", "target": "pl_dai_la", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-028"], "relation_id": "r_142"}
+{"source": "e_ngo_quyen_diet_kieu_938", "type": "LED_TO", "target": "e_tran_bach_dang_938", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-028", "c1-030", "c1-031"], "relation_id": "r_143"}
+{"source": "p_ngo_quyen", "type": "LED", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-031", "c1-037"], "role": "chỉ huy tối cao", "relation_id": "r_144"}
+{"source": "p_ngo_quyen", "type": "DEFEATED", "target": "p_hoang_thao", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-037", "c1-038"], "relation_id": "r_145"}
+{"source": "p_ngo_quyen", "type": "KILLED", "target": "p_hoang_thao", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-037", "c1-038"], "relation_id": "r_146"}
+{"source": "p_ngo_quyen", "type": "DEFEATED", "target": "g_nam_han", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-038", "c1-039", "c2-001"], "relation_id": "r_147"}
+{"source": "e_tran_bach_dang_938", "type": "HAPPENED_AT", "target": "pl_bach_dang", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-037", "c1-038"], "relation_id": "r_148"}
+{"source": "p_hoang_thao", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-031", "c1-037"], "role": "chỉ huy hạm đội Nam Hán, bị bắt và giết", "relation_id": "r_149"}
+{"source": "p_luu_nghiem", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-037", "c1-038"], "role": "yểm trợ ở Hải Môn, thu quân rút về", "relation_id": "r_150"}
+{"source": "p_luu_nghiem", "type": "STATIONED_AT", "target": "pl_hai_mon", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-029", "c1-037"], "relation_id": "r_151"}
+{"source": "p_tieu_ich", "type": "ADVISED", "target": "p_luu_nghiem", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-029"], "note": "khuyên thận trọng vì Ngô Quyền là người kiệt hiệt", "relation_id": "r_152"}
+{"source": "p_ngo_quyen", "type": "SET_UP_COMMAND_POST_AT", "target": "pl_vanh_kieu", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-035", "c1-036"], "relation_id": "r_153"}
+{"source": "pl_vanh_kieu", "type": "LOCATED_IN", "target": "pl_luong_xam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-035"], "relation_id": "r_154"}
+{"source": "p_ngo_xuong_ngap", "type": "COMMANDED_AT", "target": "pl_song_cam", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "relation_id": "r_155"}
+{"source": "p_duong_tam_kha", "type": "COMMANDED_AT", "target": "pl_bach_dang", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "note": "tả ngạn", "relation_id": "r_156"}
+{"source": "p_do_canh_thac", "type": "COMMANDED_AT", "target": "pl_bach_dang", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "note": "hữu ngạn", "relation_id": "r_157"}
+{"source": "p_ngo_xuong_ngap", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "role": "chỉ huy cánh quân dọc sông Cấm", "relation_id": "r_158"}
+{"source": "p_duong_tam_kha", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "role": "chỉ huy thuỷ binh tả ngạn", "relation_id": "r_159"}
+{"source": "p_do_canh_thac", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "role": "chỉ huy cánh quân hữu ngạn", "relation_id": "r_160"}
+{"source": "p_dao_nhuan", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-036"], "role": "dẫn đội binh thuyền địa phương", "relation_id": "r_161"}
+{"source": "p_pham_bach_ho", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-031"], "role": "tham gia bộ tham mưu kháng chiến", "relation_id": "r_162"}
+{"source": "p_la_minh", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-031"], "role": "tham gia bộ tham mưu kháng chiến", "relation_id": "r_163"}
+{"source": "p_nguyen_tat_to", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-031"], "role": "tham gia bộ tham mưu kháng chiến", "relation_id": "r_164"}
+{"source": "p_duong_phuong_lan", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c1-031"], "role": "đồng hành cùng Ngô Quyền", "relation_id": "r_165"}
+{"source": "p_cao_hung_trung", "type": "AUTHOR_OF", "target": "s_an_nam_chi_nguyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-006"], "relation_id": "r_166"}
+{"source": "p_le_tac", "type": "AUTHOR_OF", "target": "s_an_nam_chi_luoc", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-016"], "relation_id": "r_167"}
+{"source": "p_le_tung", "type": "AUTHOR_OF", "target": "s_viet_giam", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-018"], "relation_id": "r_168"}
+{"source": "p_ngo_thi_si", "type": "AUTHOR_OF", "target": "s_viet_su_tieu_an", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-020"], "relation_id": "r_169"}
+{"source": "p_dang_xuan_bang", "type": "AUTHOR_OF", "target": "s_su_hoc_bi_khao", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-034"], "relation_id": "r_170"}
+{"source": "p_le_quy_don", "type": "AUTHOR_OF", "target": "s_van_dai", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-011"], "relation_id": "r_171"}
+{"source": "p_le_van_huu", "type": "COMMENTED_IN", "target": "s_dvsktt", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-039"], "relation_id": "r_172"}
+{"source": "p_le_van_huu", "type": "EVALUATED", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-039", "c2-005"], "note": "đánh giá rất cao: đánh tan quân Nam Hán, chính thống nối lại", "relation_id": "r_173"}
+{"source": "p_le_tung", "type": "EVALUATED", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-039"], "note": "bậc tài giỏi cứu đời", "relation_id": "r_174"}
+{"source": "p_ngo_si_lien", "type": "EVALUATED", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-040", "c2-005"], "note": "có quy mô của bậc đế vương", "relation_id": "r_175"}
+{"source": "p_phan_boi_chau", "type": "EVALUATED", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-040"], "note": "xếp là vị tổ trung hưng của nước ta", "relation_id": "r_176"}
+{"source": "p_le_tung", "type": "EVALUATED", "target": "p_khuc_thua_du", "year": null, "year_to": null, "evidence_chunk_ids": ["c1-018"], "note": "nhận định về ba đời họ Khúc", "relation_id": "r_177"}
+{"source": "p_ngo_quyen", "type": "FOUNDED", "target": "g_nha_ngo", "year": 939, "year_to": null, "evidence_chunk_ids": ["c2-001", "c2-004", "c2-005"], "relation_id": "r2_001"}
+{"source": "p_ngo_quyen", "type": "LED", "target": "e_ngo_quyen_xung_vuong_939", "year": 939, "year_to": null, "evidence_chunk_ids": ["c2-004", "c2-005"], "relation_id": "r2_002"}
+{"source": "p_ngo_quyen", "type": "CHOSE_AS_CAPITAL", "target": "pl_co_loa", "year": 939, "year_to": null, "evidence_chunk_ids": ["c2-001"], "relation_id": "r2_003"}
+{"source": "g_nha_ngo", "type": "HAS_CAPITAL", "target": "pl_co_loa", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-001", "c2-016"], "relation_id": "r2_004"}
+{"source": "pl_co_loa", "type": "WAS_CAPITAL_OF", "target": "g_au_lac", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-001", "c2-002"], "relation_id": "r2_005"}
+{"source": "g_ho_khuc", "type": "CHOSE_AS_CAPITAL", "target": "pl_dai_la", "year": 905, "year_to": null, "evidence_chunk_ids": ["c2-001"], "relation_id": "r2_006"}
+{"source": "p_duong_dinh_nghe", "type": "CHOSE_AS_CAPITAL", "target": "pl_dai_la", "year": 931, "year_to": null, "evidence_chunk_ids": ["c2-001"], "relation_id": "r2_007"}
+{"source": "p_ngo_quyen", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c2-006"], "role": "chiến thắng Bạch Đằng, nền tảng cho vương triều Ngô", "relation_id": "r2_008"}
+{"source": "p_pham_lenh_cong", "type": "PARTICIPATED_IN", "target": "e_tran_bach_dang_938", "year": 938, "year_to": null, "evidence_chunk_ids": ["c2-006"], "role": "cung cấp quân lương", "relation_id": "r2_009"}
+{"source": "p_pham_lenh_cong", "type": "BASED_AT", "target": "pl_tra_huong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-006", "c2-009", "c2-011"], "relation_id": "r2_010"}
+{"source": "p_ngo_quyen", "type": "APPOINTED", "target": "p_pham_lenh_cong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-006"], "office": "tiếp tục trấn trị vùng Trà Hương", "relation_id": "r2_011"}
+{"source": "p_ngo_quyen", "type": "APPOINTED", "target": "p_ngo_xuong_ngap", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-006"], "office": "cai quản vùng Đông Bắc", "relation_id": "r2_012"}
+{"source": "p_ngo_quyen", "type": "APPOINTED", "target": "p_dinh_cong_tru", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-007"], "office": "cai quản châu Hoan", "relation_id": "r2_013"}
+{"source": "p_dinh_cong_tru", "type": "FATHER_OF", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-007", "c2-013"], "relation_id": "r2_014"}
+{"source": "p_dam_thi", "type": "MOTHER_OF", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-013"], "relation_id": "r2_015"}
+{"source": "p_ngo_xuong_van", "type": "SON_OF", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-009"], "relation_id": "r2_016"}
+{"source": "p_ngo_xuong_xi", "type": "SON_OF", "target": "p_ngo_xuong_ngap", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-016"], "relation_id": "r2_017"}
+{"source": "p_duong_hau", "type": "SPOUSE_OF", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-004", "c2-005"], "relation_id": "r2_018"}
+{"source": "p_duong_hau", "type": "DAUGHTER_OF", "target": "p_duong_dinh_nghe", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-004", "c2-005"], "relation_id": "r2_019"}
+{"source": "p_duong_tam_kha", "type": "SIBLING_OF", "target": "p_duong_hau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-009"], "note": "anh (có sách chép là em) của Dương hậu", "relation_id": "r2_020"}
+{"source": "p_duong_dinh_nghe", "type": "SUCCEEDED_BY", "target": "p_ngo_quyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-010"], "relation_id": "r2_021"}
+{"source": "p_ngo_quyen", "type": "SUCCEEDED_BY", "target": "p_duong_tam_kha", "year": 945, "year_to": null, "evidence_chunk_ids": ["c2-010"], "relation_id": "r2_022"}
+{"source": "p_ngo_quyen", "type": "ENTRUSTED", "target": "p_duong_tam_kha", "year": 944, "year_to": null, "evidence_chunk_ids": ["c2-009", "c2-010"], "note": "trước khi mất giao giúp con là Xương Ngập", "relation_id": "r2_023"}
+{"source": "p_duong_tam_kha", "type": "LED", "target": "e_tam_kha_cuop_ngoi_944", "year": 944, "year_to": null, "evidence_chunk_ids": ["c2-009", "c2-010"], "relation_id": "r2_024"}
+{"source": "p_duong_tam_kha", "type": "ADOPTED", "target": "p_ngo_xuong_van", "year": 944, "year_to": null, "evidence_chunk_ids": ["c2-009", "c2-011"], "note": "nhận làm con nuôi", "relation_id": "r2_025"}
+{"source": "p_duong_tam_kha", "type": "PURSUED", "target": "p_ngo_xuong_ngap", "year": 944, "year_to": null, "evidence_chunk_ids": ["c2-009", "c2-011"], "note": "sai truy bắt ba lần không được", "relation_id": "r2_026"}
+{"source": "p_ngo_xuong_ngap", "type": "FLED_TO", "target": "pl_tra_huong", "year": 944, "year_to": null, "evidence_chunk_ids": ["c2-009", "c2-011"], "relation_id": "r2_027"}
+{"source": "p_ngo_xuong_ngap", "type": "SHELTERED_BY", "target": "p_pham_lenh_cong", "year": 944, "year_to": null, "evidence_chunk_ids": ["c2-009", "c2-011"], "relation_id": "r2_028"}
+{"source": "p_duong_cat_loi", "type": "SERVED_UNDER", "target": "p_duong_tam_kha", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-011"], "relation_id": "r2_029"}
+{"source": "p_do_canh_thac", "type": "SERVED_UNDER", "target": "p_duong_tam_kha", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-011"], "relation_id": "r2_030"}
+{"source": "e_tam_kha_cuop_ngoi_944", "type": "CONTRIBUTED_TO", "target": "c_mau_thuan_noi_bo_ngo", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-010", "c2-011"], "relation_id": "r2_031"}
+{"source": "p_ngo_xuong_van", "type": "DEFEATED", "target": "p_duong_tam_kha", "year": 950, "year_to": null, "evidence_chunk_ids": ["c2-011", "c2-012"], "relation_id": "r2_032"}
+{"source": "p_ngo_xuong_van", "type": "LED", "target": "e_xuong_van_gianh_lai_950", "year": 950, "year_to": null, "evidence_chunk_ids": ["c2-011"], "relation_id": "r2_033"}
+{"source": "p_ngo_xuong_van", "type": "DEMOTED", "target": "p_duong_tam_kha", "year": 950, "year_to": null, "evidence_chunk_ids": ["c2-012"], "note": "giáng làm Trương Dương công, ban thực ấp Chương Dương", "relation_id": "r2_034"}
+{"source": "p_ngo_xuong_van", "type": "INVITED", "target": "p_ngo_xuong_ngap", "year": 950, "year_to": null, "evidence_chunk_ids": ["c2-012"], "note": "đón anh về cùng cầm quyền; từ đó có hai vương", "relation_id": "r2_035"}
+{"source": "p_ngo_xuong_ngap", "type": "RIVAL_OF", "target": "p_ngo_xuong_van", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-012"], "note": "Xương Ngập chuyên quyền, hai vương hiềm khích", "relation_id": "r2_036"}
+{"source": "e_xuong_van_gianh_lai_950", "type": "CONTRIBUTED_TO", "target": "c_mau_thuan_noi_bo_ngo", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-011", "c2-012"], "relation_id": "r2_037"}
+{"source": "p_ngo_xuong_van", "type": "ASKED_RECOGNITION_FROM", "target": "g_nam_han", "year": 954, "year_to": null, "evidence_chunk_ids": ["c2-012", "c2-014"], "note": "xin chức Tĩnh Hải quân Tiết độ sứ kiêm đô hộ", "relation_id": "r2_038"}
+{"source": "c_mau_thuan_noi_bo_ngo", "type": "LED_TO", "target": "c_trieu_co_loa_suy_yeu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-012"], "relation_id": "r2_039"}
+{"source": "p_ngo_xuong_van", "type": "PARTICIPATED_IN", "target": "e_xuong_van_chet_965", "year": 965, "year_to": null, "evidence_chunk_ids": ["c2-012", "c2-016"], "role": "trúng tên chết khi đánh hai thôn Đường - Nguyễn", "relation_id": "r2_040"}
+{"source": "e_xuong_van_chet_965", "type": "LED_TO", "target": "e_muoi_hai_su_quan", "year": 965, "year_to": null, "evidence_chunk_ids": ["c2-012", "c2-016"], "relation_id": "r2_041"}
+{"source": "c_trieu_co_loa_suy_yeu", "type": "ENABLED", "target": "e_muoi_hai_su_quan", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-012"], "relation_id": "r2_042"}
+{"source": "c_trieu_co_loa_suy_yeu", "type": "ENABLED", "target": "e_dinh_thong_nhat_967", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-014"], "note": "Đinh Bộ Lĩnh biết tình trạng rối loạn từ 944, tập hợp lực lượng", "relation_id": "r2_043"}
+{"source": "g_nha_ngo", "type": "ENDED_BY", "target": "e_xuong_van_chet_965", "year": 965, "year_to": null, "evidence_chunk_ids": ["c2-012"], "relation_id": "r2_044"}
+{"source": "g_ho_duong", "type": "CONTROLLED", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_045"}
+{"source": "g_ho_le", "type": "CONTROLLED", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_046"}
+{"source": "g_ho_dinh", "type": "CONTROLLED", "target": "pl_truong_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_047"}
+{"source": "g_ho_ho", "type": "CONTROLLED", "target": "pl_quynh_luu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_048"}
+{"source": "g_ho_pham", "type": "CONTROLLED", "target": "pl_ngoc_duong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_049"}
+{"source": "g_ho_vu", "type": "CONTROLLED", "target": "pl_mo_trach", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_050"}
+{"source": "g_ho_do", "type": "CONTROLLED", "target": "pl_bao_da", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "note": "thế lực vùng; khi gặp thời cơ có xu hướng cát cứ", "relation_id": "r2_051"}
+{"source": "p_tran_lam", "type": "BASED_AT", "target": "pl_bo_hai_khau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-008"], "relation_id": "r2_052"}
+{"source": "p_ngo_xuong_xi", "type": "CONTROLLED", "target": "pl_binh_kieu", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-016", "c2-017"], "relation_id": "r2_053"}
+{"source": "p_ngo_xuong_xi", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_054"}
+{"source": "p_kieu_cong_han", "type": "CONTROLLED", "target": "pl_phong_chau", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Kiều Tam Chế", "relation_id": "r2_055"}
+{"source": "p_kieu_cong_han", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_056"}
+{"source": "p_nguyen_khoan", "type": "CONTROLLED", "target": "pl_tam_dai", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Nguyễn Thái Bình", "relation_id": "r2_057"}
+{"source": "p_nguyen_khoan", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_058"}
+{"source": "p_ngo_nhat_khanh", "type": "CONTROLLED", "target": "pl_duong_lam", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "relation_id": "r2_059"}
+{"source": "p_ngo_nhat_khanh", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_060"}
+{"source": "p_do_canh_thac", "type": "CONTROLLED", "target": "pl_do_dong", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-016", "c2-017"], "note": "xưng Đỗ Cảnh Công", "relation_id": "r2_061"}
+{"source": "p_do_canh_thac", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_062"}
+{"source": "p_ly_khue", "type": "CONTROLLED", "target": "pl_sieu_loai", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Lý Lãng Công", "relation_id": "r2_063"}
+{"source": "p_ly_khue", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_064"}
+{"source": "p_nguyen_thu_tiep", "type": "CONTROLLED", "target": "pl_tien_du", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Nguyễn Lệnh Công", "relation_id": "r2_065"}
+{"source": "p_nguyen_thu_tiep", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_066"}
+{"source": "p_la_duong", "type": "CONTROLLED", "target": "pl_te_giang", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Lã Tá Công", "relation_id": "r2_067"}
+{"source": "p_la_duong", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_068"}
+{"source": "p_nguyen_sieu", "type": "CONTROLLED", "target": "pl_phu_liet", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Nguyễn Hữu Công", "relation_id": "r2_069"}
+{"source": "p_nguyen_sieu", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_070"}
+{"source": "p_kieu_thuan", "type": "CONTROLLED", "target": "pl_hoi_ho", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Kiều Lệnh Công", "relation_id": "r2_071"}
+{"source": "p_kieu_thuan", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_072"}
+{"source": "p_pham_bach_ho", "type": "CONTROLLED", "target": "pl_dang_chau", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "xưng Phạm Phòng Át", "relation_id": "r2_073"}
+{"source": "p_pham_bach_ho", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_074"}
+{"source": "p_tran_lam", "type": "CONTROLLED", "target": "pl_bo_hai_khau", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017", "c2-019"], "note": "xưng Trần Minh Công", "relation_id": "r2_075"}
+{"source": "p_tran_lam", "type": "PARTICIPATED_IN", "target": "e_muoi_hai_su_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-017"], "role": "sứ quân", "relation_id": "r2_076"}
+{"source": "p_ngo_nhat_khanh", "type": "CONTROLLED", "target": "pl_giao_thuy", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-017"], "note": "sau chiếm giữ", "relation_id": "r2_077"}
+{"source": "p_lu_xu_binh", "type": "RIVAL_OF", "target": "p_kieu_tri_huu", "year": 965, "year_to": null, "evidence_chunk_ids": ["c2-016", "c2-019"], "note": "tranh nhau ngôi vị sau khi Xương Văn mất", "relation_id": "r2_078"}
+{"source": "p_dinh_lien", "type": "SUPPRESSED", "target": "p_lu_xu_binh", "year": 965, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "Đinh Bộ Lĩnh cử đem quân ra Cổ Loa đánh dẹp", "relation_id": "r2_079"}
+{"source": "p_dinh_lien", "type": "SUPPRESSED", "target": "p_kieu_tri_huu", "year": 965, "year_to": null, "evidence_chunk_ids": ["c2-019"], "relation_id": "r2_080"}
+{"source": "p_dinh_bo_linh", "type": "BORN_AT", "target": "pl_dai_hoang", "year": 924, "year_to": null, "evidence_chunk_ids": ["c2-013"], "relation_id": "r2_081"}
+{"source": "p_dinh_bo_linh", "type": "BASED_AT", "target": "pl_hoa_lu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-014", "c2-019"], "relation_id": "r2_082"}
+{"source": "p_dinh_bo_linh", "type": "FATHER_OF", "target": "p_dinh_lien", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-014", "c2-019", "c2-023"], "relation_id": "r2_083"}
+{"source": "p_dinh_lien", "type": "HOSTAGE_AT", "target": "pl_co_loa", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-014"], "note": "được cử làm con tin ở triều đình Cổ Loa", "relation_id": "r2_084"}
+{"source": "p_ngo_xuong_van", "type": "ATTACKED", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-015"], "note": "cùng Xương Ngập đánh động Hoa Lư, phải rút quân", "relation_id": "r2_085"}
+{"source": "p_ngo_xuong_ngap", "type": "ATTACKED", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-015"], "relation_id": "r2_086"}
+{"source": "p_tran_lam", "type": "ADOPTED", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "nuôi làm con, giao binh quyền", "relation_id": "r2_087"}
+{"source": "p_tran_lam", "type": "SUCCEEDED_BY", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_088"}
+{"source": "p_le_hoan", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019", "c3-001"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_089"}
+{"source": "p_nguyen_bac", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_090"}
+{"source": "p_pham_cu_lang", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_091"}
+{"source": "p_pham_hap", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_092"}
+{"source": "p_trinh_tu", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_093"}
+{"source": "p_luu_co", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_094"}
+{"source": "p_dinh_dien", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tướng lĩnh tập hợp ở Hoa Lư (khoảng 951-965)", "relation_id": "r2_095"}
+{"source": "p_tran_cong_man", "type": "SERVED_UNDER", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019"], "note": "tuyển 1.000 người từ Nghĩa Hưng", "relation_id": "r2_096"}
+{"source": "p_dinh_bo_linh", "type": "LED", "target": "e_dinh_thong_nhat_967", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-019", "c2-020"], "relation_id": "r2_097"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_do_canh_thac", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020", "c2-039"], "note": "đánh nhau hơn một năm ở Trại Quyền", "relation_id": "r2_098"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_nguyen_sieu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_099"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_kieu_cong_han", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_100"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_nguyen_thu_tiep", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_101"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_kieu_thuan", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_102"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_ly_khue", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_103"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_la_duong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "không đánh cũng tự thua", "relation_id": "r2_104"}
+{"source": "p_dinh_bo_linh", "type": "DEFEATED", "target": "p_nguyen_khoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "không đánh cũng tự thua", "relation_id": "r2_105"}
+{"source": "p_dinh_bo_linh", "type": "SUBDUED", "target": "p_tran_lam", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "liên kết, hàng phục", "relation_id": "r2_106"}
+{"source": "p_dinh_bo_linh", "type": "SUBDUED", "target": "p_pham_bach_ho", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "liên kết, hàng phục", "relation_id": "r2_107"}
+{"source": "p_dinh_bo_linh", "type": "SUBDUED", "target": "p_ngo_nhat_khanh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "liên kết, hàng phục", "relation_id": "r2_108"}
+{"source": "p_dinh_bo_linh", "type": "SUBDUED", "target": "p_ngo_xuong_xi", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "liên kết, hàng phục", "relation_id": "r2_109"}
+{"source": "e_dinh_thong_nhat_967", "type": "ENDED", "target": "e_muoi_hai_su_quan", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "relation_id": "r2_110"}
+{"source": "p_le_van_huu", "type": "EVALUATED", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-020"], "note": "tài năng sáng suốt hơn người; một phen cất quân mà 12 sứ quân phục hết", "relation_id": "r2_111"}
+{"source": "p_dinh_bo_linh", "type": "LED", "target": "e_dinh_len_ngoi_968", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-021"], "relation_id": "r2_112"}
+{"source": "e_dinh_len_ngoi_968", "type": "HAPPENED_AT", "target": "pl_hoa_lu", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-021"], "relation_id": "r2_113"}
+{"source": "p_dinh_bo_linh", "type": "FOUNDED", "target": "g_nha_dinh", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-021", "c2-023"], "relation_id": "r2_114"}
+{"source": "p_dinh_bo_linh", "type": "FOUNDED", "target": "g_dai_co_viet", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-021"], "note": "đặt quốc hiệu Đại Cồ Việt", "relation_id": "r2_115"}
+{"source": "g_nha_dinh", "type": "HAS_CAPITAL", "target": "pl_hoa_lu", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-023", "c2-034"], "relation_id": "r2_116"}
+{"source": "g_dai_co_viet", "type": "HAS_CAPITAL", "target": "pl_hoa_lu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-021"], "relation_id": "r2_117"}
+{"source": "p_dinh_bo_linh", "type": "CHOSE_AS_CAPITAL", "target": "pl_hoa_lu", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-021"], "note": "bỏ phương án Đàm Thôn vì chật hẹp", "relation_id": "r2_118"}
+{"source": "pl_hoa_lu", "type": "REPLACED", "target": "pl_co_loa", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-034"], "note": "thay Cổ Loa làm trung tâm chính trị, văn hóa", "relation_id": "r2_119"}
+{"source": "g_nha_ngo", "type": "SUCCEEDED_BY", "target": "g_nha_dinh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-041"], "relation_id": "r2_120"}
+{"source": "g_nha_ngo", "type": "CONTINUED_LEGACY_OF", "target": "g_ho_khuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-041"], "relation_id": "r2_121"}
+{"source": "g_nha_dinh", "type": "CONTINUED_LEGACY_OF", "target": "g_ho_khuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-041"], "relation_id": "r2_122"}
+{"source": "g_nha_ngo", "type": "CONTINUED_LEGACY_OF", "target": "g_ho_duong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-041"], "relation_id": "r2_123"}
+{"source": "g_nha_dinh", "type": "CONTINUED_LEGACY_OF", "target": "g_ho_duong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-041"], "relation_id": "r2_124"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_dinh_lien", "year": 968, "year_to": null, "evidence_chunk_ids": ["c2-023", "c2-028"], "office": "Nam Việt vương; từ 967 giữ chức Tiết độ sứ", "relation_id": "r2_125"}
+{"source": "p_dinh_lien", "type": "HELD_OFFICE", "target": "a_tinh_hai_quan", "year": 967, "year_to": null, "evidence_chunk_ids": ["c2-028", "c2-035"], "office": "Tiết độ sứ", "relation_id": "r2_126"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_nguyen_bac", "year": 971, "year_to": null, "evidence_chunk_ids": ["c2-023", "c2-024"], "office": "Định quốc công, đứng đầu ban văn", "relation_id": "r2_127"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_luu_co", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-023", "c2-024"], "office": "Đô hộ phủ sĩ sư, coi việc hình án", "relation_id": "r2_128"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_le_hoan", "year": 971, "year_to": null, "evidence_chunk_ids": ["c2-023", "c2-024", "c3-002"], "office": "Thập đạo tướng quân, đứng đầu quân đội", "relation_id": "r2_129"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_ngo_chan_luu", "year": 971, "year_to": null, "evidence_chunk_ids": ["c2-023"], "office": "Tăng thống, hiệu Khuông Việt đại sư", "relation_id": "r2_130"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_truong_ma_ni", "year": 971, "year_to": null, "evidence_chunk_ids": ["c2-023"], "office": "Tăng lục", "relation_id": "r2_131"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_dang_huyen_quang", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-023"], "office": "Sùng chân uy nghi", "relation_id": "r2_132"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_hong_hien", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-024"], "office": "Thái sư", "relation_id": "r2_133"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_trinh_tu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-024"], "office": "Sứ quán", "relation_id": "r2_134"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_pham_bach_ho", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-024"], "office": "Thân vệ tướng quân, cầm quân trong kinh thành", "relation_id": "r2_135"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_dinh_dien", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-024"], "office": "Ngoại giáp, cầm quân bên ngoài", "relation_id": "r2_136"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_pham_hap", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-024"], "office": "Vệ uý", "relation_id": "r2_137"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_dinh_quang_dung", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-031"], "office": "Trấn Đông tiết độ sứ", "relation_id": "r2_138"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_pham_thi_tran", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-036"], "office": "Ưu Bà", "relation_id": "r2_139"}
+{"source": "p_dinh_quang_dung", "type": "GOVERNED", "target": "pl_bo_hai_khau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-031"], "note": "quản lý khai khẩn vùng Cửa Bố", "relation_id": "r2_140"}
+{"source": "p_dinh_bo_linh", "type": "LED", "target": "e_chia_10_dao_974", "year": 974, "year_to": null, "evidence_chunk_ids": ["c2-025"], "relation_id": "r2_141"}
+{"source": "p_dinh_bo_linh", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": 970, "year_to": null, "evidence_chunk_ids": ["c2-023", "c2-028"], "note": "đặt niên hiệu Thái Bình, sai sứ giao hảo", "relation_id": "r2_142"}
+{"source": "g_nha_tong", "type": "DEFEATED", "target": "g_nam_han", "year": 970, "year_to": null, "evidence_chunk_ids": ["c2-028"], "relation_id": "r2_143"}
+{"source": "g_nha_tong", "type": "RECOGNIZED", "target": "g_dai_co_viet", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-028"], "note": "buộc phải thừa nhận độc lập tự chủ", "relation_id": "r2_144"}
+{"source": "p_nguyen_trai", "type": "AUTHOR_OF", "target": "s_du_dia_chi", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-004"], "relation_id": "r2_145"}
+{"source": "p_ngo_si_lien", "type": "EVALUATED", "target": "p_duong_tam_kha", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-010"], "note": "lúc ấy người trong nước ai cũng xem Tam Kha là vua", "relation_id": "r2_146"}
+{"source": "p_ngo_si_lien", "type": "EVALUATED", "target": "p_ngo_xuong_ngap", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-012"], "note": "chê chuyên quyền, mất đạo nghĩa anh em", "relation_id": "r2_147"}
+{"source": "p_ngo_si_lien", "type": "EVALUATED", "target": "g_nha_ngo", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-012"], "note": "ở ngôi không lâu, chưa thấy hiệu quả trị bình", "relation_id": "r2_148"}
+{"source": "p_dinh_bo_linh", "type": "GRANTED_LAND_TO", "target": "p_le_luong", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-029"], "note": "vùng đồng bằng rộng ở châu Ái", "relation_id": "r2_149"}
+{"source": "p_dinh_bo_linh", "type": "GRANTED_LAND_TO", "target": "p_tran_lam", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-029"], "note": "thực ấp ở Lạc Đạo (Nam Định)", "relation_id": "r2_150"}
+{"source": "p_le_luong", "type": "BASED_AT", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-029", "c2-031"], "relation_id": "r2_151"}
+{"source": "p_duong_tam_kha", "type": "OWNED_ESTATE", "target": "pl_dong_lo", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-029"], "note": "trang trại, thực ấp thời Đinh", "relation_id": "r2_152"}
+{"source": "p_duong_dinh_nghe", "type": "OWNED_ESTATE", "target": "pl_ap_rang", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-030"], "note": "trại ấp, sở hữu tư nhân", "relation_id": "r2_153"}
+{"source": "p_nguyen_thu_tiep", "type": "OWNED_ESTATE", "target": "pl_tien_du", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-030"], "note": "trang trại của bố con họ Nguyễn", "relation_id": "r2_154"}
+{"source": "p_pham_bach_ho", "type": "OWNED_ESTATE", "target": "pl_dang_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-030"], "note": "trang ấp từ đầu thế kỷ X", "relation_id": "r2_155"}
+{"source": "p_dinh_bo_linh", "type": "FATHER_OF", "target": "p_hang_lang", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-039"], "relation_id": "r2_156"}
+{"source": "p_dinh_bo_linh", "type": "FATHER_OF", "target": "p_dinh_toan", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-039", "c2-040"], "relation_id": "r2_157"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_hang_lang", "year": 978, "year_to": null, "evidence_chunk_ids": ["c2-039"], "office": "Hoàng thái tử", "relation_id": "r2_158"}
+{"source": "p_dinh_bo_linh", "type": "APPOINTED", "target": "p_dinh_toan", "year": 978, "year_to": null, "evidence_chunk_ids": ["c2-039"], "office": "Vệ vương", "relation_id": "r2_159"}
+{"source": "p_dinh_lien", "type": "KILLED", "target": "p_hang_lang", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-039"], "relation_id": "r2_160"}
+{"source": "p_dinh_lien", "type": "LED", "target": "e_dinh_giet_hang_lang_979", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-039"], "relation_id": "r2_161"}
+{"source": "e_dinh_giet_hang_lang_979", "type": "LED_TO", "target": "e_do_thich_sat_hai_979", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-039"], "note": "các thế lực muốn chiếm ngôi nhân cơ hội lật đổ vương triều", "relation_id": "r2_162"}
+{"source": "p_do_thich", "type": "NEPHEW_OF", "target": "p_do_canh_thac", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-039"], "relation_id": "r2_163"}
+{"source": "p_do_thich", "type": "LED", "target": "e_do_thich_sat_hai_979", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-039"], "role": "thủ phạm", "relation_id": "r2_164"}
+{"source": "p_do_thich", "type": "KILLED", "target": "p_dinh_bo_linh", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-039", "c2-040"], "relation_id": "r2_165"}
+{"source": "p_do_thich", "type": "KILLED", "target": "p_dinh_lien", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-039", "c2-040"], "relation_id": "r2_166"}
+{"source": "p_nguyen_bac", "type": "EXECUTED", "target": "p_do_thich", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-039"], "note": "sai người bắt đem chém", "relation_id": "r2_167"}
+{"source": "e_do_thich_sat_hai_979", "type": "LED_TO", "target": "c_khung_hoang_hoa_lu", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-040"], "relation_id": "r2_168"}
+{"source": "p_nguyen_bac", "type": "ENTHRONED", "target": "p_dinh_toan", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-040"], "note": "rước Vệ vương Toàn lên ngôi Hoàng đế", "relation_id": "r2_169"}
+{"source": "p_dinh_dien", "type": "ENTHRONED", "target": "p_dinh_toan", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-040"], "note": "rước Vệ vương Toàn lên ngôi Hoàng đế", "relation_id": "r2_170"}
+{"source": "p_le_hoan", "type": "ENTHRONED", "target": "p_dinh_toan", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-040"], "note": "rước Vệ vương Toàn lên ngôi Hoàng đế", "relation_id": "r2_171"}
+{"source": "p_dinh_bo_linh", "type": "SUCCEEDED_BY", "target": "p_dinh_toan", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-040"], "relation_id": "r2_172"}
+{"source": "p_dinh_toan", "type": "SON_OF", "target": "p_dinh_bo_linh", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-039", "c2-040"], "relation_id": "r2_173"}
+{"source": "p_dinh_toan", "type": "APPOINTED", "target": "p_le_hoan", "year": 979, "year_to": null, "evidence_chunk_ids": ["c2-040"], "office": "Phó vương nhiếp chính", "relation_id": "r2_174"}
+{"source": "p_nguyen_bac", "type": "OPPOSED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040"], "note": "ngờ Lê Hoàn bất lợi cho vua nhỏ, dấy binh ở Thanh Hóa", "relation_id": "r2_175"}
+{"source": "p_dinh_dien", "type": "OPPOSED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040"], "note": "ngờ Lê Hoàn bất lợi cho vua nhỏ, dấy binh ở Thanh Hóa", "relation_id": "r2_176"}
+{"source": "p_pham_hap", "type": "OPPOSED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040"], "note": "ngờ Lê Hoàn bất lợi cho vua nhỏ, dấy binh ở Thanh Hóa", "relation_id": "r2_177"}
+{"source": "p_le_hoan", "type": "DEFEATED", "target": "p_nguyen_bac", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040", "c3-013"], "relation_id": "r2_178"}
+{"source": "p_le_hoan", "type": "DEFEATED", "target": "p_dinh_dien", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040", "c3-013"], "relation_id": "r2_179"}
+{"source": "p_nguyen_bac", "type": "LED", "target": "e_nguyen_bac_khoi_binh_980", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040"], "relation_id": "r2_180"}
+{"source": "p_ngo_nhat_khanh", "type": "ALLIED_WITH", "target": "g_chiem_thanh", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040", "c3-030", "c3-032"], "note": "dẫn người Chiêm vào cướp", "relation_id": "r2_181"}
+{"source": "p_ngo_nhat_khanh", "type": "LED", "target": "e_ngo_nhat_khanh_dem_quan_980", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040"], "role": "chết đuối vì bão ở cửa biển Đại Ác, Tiểu Khang", "relation_id": "r2_182"}
+{"source": "p_pham_cu_lang", "type": "ENTHRONED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-041", "c3-001"], "note": "quân sĩ do Phạm Cự Lạng cầm đầu tôn lên làm vua", "relation_id": "r2_183"}
+{"source": "p_duong_thai_hau", "type": "ENTHRONED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-041", "c3-001"], "note": "lấy áo long cổn khoác lên, mời lên ngôi Hoàng đế", "relation_id": "r2_184"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_le_hoan_len_ngoi_980", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-041", "c3-001", "c3-003"], "role": "được tôn lên ngôi", "relation_id": "r2_185"}
+{"source": "p_dinh_toan", "type": "SUCCEEDED_BY", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-040", "c2-041", "c3-003"], "relation_id": "r2_186"}
+{"source": "c_khung_hoang_hoa_lu", "type": "LED_TO", "target": "e_le_hoan_len_ngoi_980", "year": null, "year_to": null, "evidence_chunk_ids": ["c2-040", "c2-041"], "relation_id": "r2_187"}
+{"source": "p_tong_thai_tong", "type": "THREATENED", "target": "g_dai_co_viet", "year": 980, "year_to": null, "evidence_chunk_ids": ["c2-041", "c3-004"], "note": "nhà Tống gấp rút đưa quân sang xâm lược", "relation_id": "r2_188"}
+{"source": "p_le_hoan", "type": "SERVED_UNDER", "target": "p_dinh_lien", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-002"], "note": "theo giúp Nam Việt vương Đinh Liễn", "relation_id": "r3_001"}
+{"source": "p_dang_thi", "type": "MOTHER_OF", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-001"], "relation_id": "r3_002"}
+{"source": "p_le_hoan", "type": "BORN_AT", "target": "pl_kha_lap", "year": 941, "year_to": null, "evidence_chunk_ids": ["c3-001"], "relation_id": "r3_003"}
+{"source": "p_le_hoan", "type": "DEMOTED", "target": "p_dinh_toan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003"], "note": "giáng làm Vệ vương, vẫn dùng danh hiệu Vệ vương với nhà Tống", "relation_id": "r3_004"}
+{"source": "p_le_hoan", "type": "FOUNDED", "target": "g_nha_tien_le", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-001", "c3-003"], "relation_id": "r3_005"}
+{"source": "g_nha_dinh", "type": "SUCCEEDED_BY", "target": "g_nha_tien_le", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003"], "relation_id": "r3_006"}
+{"source": "g_nha_tien_le", "type": "HAS_CAPITAL", "target": "pl_hoa_lu", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003"], "relation_id": "r3_007"}
+{"source": "g_nha_tien_le", "type": "RULED", "target": "g_dai_co_viet", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003"], "note": "vẫn giữ quốc hiệu Đại Cồ Việt", "relation_id": "r3_008"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_pham_cu_lang", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003"], "office": "Đại tướng quân đứng đầu quân đội; năm 986 làm Thái úy", "relation_id": "r3_009"}
+{"source": "p_le_hoan", "type": "RELIED_ON", "target": "p_ngo_chan_luu", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003", "c3-017"], "note": "Khuông Việt đại sư, tham dự việc quân quốc", "relation_id": "r3_010"}
+{"source": "p_le_hoan", "type": "RELIED_ON", "target": "p_phap_thuan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003", "c3-017"], "note": "bàn hoạch định sách lược, không nhận chức tước", "relation_id": "r3_011"}
+{"source": "p_le_hoan", "type": "RELIED_ON", "target": "p_hong_hien", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-003", "c3-017"], "note": "người Trung Quốc, quân sư, khuyên vua lên ngôi", "relation_id": "r3_012"}
+{"source": "p_le_hoan", "type": "RELIED_ON", "target": "p_van_hanh", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-007", "c3-017"], "note": "hỏi về cơ thắng bại trước khi ra quân", "relation_id": "r3_013"}
+{"source": "p_van_hanh", "type": "ADVISED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-007"], "note": "đáp: chỉ trong ba bảy ngày giặc tất lui", "relation_id": "r3_014"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_tu_muc", "year": 986, "year_to": null, "evidence_chunk_ids": ["c3-017"], "office": "Tổng quản tri quân dân sự, tước Hầu", "relation_id": "r3_015"}
+{"source": "p_trieu_khuong_dan", "type": "FOUNDED", "target": "g_nha_tong", "year": 960, "year_to": null, "evidence_chunk_ids": ["c3-004"], "relation_id": "r3_016"}
+{"source": "p_trieu_khuong_dan", "type": "SUCCEEDED_BY", "target": "p_tong_thai_tong", "year": 976, "year_to": null, "evidence_chunk_ids": ["c3-004"], "relation_id": "r3_017"}
+{"source": "p_tong_thai_tong", "type": "DEFEATED", "target": "g_bac_han", "year": 979, "year_to": null, "evidence_chunk_ids": ["c3-004"], "relation_id": "r3_018"}
+{"source": "g_nha_tong", "type": "PLANNED_INVASION_OF", "target": "g_dai_co_viet", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004", "c3-005"], "note": "nhân lúc Đinh Tiên Hoàng, Đinh Liễn bị giết, vua Đinh mới 6 tuổi", "relation_id": "r3_019"}
+{"source": "p_hau_nhan_bao", "type": "ADVISED", "target": "p_tong_thai_tong", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004"], "note": "tâu nhân lúc Đại Cồ Việt rối loạn đem quân sang đánh lấy", "relation_id": "r3_020"}
+{"source": "p_lu_da_ton", "type": "ADVISED", "target": "p_tong_thai_tong", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004"], "note": "tán thành, khuyên bất ngờ đánh úp", "relation_id": "r3_021"}
+{"source": "p_tong_thai_tong", "type": "APPOINTED", "target": "p_hau_nhan_bao", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004", "c3-005"], "office": "Giao Châu lộ thủy lục kế độ chuyển vận sứ, Tổng chỉ huy", "relation_id": "r3_022"}
+{"source": "p_hau_nhan_bao", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-005", "c3-009"], "role": "Giao Châu lộ thủy lục kế độ chuyển vận sứ, Tổng chỉ huy", "relation_id": "r3_023"}
+{"source": "p_tong_thai_tong", "type": "APPOINTED", "target": "p_ton_toan_hung", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004", "c3-005"], "office": "Ung Châu lục lộ binh mã đô bộ thự, Phó tổng chỉ huy", "relation_id": "r3_024"}
+{"source": "p_ton_toan_hung", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-005", "c3-009"], "role": "Ung Châu lục lộ binh mã đô bộ thự, Phó tổng chỉ huy", "relation_id": "r3_025"}
+{"source": "p_tong_thai_tong", "type": "APPOINTED", "target": "p_tran_kham_to", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004", "c3-005"], "office": "Tả gia môn tướng quân", "relation_id": "r3_026"}
+{"source": "p_tran_kham_to", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-005", "c3-009"], "role": "Tả gia môn tướng quân", "relation_id": "r3_027"}
+{"source": "p_tong_thai_tong", "type": "APPOINTED", "target": "p_luu_trung", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004", "c3-005"], "office": "Quản Châu lộ binh mã đô bộ thự", "relation_id": "r3_028"}
+{"source": "p_luu_trung", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-005", "c3-009"], "role": "Quản Châu lộ binh mã đô bộ thự", "relation_id": "r3_029"}
+{"source": "p_lu_da_ton", "type": "THREATENED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-006"], "note": "viết thư buộc đầu hàng", "relation_id": "r3_030"}
+{"source": "p_truong_tong_quyen", "type": "THREATENED", "target": "p_le_hoan", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-006"], "note": "thư thực chất là tối hậu thư", "relation_id": "r3_031"}
+{"source": "p_le_hoan", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-006", "c3-026"], "note": "hai lần sai sứ sang xin phong vương cho Đinh Toàn nhưng bị bác; lần hai do Giang Cự Vọng, Vương Thiệu Tộ", "relation_id": "r3_032"}
+{"source": "p_le_hoan", "type": "SENT_ENVOY_TO", "target": "g_chiem_thanh", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-007", "c3-031"], "note": "sai Từ Mục, Ngô Tử Canh đi sứ kết hiếu", "relation_id": "r3_033"}
+{"source": "p_tu_muc", "type": "VISITED", "target": "g_chiem_thanh", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-007", "c3-031"], "relation_id": "r3_034"}
+{"source": "p_ngo_tu_canh", "type": "VISITED", "target": "g_chiem_thanh", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-007", "c3-031"], "relation_id": "r3_035"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_khang_chien_chong_tong_981", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-006", "c3-014"], "role": "Tổng chỉ huy", "relation_id": "r3_036"}
+{"source": "g_nha_tong", "type": "INVADED", "target": "g_dai_co_viet", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-004", "c3-009"], "note": "3 vạn quân theo hai đường thủy bộ", "relation_id": "r3_037"}
+{"source": "e_khang_chien_chong_tong_981", "type": "HAPPENED_AT", "target": "pl_bach_dang", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-008", "c3-010", "c3-011"], "relation_id": "r3_038"}
+{"source": "p_ngo_quyen", "type": "INFLUENCED", "target": "p_le_hoan", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-007", "c3-010"], "note": "Lê Đại Hành học kinh nghiệm cọc Bạch Đằng của Ngô Quyền", "relation_id": "r3_039"}
+{"source": "p_pham_quang", "type": "ADVISED", "target": "p_le_hoan", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-010"], "note": "khuyên chuyển bản doanh đến Hoa Chương", "relation_id": "r3_040"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_dao_cong_my", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-014"], "office": "Đô dịch sứ, giao dịch thư tín với quân Tống, giúp mưu giả hàng", "relation_id": "r3_041"}
+{"source": "p_le_hoan", "type": "KILLED", "target": "p_hau_nhan_bao", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-012"], "note": "trá hàng để dụ, bắt được rồi chém", "relation_id": "r3_042"}
+{"source": "p_le_hoan", "type": "CAPTURED", "target": "p_quach_quan_bien", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "relation_id": "r3_043"}
+{"source": "p_le_hoan", "type": "CAPTURED", "target": "p_trieu_phung_huan", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "relation_id": "r3_044"}
+{"source": "p_le_hoan", "type": "DEFEATED", "target": "p_tran_kham_to", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "note": "thua to ở Tây Kết, chết quá nửa", "relation_id": "r3_045"}
+{"source": "p_le_hoan", "type": "DEFEATED", "target": "g_nha_tong", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013", "c3-014"], "relation_id": "r3_046"}
+{"source": "g_nha_tong", "type": "EXECUTED", "target": "p_ton_toan_hung", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "note": "bị giết bêu đầu ở chợ", "relation_id": "r3_047"}
+{"source": "g_nha_tong", "type": "EXECUTED", "target": "p_vuong_soan", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "note": "bị giết ở Ung Châu", "relation_id": "r3_048"}
+{"source": "p_quach_quan_bien", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "role": "bị bắt", "relation_id": "r3_049"}
+{"source": "p_trieu_phung_huan", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "role": "bị bắt", "relation_id": "r3_050"}
+{"source": "p_vuong_soan", "type": "PARTICIPATED_IN", "target": "e_khang_chien_chong_tong_981", "year": 981, "year_to": null, "evidence_chunk_ids": ["c3-013"], "role": "về nước bị giết", "relation_id": "r3_051"}
+{"source": "p_le_van_huu", "type": "EVALUATED", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-013"], "note": "giết Đinh Điền, bắt Nguyễn Bặc, tóm Quân Biện, Phụng Huân dễ như lùa trẻ con", "relation_id": "r3_052"}
+{"source": "p_ly_dao_tai", "type": "AUTHOR_OF", "target": "s_tuc_tu_tri_thong_giam", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-012"], "relation_id": "r3_053"}
+{"source": "p_le_hoan", "type": "ESTABLISHED", "target": "c_phong_vuong_cac_con", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-035"], "note": "phong vương cho 12 hoàng tử, hầu hết cử đi trấn trị", "relation_id": "r3_054"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_long_thau", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019"], "relation_id": "r3_055"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_long_tich", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019"], "relation_id": "r3_056"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_long_viet", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019"], "relation_id": "r3_057"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_long_dinh_ngu_man", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "relation_id": "r3_058"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_ngoa_trieu", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019"], "relation_id": "r3_059"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_long_ngan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "relation_id": "r3_060"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_long_kinh", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "relation_id": "r3_061"}
+{"source": "p_le_hoan", "type": "FATHER_OF", "target": "p_le_minh_de", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "relation_id": "r3_062"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_long_thau", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "office": "Kinh Thiện Đại vương", "relation_id": "r3_063"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_long_tich", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019"], "office": "Đông Thành vương", "relation_id": "r3_064"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_long_viet", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019", "c3-033"], "office": "Nam Phong vương; năm 1004 lập Hoàng thái tử", "relation_id": "r3_065"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_long_dinh_ngu_man", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "office": "Ngự Man vương ở Phong Châu", "relation_id": "r3_066"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_ngoa_trieu", "year": 1004, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-019"], "office": "Khai Minh vương ở Đằng Châu; 1004 gia phong Đại vương", "relation_id": "r3_067"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_long_ngan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "office": "Ngự Bắc vương ở Phù Lan", "relation_id": "r3_068"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_long_kinh", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "office": "Trung Quốc vương ở Mạt Liên", "relation_id": "r3_069"}
+{"source": "p_le_hoan", "type": "APPOINTED", "target": "p_le_minh_de", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "office": "Hành Quân vương ở Cổ Lãm", "relation_id": "r3_070"}
+{"source": "p_le_long_dinh_ngu_man", "type": "BASED_AT", "target": "pl_phong_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-024"], "relation_id": "r3_071"}
+{"source": "p_le_ngoa_trieu", "type": "BASED_AT", "target": "pl_dang_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016"], "relation_id": "r3_072"}
+{"source": "p_le_long_ngan", "type": "BASED_AT", "target": "pl_phu_lan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-024"], "relation_id": "r3_073"}
+{"source": "p_le_long_kinh", "type": "BASED_AT", "target": "pl_phu_lan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-024"], "relation_id": "r3_074"}
+{"source": "p_ngo_thi_si", "type": "EVALUATED", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-016", "c3-018"], "note": "cho rằng phong vương cho các con theo lối xưa, muốn ràng buộc nhau, cứu nhau khi nguy cấp", "relation_id": "r3_075"}
+{"source": "p_phap_thuan", "type": "ADVISED", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-017", "c3-042"], "note": "hoạch định sách lược; không nhận chức tước; vua gọi là Đỗ Pháp sư", "relation_id": "r3_076"}
+{"source": "p_ngo_chan_luu", "type": "ADVISED", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-017", "c3-042"], "note": "phàm việc quân quốc triều đình đều được tham dự", "relation_id": "r3_077"}
+{"source": "p_hong_hien", "type": "ADVISED", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-017"], "note": "quân sư, khuyên vua lên ngôi; vua tin dùng như tâm phúc", "relation_id": "r3_078"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_doi_10_dao_1002", "year": 1002, "year_to": null, "evidence_chunk_ids": ["c3-020"], "relation_id": "r3_079"}
+{"source": "e_doi_10_dao_1002", "type": "REORGANIZED", "target": "e_chia_10_dao_974", "year": 1002, "year_to": null, "evidence_chunk_ids": ["c3-020"], "relation_id": "r3_080"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_dai_hanh_mat_1005", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-019", "c3-023"], "relation_id": "r3_081"}
+{"source": "c_cham_chon_thai_tu", "type": "CONTRIBUTED_TO", "target": "c_mat_on_dinh_noi_bo_tien_le", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-019"], "relation_id": "r3_082"}
+{"source": "c_phong_vuong_cac_con", "type": "CONTRIBUTED_TO", "target": "c_mat_on_dinh_noi_bo_tien_le", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-019", "c3-023"], "note": "gây mầm cát cứ, xưng hùng khi các vương có điều kiện", "relation_id": "r3_083"}
+{"source": "e_dai_hanh_mat_1005", "type": "LED_TO", "target": "c_mat_on_dinh_noi_bo_tien_le", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-019", "c3-023"], "relation_id": "r3_084"}
+{"source": "c_mat_on_dinh_noi_bo_tien_le", "type": "LED_TO", "target": "e_long_dinh_cuop_ngoi_1005", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-019", "c3-023"], "relation_id": "r3_085"}
+{"source": "p_le_long_viet", "type": "SUCCEEDED_BY", "target": "p_le_ngoa_trieu", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-023", "c3-048"], "relation_id": "r3_086"}
+{"source": "p_le_hoan", "type": "SUCCEEDED_BY", "target": "p_le_long_viet", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-023"], "relation_id": "r3_087"}
+{"source": "p_le_ngoa_trieu", "type": "KILLED", "target": "p_le_long_viet", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-019", "c3-023", "c3-048"], "note": "em cùng mẹ, giết cướp ngôi", "relation_id": "r3_088"}
+{"source": "p_le_ngoa_trieu", "type": "SIBLING_OF", "target": "p_le_long_viet", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-019"], "relation_id": "r3_089"}
+{"source": "p_le_ngoa_trieu", "type": "LED", "target": "e_long_dinh_cuop_ngoi_1005", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-023", "c3-048"], "relation_id": "r3_090"}
+{"source": "p_le_long_tich", "type": "OPPOSED", "target": "p_le_long_viet", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-023"], "note": "nổi lên chống; bỏ chạy, bị người châu Thạch Hà giết", "relation_id": "r3_091"}
+{"source": "p_le_long_dinh_ngu_man", "type": "OPPOSED", "target": "p_le_long_viet", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-023"], "relation_id": "r3_092"}
+{"source": "p_le_long_dinh_ngu_man", "type": "OPPOSED", "target": "p_le_ngoa_trieu", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-024"], "note": "đầu hàng sau khi bị đánh dẹp ở Phong Châu", "relation_id": "r3_093"}
+{"source": "p_le_long_ngan", "type": "OPPOSED", "target": "p_le_ngoa_trieu", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-024"], "relation_id": "r3_094"}
+{"source": "p_le_long_kinh", "type": "OPPOSED", "target": "p_le_ngoa_trieu", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-024"], "relation_id": "r3_095"}
+{"source": "p_le_ngoa_trieu", "type": "DEFEATED", "target": "p_le_long_kinh", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-024"], "note": "Long Ngận bắt Long Kính nộp, Long Kính bị giết", "relation_id": "r3_096"}
+{"source": "p_le_ngoa_trieu", "type": "DEFEATED", "target": "p_le_long_dinh_ngu_man", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-024"], "relation_id": "r3_097"}
+{"source": "p_le_ngoa_trieu", "type": "SPARED", "target": "p_le_long_ngan", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-024"], "relation_id": "r3_098"}
+{"source": "p_le_ngoa_trieu", "type": "LED", "target": "e_doi_quan_che_1006", "year": 1006, "year_to": null, "evidence_chunk_ids": ["c3-018", "c3-019"], "relation_id": "r3_099"}
+{"source": "e_doi_quan_che_1006", "type": "INFLUENCED_BY", "target": "g_nha_tong", "year": 1006, "year_to": null, "evidence_chunk_ids": ["c3-018", "c3-019"], "note": "sửa quan chế và triều phục theo nhà Tống", "relation_id": "r3_100"}
+{"source": "p_le_ngoa_trieu", "type": "ESTABLISHED", "target": "c_phong_vuong_cac_con", "year": 1006, "year_to": null, "evidence_chunk_ids": ["c3-019"], "note": "phong vương cho hoàng tử nhưng giữ ở kinh đô, không cho trấn trị", "relation_id": "r3_101"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_le_hoan", "year": 986, "year_to": null, "evidence_chunk_ids": ["c3-026", "c3-027", "c3-028"], "office": "An Nam đô hộ, Tĩnh Hải quân Tiết độ sứ, Kinh Triệu quận Khai Quốc hầu", "relation_id": "r3_102"}
+{"source": "g_nha_tong", "type": "RECOGNIZED", "target": "p_le_hoan", "year": 993, "year_to": null, "evidence_chunk_ids": ["c3-027"], "note": "chính thức thừa nhận, phong Giao Chỉ quận vương", "relation_id": "r3_103"}
+{"source": "p_ly_nhuoc_chuyet", "type": "VISITED", "target": "g_dai_co_viet", "year": 986, "year_to": null, "evidence_chunk_ids": ["c3-026", "c3-028"], "note": "mang chế sách sang phong năm 986; sang lại năm 995", "relation_id": "r3_104"}
+{"source": "p_ly_giac", "type": "VISITED", "target": "g_dai_co_viet", "year": 986, "year_to": null, "evidence_chunk_ids": ["c3-026"], "relation_id": "r3_105"}
+{"source": "p_tong_cao", "type": "VISITED", "target": "g_dai_co_viet", "year": 990, "year_to": null, "evidence_chunk_ids": ["c3-027"], "note": "đem chế văn gia phong; được Lê Đại Hành đón bằng thủy quân", "relation_id": "r3_106"}
+{"source": "p_vuong_the_tac", "type": "VISITED", "target": "g_dai_co_viet", "year": 990, "year_to": null, "evidence_chunk_ids": ["c3-027"], "relation_id": "r3_107"}
+{"source": "p_le_hoan", "type": "HOSTED", "target": "p_tong_cao", "year": 990, "year_to": null, "evidence_chunk_ids": ["c3-027"], "note": "cho thủy quân đón, không lạy khi nhận chế thư", "relation_id": "r3_108"}
+{"source": "p_dinh_thua_chinh", "type": "SERVED_UNDER", "target": "p_le_hoan", "year": 990, "year_to": null, "evidence_chunk_ids": ["c3-022", "c3-027"], "note": "dẫn 9 thuyền, 300 quân đón sứ Tống Cảo", "relation_id": "r3_109"}
+{"source": "p_le_hoan", "type": "RELEASED", "target": "p_quach_quan_bien", "year": 986, "year_to": null, "evidence_chunk_ids": ["c3-026"], "note": "trao trả sau 5 năm giam giữ ở Hoa Lư", "relation_id": "r3_110"}
+{"source": "p_le_hoan", "type": "RELEASED", "target": "p_trieu_phung_huan", "year": 986, "year_to": null, "evidence_chunk_ids": ["c3-026"], "relation_id": "r3_111"}
+{"source": "p_le_hoan", "type": "REPLIED_TO", "target": "p_ly_nhuoc_chuyet", "year": 995, "year_to": null, "evidence_chunk_ids": ["c3-028"], "note": "bác cáo buộc vụ cướp trấn Như Hồng là của giặc biển, không phải quân Giao Châu", "relation_id": "r3_112"}
+{"source": "p_le_minh_de", "type": "VISITED", "target": "pl_quang_chau", "year": 1005, "year_to": null, "evidence_chunk_ids": ["c3-028"], "note": "đi sứ gặp loạn không về được, ở lại đến 1006, vua Tống sai đưa về nước", "relation_id": "r3_113"}
+{"source": "p_thieu_viep", "type": "ADVISED", "target": "g_nha_tong", "year": 1006, "year_to": null, "evidence_chunk_ids": ["c3-029"], "note": "dâng địa đồ khuyên nhân cơ hội đánh Đại Cồ Việt; vua Tống không theo", "relation_id": "r3_114"}
+{"source": "p_le_ngoa_trieu", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": 1007, "year_to": null, "evidence_chunk_ids": ["c3-029", "c3-043"], "note": "sai Minh Xưởng và Hoàng Thành Nhã dâng tê ngưu trắng, xin kinh Đại tạng", "relation_id": "r3_115"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_le_ngoa_trieu", "year": 1007, "year_to": null, "evidence_chunk_ids": ["c3-029"], "office": "Giao Chỉ quận vương lĩnh Tĩnh Hải quân Tiết độ sứ", "relation_id": "r3_116"}
+{"source": "p_le_minh_xuong", "type": "SIBLING_OF", "target": "p_le_ngoa_trieu", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-029", "c3-043"], "relation_id": "r3_117"}
+{"source": "p_hoang_thanh_nha", "type": "VISITED", "target": "g_nha_tong", "year": 1007, "year_to": null, "evidence_chunk_ids": ["c3-029", "c3-043"], "relation_id": "r3_118"}
+{"source": "g_chiem_thanh", "type": "SHELTERED", "target": "p_ngo_nhat_khanh", "year": 979, "year_to": null, "evidence_chunk_ids": ["c3-030"], "relation_id": "r3_119"}
+{"source": "g_chiem_thanh", "type": "SHELTERED", "target": "p_luu_ke_tong", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-030"], "relation_id": "r3_120"}
+{"source": "g_chiem_thanh", "type": "SHELTERED", "target": "p_duong_tien_loc", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-030"], "relation_id": "r3_121"}
+{"source": "p_be_mi_thue", "type": "DETAINED", "target": "p_tu_muc", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-031"], "relation_id": "r3_122"}
+{"source": "p_be_mi_thue", "type": "DETAINED", "target": "p_ngo_tu_canh", "year": 980, "year_to": null, "evidence_chunk_ids": ["c3-031"], "relation_id": "r3_123"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_binh_chiem_982", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-031"], "relation_id": "r3_124"}
+{"source": "p_le_hoan", "type": "KILLED", "target": "p_be_mi_thue", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-031"], "relation_id": "r3_125"}
+{"source": "p_le_hoan", "type": "CAPTURED", "target": "pl_dong_duong", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-031"], "note": "đánh chiếm kinh đô Đồng Dương", "relation_id": "r3_126"}
+{"source": "p_le_hoan", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-031", "c3-034"], "relation_id": "r3_127"}
+{"source": "g_chiem_thanh", "type": "TRIBUTARY_OF", "target": "g_dai_co_viet", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-031"], "note": "phải xưng thần, triều cống", "relation_id": "r3_128"}
+{"source": "p_be_mi_thue", "type": "SUCCEEDED_BY", "target": "p_indravarman_iv", "year": 982, "year_to": null, "evidence_chunk_ids": ["c3-032"], "relation_id": "r3_129"}
+{"source": "g_chiem_thanh", "type": "APPEALED_TO", "target": "g_nha_tong", "year": 985, "year_to": null, "evidence_chunk_ids": ["c3-032"], "note": "sai Kim Khu Ma kêu kiện; Tống Thái Tông khuyên tự giữ nước, sống hòa mục", "relation_id": "r3_130"}
+{"source": "p_luu_ke_tong", "type": "SERVED_UNDER", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-032"], "relation_id": "r3_131"}
+{"source": "p_luu_ke_tong", "type": "RULED", "target": "g_chiem_thanh", "year": 983, "year_to": null, "evidence_chunk_ids": ["c3-032"], "note": "Quản giáp người Việt trốn sang, tự xưng vua; đem hơn 10.000 quân vào Đại Cồ Việt", "relation_id": "r3_132"}
+{"source": "p_le_hoan", "type": "KILLED", "target": "p_luu_ke_tong", "year": 983, "year_to": null, "evidence_chunk_ids": ["c3-032"], "note": "sai người con nuôi bắt chém", "relation_id": "r3_133"}
+{"source": "p_duong_tien_loc", "type": "LED", "target": "e_tien_loc_noi_loan_989", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-033"], "relation_id": "r3_134"}
+{"source": "p_duong_tien_loc", "type": "OPPOSED", "target": "p_le_hoan", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-023", "c3-033"], "note": "Quản giáp đi thu thuế châu Hoan, Ái, đem hai châu theo Chiêm Thành", "relation_id": "r3_135"}
+{"source": "p_le_hoan", "type": "KILLED", "target": "p_duong_tien_loc", "year": 989, "year_to": null, "evidence_chunk_ids": ["c3-023", "c3-033"], "relation_id": "r3_136"}
+{"source": "p_le_long_viet", "type": "GOVERNED", "target": "pl_hoan_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-033"], "relation_id": "r3_137"}
+{"source": "p_le_long_viet", "type": "GOVERNED", "target": "pl_ai_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-033"], "relation_id": "r3_138"}
+{"source": "p_che_cai", "type": "HOSTAGE_OF", "target": "g_dai_co_viet", "year": 994, "year_to": null, "evidence_chunk_ids": ["c3-033"], "note": "cháu vua Champa vào chầu làm con tin", "relation_id": "r3_139"}
+{"source": "g_chiem_thanh", "type": "RAIDED", "target": "g_dai_co_viet", "year": 995, "year_to": 997, "evidence_chunk_ids": ["c3-033", "c3-034"], "note": "quấy rối, cướp phá biên giới phía Nam", "relation_id": "r3_140"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_dao_kenh_dong_co_983", "year": 983, "year_to": null, "evidence_chunk_ids": ["c3-037", "c3-039"], "relation_id": "r3_141"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_xay_cung_dien_hoa_lu_984", "year": 984, "year_to": null, "evidence_chunk_ids": ["c3-038", "c3-039"], "relation_id": "r3_142"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_duc_tien_thien_phuc_984", "year": 984, "year_to": null, "evidence_chunk_ids": ["c3-039"], "relation_id": "r3_143"}
+{"source": "p_le_hoan", "type": "LED", "target": "e_tich_dien_987", "year": 987, "year_to": null, "evidence_chunk_ids": ["c3-037"], "relation_id": "r3_144"}
+{"source": "e_tich_dien_987", "type": "HAPPENED_AT", "target": "pl_doi_son", "year": 987, "year_to": null, "evidence_chunk_ids": ["c3-037"], "relation_id": "r3_145"}
+{"source": "e_dao_kenh_dong_co_983", "type": "HAPPENED_AT", "target": "pl_dong_co", "year": 983, "year_to": null, "evidence_chunk_ids": ["c3-037", "c3-039", "c3-040"], "relation_id": "r3_146"}
+{"source": "e_dao_kenh_dong_co_983", "type": "HAPPENED_AT", "target": "pl_ba_hoa", "year": 983, "year_to": null, "evidence_chunk_ids": ["c3-037", "c3-039", "c3-040"], "relation_id": "r3_147"}
+{"source": "p_le_hoan", "type": "BUILT", "target": "pl_da_cai", "year": 1003, "year_to": null, "evidence_chunk_ids": ["c3-037", "c3-040"], "note": "đào kênh Đa Cái nối kênh Sắt với sông Lam", "relation_id": "r3_148"}
+{"source": "p_ngo_tu_an", "type": "SERVED_UNDER", "target": "p_le_hoan", "year": 992, "year_to": null, "evidence_chunk_ids": ["c3-041"], "note": "phụ quốc, mở đường bộ ven biển từ cửa Nam Giới đến Địa Lý", "relation_id": "r3_149"}
+{"source": "p_le_hoan", "type": "BUILT", "target": "pl_nhat_tru", "year": 995, "year_to": null, "evidence_chunk_ids": ["c3-045"], "note": "làm cột kinh đá dâng nhà Phật", "relation_id": "r3_150"}
+{"source": "p_ma_ha", "type": "ADVISED", "target": "g_nha_tien_le", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-017", "c3-044"], "note": "Thiền sư Ma Ha được vua thỉnh về kinh; truyền đạo Phật ở châu Ái", "relation_id": "r3_151"}
+{"source": "g_nha_tien_le", "type": "CONTINUED_LEGACY_OF", "target": "g_nha_ngo", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_152"}
+{"source": "g_nha_tien_le", "type": "CONTINUED_LEGACY_OF", "target": "g_nha_dinh", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-003", "c3-048"], "relation_id": "r3_153"}
+{"source": "p_le_ngoa_trieu", "type": "PARTICIPATED_IN", "target": "e_long_dinh_mat_1009", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-024", "c3-048"], "role": "qua đời tháng 10 năm 1009", "relation_id": "r3_154"}
+{"source": "c_long_dinh_mat_long_tin", "type": "CONTRIBUTED_TO", "target": "c_tien_le_suy_vong", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_155"}
+{"source": "c_mat_on_dinh_noi_bo_tien_le", "type": "CONTRIBUTED_TO", "target": "c_tien_le_suy_vong", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-019", "c3-048"], "relation_id": "r3_156"}
+{"source": "c_dan_chung_huong_ve_ho_ly", "type": "ENABLED", "target": "e_ly_cong_uan_len_ngoi_1009", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_157"}
+{"source": "c_long_dinh_mat_long_tin", "type": "LED_TO", "target": "c_dan_chung_huong_ve_ho_ly", "year": null, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_158"}
+{"source": "e_long_dinh_mat_1009", "type": "LED_TO", "target": "e_ly_cong_uan_len_ngoi_1009", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_159"}
+{"source": "c_tien_le_suy_vong", "type": "LED_TO", "target": "e_ly_cong_uan_len_ngoi_1009", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_160"}
+{"source": "p_ly_cong_uan", "type": "LED", "target": "e_ly_cong_uan_len_ngoi_1009", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048", "c4-004", "c4-005"], "relation_id": "r3_161"}
+{"source": "p_ly_cong_uan", "type": "FOUNDED", "target": "g_nha_ly", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048", "c4-004"], "relation_id": "r3_162"}
+{"source": "e_ly_cong_uan_len_ngoi_1009", "type": "ENDED", "target": "g_nha_tien_le", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048"], "relation_id": "r3_163"}
+{"source": "g_nha_tien_le", "type": "SUCCEEDED_BY", "target": "g_nha_ly", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048", "c4-004", "c4-005", "c4-006"], "relation_id": "r3_164"}
+{"source": "p_dao_cam_moc", "type": "SUPPORTED", "target": "p_ly_cong_uan", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c3-048"], "note": "tổ chức khôn khéo việc lên ngôi", "relation_id": "r3_165"}
+{"source": "p_ly_cong_uan", "type": "BORN_AT", "target": "pl_co_phap", "year": 974, "year_to": null, "evidence_chunk_ids": ["c4-001"], "relation_id": "r4_001"}
+{"source": "p_pham_thi_nga", "type": "MOTHER_OF", "target": "p_ly_cong_uan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-001"], "relation_id": "r4_002"}
+{"source": "p_ly_khanh_van", "type": "ADOPTED", "target": "p_ly_cong_uan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-002"], "note": "nhận làm con nuôi lúc 3 tuổi ở chùa Cổ Pháp", "relation_id": "r4_003"}
+{"source": "p_van_hanh", "type": "TAUGHT", "target": "p_ly_cong_uan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-002"], "note": "nuôi học ở chùa Lục Tổ, tiên đoán làm bậc minh chủ", "relation_id": "r4_004"}
+{"source": "p_ly_cong_uan", "type": "SERVED_UNDER", "target": "p_le_hoan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-003"], "note": "Điện tiền quân bảo vệ vua Lê Đại Hành", "relation_id": "r4_005"}
+{"source": "p_le_ngoa_trieu", "type": "APPOINTED", "target": "p_ly_cong_uan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-003"], "office": "Tứ sương quân Phó chỉ huy sứ, thăng Tả thân vệ Điện tiền chỉ huy sứ", "relation_id": "r4_006"}
+{"source": "p_van_hanh", "type": "ENTHRONED", "target": "p_ly_cong_uan", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c4-004"], "note": "vận động cùng bầy tôi tôn lên làm vua, dùng sấm ký", "relation_id": "r4_007"}
+{"source": "p_dao_cam_moc", "type": "ENTHRONED", "target": "p_ly_cong_uan", "year": 1009, "year_to": null, "evidence_chunk_ids": ["c4-005"], "note": "khuyên Thân vệ nhân lòng dân chán ghét nhà Tiền Lê mà lên ngôi", "relation_id": "r4_008"}
+{"source": "p_nguyen_de", "type": "COLLEAGUE_OF", "target": "p_ly_cong_uan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-005"], "note": "cùng đem 500 quân Tùy long làm Túc vệ", "relation_id": "r4_009"}
+{"source": "p_ly_cong_uan", "type": "APPOINTED", "target": "p_dao_cam_moc", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-034"], "office": "Tín Nghĩa hầu, Phò mã (kết hôn Trường công chúa)", "relation_id": "r4_010"}
+{"source": "p_ly_cong_uan", "type": "FATHER_OF", "target": "p_ly_thai_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-032"], "relation_id": "r4_011"}
+{"source": "p_ly_cong_uan", "type": "SUCCEEDED_BY", "target": "p_ly_thai_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-010"], "relation_id": "r4_012"}
+{"source": "p_ly_cong_uan", "type": "CHOSE_AS_CAPITAL", "target": "pl_thang_long", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-006", "c4-009"], "relation_id": "r4_013"}
+{"source": "p_ly_cong_uan", "type": "LED", "target": "e_doi_do_1010", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-006", "c4-009"], "relation_id": "r4_014"}
+{"source": "e_doi_do_1010", "type": "HAPPENED_AT", "target": "pl_thang_long", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-009"], "relation_id": "r4_015"}
+{"source": "pl_dai_la", "type": "RENAMED_TO", "target": "pl_thang_long", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-006", "c4-009"], "relation_id": "r4_016"}
+{"source": "pl_thang_long", "type": "REPLACED", "target": "pl_hoa_lu", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-006", "c4-009"], "note": "thay Hoa Lư làm kinh đô vì địa thế chật hẹp, núi non hiểm trở", "relation_id": "r4_017"}
+{"source": "g_nha_ly", "type": "HAS_CAPITAL", "target": "pl_thang_long", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-006", "c4-009"], "relation_id": "r4_018"}
+{"source": "p_ly_cong_uan", "type": "LED", "target": "e_xay_thang_long", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-010"], "relation_id": "r4_019"}
+{"source": "p_ly_thai_tong", "type": "LED", "target": "e_xay_thang_long", "year": 1029, "year_to": null, "evidence_chunk_ids": ["c4-010", "c4-011"], "note": "mở rộng thành Trong, đắp Long Thành", "relation_id": "r4_020"}
+{"source": "e_xay_thang_long", "type": "HAPPENED_AT", "target": "pl_thang_long", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-010", "c4-011"], "relation_id": "r4_021"}
+{"source": "p_ly_cong_uan", "type": "LED", "target": "e_dap_thanh_1014", "year": 1014, "year_to": null, "evidence_chunk_ids": ["c4-013"], "relation_id": "r4_022"}
+{"source": "e_dap_thanh_1014", "type": "HAPPENED_AT", "target": "pl_thang_long", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-010", "c4-013"], "relation_id": "r4_023"}
+{"source": "p_ly_thai_tong", "type": "BUILT", "target": "pl_long_thanh", "year": 1029, "year_to": null, "evidence_chunk_ids": ["c4-010", "c4-011"], "relation_id": "r4_024"}
+{"source": "pl_long_thanh", "type": "PART_OF", "target": "pl_thang_long", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-012", "c4-013"], "relation_id": "r4_025"}
+{"source": "pl_cam_thanh", "type": "PART_OF", "target": "pl_long_thanh", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-012"], "relation_id": "r4_026"}
+{"source": "p_ly_nhan_tong", "type": "REBUILT", "target": "pl_thang_long", "year": 1078, "year_to": null, "evidence_chunk_ids": ["c4-010", "c4-011"], "note": "tiếp tục sửa chữa kinh thành", "relation_id": "r4_027"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "i_han_lam_vien", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-018"], "note": "lập đầu tiên ở nước ta dưới Lý Nhân Tông", "relation_id": "r4_028"}
+{"source": "p_ly_nhan_tong", "type": "ESTABLISHED", "target": "i_han_lam_vien", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-018"], "relation_id": "r4_029"}
+{"source": "p_mac_hien_tich", "type": "HELD_OFFICE", "target": "i_han_lam_vien", "year": 1086, "year_to": null, "evidence_chunk_ids": ["c4-018", "c4-039"], "office": "Hàn lâm học sĩ", "relation_id": "r4_030"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "i_khu_mat_vien", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020"], "relation_id": "r4_031"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "i_quoc_tu_giam", "year": 1076, "year_to": null, "evidence_chunk_ids": ["c4-022"], "relation_id": "r4_032"}
+{"source": "p_ly_thanh_tong", "type": "ESTABLISHED", "target": "i_quoc_tu_giam", "year": 1076, "year_to": null, "evidence_chunk_ids": ["c4-022"], "relation_id": "r4_033"}
+{"source": "p_ly_thanh_tong", "type": "LED", "target": "e_lap_quoc_tu_giam_1076", "year": 1076, "year_to": null, "evidence_chunk_ids": ["c4-022"], "relation_id": "r4_034"}
+{"source": "p_ly_cong_uan", "type": "APPOINTED", "target": "p_tran_cao", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-019", "c4-034"], "office": "Tướng công (Tể tướng)", "relation_id": "r4_035"}
+{"source": "p_ly_thuong_kiet", "type": "HELD_OFFICE", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-019"], "office": "Thái phó Phụ quốc Thượng tướng quân dưới Lý Thánh Tông", "relation_id": "r4_036"}
+{"source": "p_ly_dao_thanh", "type": "HELD_OFFICE", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-019", "c4-033"], "office": "Thái phó Bình chương quân quốc trọng sự; giữ chức nhiều chục năm", "relation_id": "r4_037"}
+{"source": "p_to_hien_thanh", "type": "HELD_OFFICE", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-019"], "office": "Nhập nội kiểm hiệu Thái phó Bình chương quân quốc trọng sự dưới Lý Anh Tông", "relation_id": "r4_038"}
+{"source": "p_ly_cong_binh", "type": "HELD_OFFICE", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033"], "office": "Tể tướng nhiều chục năm dưới Lý Anh Tông và Lý Cao Tông", "relation_id": "r4_039"}
+{"source": "o_a_tuong", "type": "RANKS_BELOW", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-019"], "relation_id": "r4_040"}
+{"source": "o_hanh_khien", "type": "RANKS_BELOW", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-019"], "relation_id": "r4_041"}
+{"source": "i_khu_mat_vien", "type": "RANKS_BELOW", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020"], "relation_id": "r4_042"}
+{"source": "i_luc_bo", "type": "RANKS_BELOW", "target": "o_te_tuong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020"], "relation_id": "r4_043"}
+{"source": "i_bo_ho", "type": "PART_OF", "target": "i_luc_bo", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020"], "relation_id": "r4_044"}
+{"source": "i_bo_le", "type": "PART_OF", "target": "i_luc_bo", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020"], "relation_id": "r4_045"}
+{"source": "i_bo_lai", "type": "PART_OF", "target": "i_luc_bo", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020", "c4-021"], "relation_id": "r4_046"}
+{"source": "i_bo_binh", "type": "PART_OF", "target": "i_luc_bo", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-021"], "relation_id": "r4_047"}
+{"source": "i_bo_hinh", "type": "PART_OF", "target": "i_luc_bo", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-021"], "relation_id": "r4_048"}
+{"source": "i_bo_cong", "type": "PART_OF", "target": "i_luc_bo", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-021"], "relation_id": "r4_049"}
+{"source": "p_nguyen_cong_bat", "type": "HELD_OFFICE", "target": "o_thuong_thu", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020", "c4-021"], "office": "Hình bộ Thượng thư dưới Lý Nhân Tông", "relation_id": "r4_050"}
+{"source": "p_mac_hien_tich", "type": "HELD_OFFICE", "target": "o_thuong_thu", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-020"], "office": "Thượng thư dưới Lý Nhân Tông", "relation_id": "r4_051"}
+{"source": "p_ly_cong_uan", "type": "LED", "target": "e_doi_10_dao_24_lo_1010", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-023"], "relation_id": "r4_052"}
+{"source": "pl_co_phap", "type": "RENAMED_TO", "target": "pl_thien_duc", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-023"], "relation_id": "r4_053"}
+{"source": "pl_hoa_lu", "type": "RENAMED_TO", "target": "pl_truong_yen", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-023"], "relation_id": "r4_054"}
+{"source": "pl_hoan_chau", "type": "RENAMED_TO", "target": "pl_nghe_an", "year": 1036, "year_to": null, "evidence_chunk_ids": ["c4-023"], "relation_id": "r4_055"}
+{"source": "pl_ai_chau", "type": "RENAMED_TO", "target": "pl_thanh_hoa", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-023"], "relation_id": "r4_056"}
+{"source": "p_ly_thai_tong", "type": "APPOINTED", "target": "p_ly_nhat_quang", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-028"], "office": "Tri châu Nghệ An, giữ 16 năm", "relation_id": "r4_057"}
+{"source": "p_ly_nhat_quang", "type": "GOVERNED", "target": "pl_nghe_an", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-025", "c4-028"], "note": "khai phá mở mang 6 huyện, 4 trường, 60 giáp, 46.450 hộ", "relation_id": "r4_058"}
+{"source": "g_ho_than", "type": "CONTROLLED", "target": "pl_lang_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-028", "c4-058"], "relation_id": "r4_059"}
+{"source": "g_ho_ha", "type": "CONTROLLED", "target": "pl_vi_long", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-028", "c4-059"], "relation_id": "r4_060"}
+{"source": "g_ho_nung", "type": "CONTROLLED", "target": "pl_quang_nguyen", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-028", "c4-061"], "note": "dòng họ có thế lực nhất vùng Quảng Nguyên", "relation_id": "r4_061"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "c_ki_mi", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-028"], "note": "cho tù trưởng thế tập cai quản miền biên viễn nhưng phải thần phục, cống phú", "relation_id": "r4_062"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "c_hoanh_dau", "year": 1042, "year_to": null, "evidence_chunk_ids": ["c4-029", "c4-045"], "note": "cho quan thu thuế được lấy thêm 1 phần, quản giáp và chủ đô cùng chịu tội nếu thông đồng thu quá lệ", "relation_id": "r4_063"}
+{"source": "p_ly_thai_tong", "type": "ESTABLISHED", "target": "c_hoanh_dau", "year": 1042, "year_to": null, "evidence_chunk_ids": ["c4-045", "c4-056"], "relation_id": "r4_064"}
+{"source": "c_tuyen_cu", "type": "PART_OF", "target": "c_phuong_thuc_tuyen_dung", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-030"], "relation_id": "r4_065"}
+{"source": "c_nhiem_tu", "type": "PART_OF", "target": "c_phuong_thuc_tuyen_dung", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-030"], "relation_id": "r4_066"}
+{"source": "c_nop_tien", "type": "PART_OF", "target": "c_phuong_thuc_tuyen_dung", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-030"], "relation_id": "r4_067"}
+{"source": "c_khoa_cu", "type": "PART_OF", "target": "c_phuong_thuc_tuyen_dung", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-030"], "relation_id": "r4_068"}
+{"source": "c_khoa_cu", "type": "RANKS_BELOW", "target": "c_tuyen_cu", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-041"], "note": "khoa cử mới bắt đầu, tỷ trọng không đáng kể so với tuyển cử và nhiệm tử", "relation_id": "r4_069"}
+{"source": "p_ly_cong_uan", "type": "ESTABLISHED", "target": "c_quy_toc_hoa", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-032", "c4-033", "c4-034"], "note": "phong vương cho hoàng tử, ban chức tước cho thân tộc", "relation_id": "r4_070"}
+{"source": "p_ly_cong_uan", "type": "APPOINTED", "target": "p_ly_thai_tong", "year": 1010, "year_to": null, "evidence_chunk_ids": ["c4-032"], "office": "Hoàng thái tử, Khai Thiên vương", "relation_id": "r4_071"}
+{"source": "g_nha_ly", "type": "ENNOBLED", "target": "p_ly_thuong_kiet", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033", "c4-034"], "note": "vốn họ Ngô, đổi họ Lý, ban Thiên tử nghĩa đệ", "relation_id": "r4_072"}
+{"source": "g_nha_ly", "type": "ENNOBLED", "target": "p_do_anh_vu", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033", "c4-034"], "note": "ban Thiên tử tứ tính", "relation_id": "r4_073"}
+{"source": "g_nha_ly", "type": "ENNOBLED", "target": "p_phi_cong_tin", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033", "c4-034"], "note": "đổi họ Phí sang họ Lý, được ra vào cung cấm tâu bày mọi việc", "relation_id": "r4_074"}
+{"source": "g_nha_ly", "type": "ENNOBLED", "target": "p_do_kinh_tu", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033", "c4-034"], "note": "ban quốc tính họ Lý", "relation_id": "r4_075"}
+{"source": "g_nha_ly", "type": "ENNOBLED", "target": "p_mau_du_do", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033", "c4-034"], "note": "phò giúp Lý Thần Tông, mang họ Lý", "relation_id": "r4_076"}
+{"source": "p_do_kinh_tu", "type": "ASSISTED", "target": "p_ly_anh_tong", "year": 1184, "year_to": null, "evidence_chunk_ids": ["c4-033"], "note": "cùng Tô Hiến Thành làm phụ chính; 1184 ban hiệu đế sư", "relation_id": "r4_077"}
+{"source": "p_to_hien_thanh", "type": "ASSISTED", "target": "p_ly_anh_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-033"], "note": "phụ chính cho vua Lý Anh Tông", "relation_id": "r4_078"}
+{"source": "p_mau_du_do", "type": "SUPPORTED", "target": "p_ly_than_tong", "year": 1128, "year_to": null, "evidence_chunk_ids": ["c4-033", "c4-035"], "note": "phò giúp khi lên ngôi, phong Gián nghị đại phu", "relation_id": "r4_079"}
+{"source": "p_ngo_si_lien", "type": "EVALUATED", "target": "c_quy_toc_hoa", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-034"], "note": "phê phán việc phong tước cao cho người ngoại thích không có tài", "relation_id": "r4_080"}
+{"source": "p_do_anh_vu", "type": "SERVED_UNDER", "target": "p_ly_anh_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-034"], "note": "em Đỗ Thái hậu, gây thanh thế lớn, khuynh loát triều đình", "relation_id": "r4_081"}
+{"source": "i_cam_quan", "type": "SUPPRESSED", "target": "p_do_anh_vu", "year": 1150, "year_to": null, "evidence_chunk_ids": ["c4-048"], "relation_id": "r4_082"}
+{"source": "p_ly_thai_tong", "type": "APPOINTED", "target": "p_le_phung_hieu", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-035"], "office": "Đô thống Thượng tướng quân, tước hầu", "relation_id": "r4_083"}
+{"source": "p_le_phung_hieu", "type": "LED", "target": "e_dep_loan_tam_vuong_1028", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-025", "c4-048"], "role": "chỉ huy cấm quân dẹp loạn ba vương", "relation_id": "r4_084"}
+{"source": "p_le_phung_hieu", "type": "SUPPORTED", "target": "p_ly_thai_tong", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-035", "c4-048"], "relation_id": "r4_085"}
+{"source": "p_ly_nhan_nghia", "type": "PARTICIPATED_IN", "target": "e_dep_loan_tam_vuong_1028", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-035"], "relation_id": "r4_086"}
+{"source": "p_ly_thai_tong", "type": "DEFEATED", "target": "p_khai_quoc_vuong", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-048"], "note": "đánh dẹp ở phủ Trường Yên", "relation_id": "r4_087"}
+{"source": "p_khai_quoc_vuong", "type": "BASED_AT", "target": "pl_truong_yen", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-032", "c4-048"], "relation_id": "r4_088"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "c_khao_khoa", "year": 1051, "year_to": null, "evidence_chunk_ids": ["c4-042"], "relation_id": "r4_089"}
+{"source": "p_ly_nhan_tong", "type": "LED", "target": "e_khoa_thi_1075", "year": 1075, "year_to": null, "evidence_chunk_ids": ["c4-031", "c4-038"], "relation_id": "r4_090"}
+{"source": "p_le_van_thinh", "type": "PARTICIPATED_IN", "target": "e_khoa_thi_1075", "year": 1075, "year_to": null, "evidence_chunk_ids": ["c4-038", "c4-040"], "role": "đỗ đầu, người khai khoa", "relation_id": "r4_091"}
+{"source": "p_mac_hien_tich", "type": "PARTICIPATED_IN", "target": "e_khoa_thi_1086", "year": 1086, "year_to": null, "evidence_chunk_ids": ["c4-039", "c4-040"], "role": "đỗ đầu, bổ Hàn lâm học sĩ", "relation_id": "r4_092"}
+{"source": "g_nha_ly", "type": "CONTINUED_LEGACY_OF", "target": "g_nha_tien_le", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-016", "c4-043"], "relation_id": "r4_093"}
+{"source": "g_nha_ly", "type": "CONTINUED_LEGACY_OF", "target": "g_nha_dinh", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-043"], "relation_id": "r4_094"}
+{"source": "p_van_hanh", "type": "HELD_OFFICE", "target": "i_tang_quan", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-043"], "office": "Quốc sư dưới Đinh - Tiền Lê", "relation_id": "r4_095"}
+{"source": "p_ly_cong_uan", "type": "ESTABLISHED", "target": "i_cam_quan", "year": 1011, "year_to": null, "evidence_chunk_ids": ["c4-047"], "note": "đặt quân Tả hữu túc xạ, mỗi đội 500 người", "relation_id": "r4_096"}
+{"source": "p_ly_thai_tong", "type": "ESTABLISHED", "target": "i_cam_quan", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-047"], "note": "đặt 10 vệ cấm quân; 1051 đặt Tùy xa long quân", "relation_id": "r4_097"}
+{"source": "p_ly_thanh_tong", "type": "ESTABLISHED", "target": "i_cam_quan", "year": 1059, "year_to": null, "evidence_chunk_ids": ["c4-047"], "note": "định quân hiệu, cấm quân thích ba chữ Thiên tử quân", "relation_id": "r4_098"}
+{"source": "p_ly_nhan_tong", "type": "REORGANIZED", "target": "i_cam_quan", "year": 1104, "year_to": null, "evidence_chunk_ids": ["c4-047"], "note": "định lại binh hiệu", "relation_id": "r4_099"}
+{"source": "p_le_phung_hieu", "type": "COMMANDED", "target": "i_cam_quan", "year": 1028, "year_to": null, "evidence_chunk_ids": ["c4-048"], "note": "Vũ vệ tướng quân chỉ huy cấm vệ dẹp loạn Tam vương", "relation_id": "r4_100"}
+{"source": "p_ly_thuong_kiet", "type": "COMMANDED", "target": "i_cam_quan", "year": 1075, "year_to": null, "evidence_chunk_ids": ["c4-048"], "note": "kết hợp quân các châu lộ, tiên phát chế nhân 1075, quyết chiến Như Nguyệt 1077", "relation_id": "r4_101"}
+{"source": "p_ly_thuong_kiet", "type": "LED", "target": "e_chong_tong_1075_1077", "year": 1075, "year_to": null, "evidence_chunk_ids": ["c4-048", "c4-051"], "relation_id": "r4_102"}
+{"source": "p_ly_thuong_kiet", "type": "DEFEATED", "target": "g_nha_tong", "year": 1077, "year_to": null, "evidence_chunk_ids": ["c4-048", "c4-051"], "relation_id": "r4_103"}
+{"source": "e_chong_tong_1075_1077", "type": "HAPPENED_AT", "target": "pl_nhu_nguyet", "year": 1077, "year_to": null, "evidence_chunk_ids": ["c4-048"], "relation_id": "r4_104"}
+{"source": "p_ly_than_tong", "type": "ESTABLISHED", "target": "c_ngu_binh_u_nong", "year": 1128, "year_to": null, "evidence_chunk_ids": ["c4-049"], "note": "đặt lệ quân lính các lộ thay phiên mỗi tháng, hết hạn về làm ruộng", "relation_id": "r4_105"}
+{"source": "i_quan_dia_phuong", "type": "PRACTICES", "target": "c_ngu_binh_u_nong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-049"], "note": "phải tự túc lương, chỉ cấm binh được hưởng lương lộc", "relation_id": "r4_106"}
+{"source": "p_ngo_thi_si", "type": "EVALUATED", "target": "c_ngu_binh_u_nong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-049"], "note": "đánh giá cao chế độ tự túc binh cường, không tốn phí nuôi lính", "relation_id": "r4_107"}
+{"source": "p_ly_thai_tong", "type": "ESTABLISHED", "target": "c_hoang_nam", "year": 1043, "year_to": null, "evidence_chunk_ids": ["c4-050"], "note": "cấm nuôi giấu đại nam, ba quan cùng bảo đảm cho một người", "relation_id": "r4_108"}
+{"source": "p_ly_nhan_tong", "type": "ESTABLISHED", "target": "c_hoang_nam", "year": 1083, "year_to": null, "evidence_chunk_ids": ["c4-050"], "note": "kiểm soát lại hoàng nam, định làm ba bậc", "relation_id": "r4_109"}
+{"source": "p_to_hien_thanh", "type": "SERVED_UNDER", "target": "p_ly_anh_tong", "year": 1160, "year_to": null, "evidence_chunk_ids": ["c4-050"], "note": "cùng Phí Công Tín tuyển dân đinh sung quân ngũ", "relation_id": "r4_110"}
+{"source": "p_phi_cong_tin", "type": "SERVED_UNDER", "target": "p_ly_anh_tong", "year": 1160, "year_to": null, "evidence_chunk_ids": ["c4-050"], "relation_id": "r4_111"}
+{"source": "p_phan_huy_chu", "type": "EVALUATED", "target": "g_nha_ly", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-051"], "note": "chiến công dẹp quân Chiêm, phá quân Tống cho thấy binh lực cường thịnh", "relation_id": "r4_112"}
+{"source": "p_ly_thai_tong", "type": "ESTABLISHED", "target": "l_hinh_thu", "year": 1042, "year_to": null, "evidence_chunk_ids": ["c4-053"], "note": "sai quan Trung thư san định luật lệnh, biên thành Hình thư", "relation_id": "r4_113"}
+{"source": "p_ly_thai_tong", "type": "LED", "target": "e_ban_hinh_thu_1042", "year": 1042, "year_to": null, "evidence_chunk_ids": ["c4-053"], "relation_id": "r4_114"}
+{"source": "l_hinh_thu", "type": "PART_OF", "target": "e_ban_hinh_thu_1042", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-053", "c4-054"], "relation_id": "r4_115"}
+{"source": "p_nguyen_khanh_dinh_thang", "type": "OPPOSED", "target": "p_ly_thai_tong", "year": 1035, "year_to": null, "evidence_chunk_ids": ["c4-055"], "note": "cấu kết nhà sư họ Hồ, mưu làm phản khi vua đi dẹp châu Ái", "relation_id": "r4_116"}
+{"source": "p_ly_thai_tong", "type": "EXECUTED", "target": "p_nguyen_khanh_dinh_thang", "year": 1035, "year_to": null, "evidence_chunk_ids": ["c4-055"], "note": "xẻ thịt băm xương ở chợ Tây", "relation_id": "r4_117"}
+{"source": "p_ly_cong_uan", "type": "EXECUTED", "target": "p_dao_khanh_van", "year": 1011, "year_to": null, "evidence_chunk_ids": ["c4-055"], "note": "trốn ở lại Tống, bị bắt trả về, đánh gậy chết", "relation_id": "r4_118"}
+{"source": "p_ly_nhan_nghia", "type": "VISITED", "target": "g_nha_tong", "year": 1011, "year_to": null, "evidence_chunk_ids": ["c4-055"], "note": "cùng Đào Khánh Văn sang đáp lễ vua Tống", "relation_id": "r4_119"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_ly_cong_uan", "year": 1011, "year_to": null, "evidence_chunk_ids": ["c4-055"], "office": "Giao Chỉ quận vương", "relation_id": "r4_120"}
+{"source": "g_nha_ly", "type": "ESTABLISHED", "target": "c_hon_nhan_chinh_tri", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-058", "c4-059"], "relation_id": "r4_121"}
+{"source": "p_ly_cong_uan", "type": "ALLIED_WITH", "target": "p_giap_thua_quy", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-058"], "note": "gả con gái cho tù trưởng động Giáp ở Lạng Châu", "relation_id": "r4_122"}
+{"source": "p_than_thieu_thai", "type": "SON_OF", "target": "p_giap_thua_quy", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-058"], "relation_id": "r4_123"}
+{"source": "p_than_dao_nguyen", "type": "SON_OF", "target": "p_than_thieu_thai", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-058"], "relation_id": "r4_124"}
+{"source": "p_than_thieu_thai", "type": "GOVERNED", "target": "pl_lang_chau", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-058"], "relation_id": "r4_125"}
+{"source": "p_ly_thai_tong", "type": "ALLIED_WITH", "target": "p_than_thieu_thai", "year": 1029, "year_to": null, "evidence_chunk_ids": ["c4-058"], "note": "gả công chúa Bình Dương", "relation_id": "r4_126"}
+{"source": "p_ly_thai_tong", "type": "ALLIED_WITH", "target": "p_le_tong_thuan", "year": 1036, "year_to": null, "evidence_chunk_ids": ["c4-059"], "note": "gả công chúa Kim Thành", "relation_id": "r4_127"}
+{"source": "p_ly_thai_tong", "type": "ALLIED_WITH", "target": "p_ha_thien_lam", "year": 1036, "year_to": null, "evidence_chunk_ids": ["c4-059"], "note": "gả công chúa Trường Ninh", "relation_id": "r4_128"}
+{"source": "p_ly_thai_tong", "type": "ALLIED_WITH", "target": "p_dao_dai_di", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-059"], "note": "lấy con gái làm phi", "relation_id": "r4_129"}
+{"source": "p_ly_nhan_tong", "type": "ALLIED_WITH", "target": "p_ha_di_khanh", "year": 1082, "year_to": null, "evidence_chunk_ids": ["c4-059"], "note": "gả công chúa Khâm Thánh cho châu mục Vị Long", "relation_id": "r4_130"}
+{"source": "g_nam_han", "type": "APPOINTED", "target": "p_nung_dan_phu", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-061"], "office": "thủ lĩnh 10 châu ở Quảng Nguyên", "relation_id": "r4_131"}
+{"source": "p_nung_ton_phuc", "type": "MEMBER_OF", "target": "g_ho_nung", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-061"], "relation_id": "r4_132"}
+{"source": "p_a_nung", "type": "SPOUSE_OF", "target": "p_nung_ton_phuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-061"], "relation_id": "r4_133"}
+{"source": "p_nung_ton_phuc", "type": "OPPOSED", "target": "g_nha_ly", "year": 1038, "year_to": null, "evidence_chunk_ids": ["c4-061"], "note": "không nộp cống, xưng Chiêu Thánh hoàng đế, đổi châu Thảng Do làm nước Trường Sinh", "relation_id": "r4_134"}
+{"source": "p_nung_ton_phuc", "type": "LED", "target": "e_nung_ton_phuc_1038", "year": 1038, "year_to": null, "evidence_chunk_ids": ["c4-061", "c4-062"], "relation_id": "r4_135"}
+{"source": "p_ly_thai_tong", "type": "DEFEATED", "target": "p_nung_ton_phuc", "year": 1039, "year_to": null, "evidence_chunk_ids": ["c4-062"], "relation_id": "r4_136"}
+{"source": "p_ly_thai_tong", "type": "EXECUTED", "target": "p_nung_ton_phuc", "year": 1039, "year_to": null, "evidence_chunk_ids": ["c4-062"], "note": "đóng cũi đưa về Thăng Long chém ở chợ", "relation_id": "r4_137"}
+{"source": "p_nung_tri_cao", "type": "SON_OF", "target": "p_nung_ton_phuc", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-062"], "relation_id": "r4_138"}
+{"source": "p_a_nung", "type": "MOTHER_OF", "target": "p_nung_tri_cao", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-062"], "relation_id": "r4_139"}
+{"source": "p_nung_tri_cao", "type": "LED", "target": "e_nung_tri_cao_1041", "year": 1041, "year_to": null, "evidence_chunk_ids": ["c4-062", "c4-063"], "relation_id": "r4_140"}
+{"source": "p_ly_thai_tong", "type": "SPARED", "target": "p_nung_tri_cao", "year": 1041, "year_to": null, "evidence_chunk_ids": ["c4-062"], "note": "phủ dụ tha tội, cho giữ Quảng Nguyên và bốn động", "relation_id": "r4_141"}
+{"source": "p_ly_thai_tong", "type": "APPOINTED", "target": "p_nung_tri_cao", "year": 1043, "year_to": null, "evidence_chunk_ids": ["c4-062"], "office": "Thái bảo, ban đô ấn", "relation_id": "r4_142"}
+{"source": "p_nung_tri_cao", "type": "OPPOSED", "target": "g_nha_ly", "year": 1048, "year_to": null, "evidence_chunk_ids": ["c4-063"], "relation_id": "r4_143"}
+{"source": "p_quach_dinh_dat", "type": "DEFEATED", "target": "p_nung_tri_cao", "year": 1048, "year_to": null, "evidence_chunk_ids": ["c4-063"], "note": "Trí Cao phải hàng", "relation_id": "r4_144"}
+{"source": "p_nung_tri_cao", "type": "INVADED", "target": "g_nha_tong", "year": 1052, "year_to": null, "evidence_chunk_ids": ["c4-063"], "note": "lập nước Đại Nam, xưng Nhân Huệ hoàng đế, chiếm Ung Châu", "relation_id": "r4_145"}
+{"source": "p_nung_tri_cao", "type": "CAPTURED", "target": "pl_ung_chau", "year": 1052, "year_to": null, "evidence_chunk_ids": ["c4-063"], "relation_id": "r4_146"}
+{"source": "p_nung_tri_cao", "type": "ATTACKED", "target": "pl_quang_chau", "year": 1052, "year_to": null, "evidence_chunk_ids": ["c4-063"], "note": "đánh 5 tuần không lấy được", "relation_id": "r4_147"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_dich_thanh", "year": 1053, "year_to": null, "evidence_chunk_ids": ["c4-063"], "office": "Tuyên huy sứ đô đại đề cử", "relation_id": "r4_148"}
+{"source": "p_dich_thanh", "type": "DEFEATED", "target": "p_nung_tri_cao", "year": 1053, "year_to": null, "evidence_chunk_ids": ["c4-063"], "relation_id": "r4_149"}
+{"source": "g_dai_ly", "type": "KILLED", "target": "p_nung_tri_cao", "year": 1053, "year_to": null, "evidence_chunk_ids": ["c4-063"], "note": "chém đầu dâng vua Tống", "relation_id": "r4_150"}
+{"source": "g_nha_tong", "type": "EXECUTED", "target": "p_a_nung", "year": 1053, "year_to": null, "evidence_chunk_ids": ["c4-063"], "note": "bắt mẹ, em và hai con đem về kinh đô Tống giết; họ Nùng bị diệt", "relation_id": "r4_151"}
+{"source": "g_nha_ly", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": 1010, "year_to": 1073, "evidence_chunk_ids": ["c4-064"], "note": "23 đoàn sứ bộ trong 63 năm đầu, từ Lý Thái Tổ đến Lý Nhân Tông", "relation_id": "r4_152"}
+{"source": "p_dao_thac_phu", "type": "VISITED", "target": "g_nha_tong", "year": 1012, "year_to": null, "evidence_chunk_ids": ["c4-064"], "note": "dẫn đầu sứ bộ năm 1012", "relation_id": "r4_153"}
+{"source": "p_chuong_dinh", "type": "VISITED", "target": "g_nha_ly", "year": 1029, "year_to": null, "evidence_chunk_ids": ["c4-065"], "note": "điếu tang Lý Thái Tổ, phong Lý Thái Tông làm Quận vương", "relation_id": "r4_154"}
+{"source": "p_to_yen_the", "type": "VISITED", "target": "g_nha_ly", "year": 1055, "year_to": null, "evidence_chunk_ids": ["c4-065"], "note": "điếu Lý Thái Tông, phong Lý Thánh Tông làm Giao Chỉ quận vương", "relation_id": "r4_155"}
+{"source": "p_khang_ve", "type": "VISITED", "target": "g_nha_ly", "year": 1073, "year_to": null, "evidence_chunk_ids": ["c4-065"], "note": "điếu Lý Thánh Tông, phong Lý Nhân Tông làm Giao Chỉ quận vương", "relation_id": "r4_156"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_ly_thai_tong", "year": 1029, "year_to": null, "evidence_chunk_ids": ["c4-065"], "office": "Quận vương", "relation_id": "r4_157"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_ly_thanh_tong", "year": 1055, "year_to": null, "evidence_chunk_ids": ["c4-065"], "office": "Giao Chỉ quận vương", "relation_id": "r4_158"}
+{"source": "g_nha_tong", "type": "APPOINTED", "target": "p_ly_nhan_tong", "year": 1073, "year_to": null, "evidence_chunk_ids": ["c4-065"], "office": "Giao Chỉ quận vương", "relation_id": "r4_159"}
+{"source": "g_nha_ly", "type": "TRADED_WITH", "target": "g_nha_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-065"], "note": "trao đổi hằng ngày tại Bạc dịch trường", "relation_id": "r4_160"}
+{"source": "pl_bac_dich_truong", "type": "TRADE_POINT_OF", "target": "g_nha_ly", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-065"], "relation_id": "r4_161"}
+{"source": "g_nha_tong", "type": "THREATENED", "target": "g_dai_viet", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-064", "c4-071"], "note": "ý đồ thôn tính chưa hết; hẹn cùng Chiêm Thành phối hợp tấn công", "relation_id": "r4_162"}
+{"source": "g_chiem_thanh", "type": "RAIDED", "target": "g_dai_viet", "year": 1020, "year_to": null, "evidence_chunk_ids": ["c4-066", "c4-067"], "note": "quấy rối châu Hoan, châu Ái; 1020 đóng ở núi Long Tỵ", "relation_id": "r4_163"}
+{"source": "p_harivarman_iii", "type": "SENT_ENVOY_TO", "target": "g_nha_ly", "year": 1011, "year_to": null, "evidence_chunk_ids": ["c4-067"], "note": "cống sư tử", "relation_id": "r4_164"}
+{"source": "p_harivarman_iii", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-066", "c4-067"], "relation_id": "r4_165"}
+{"source": "p_paramesvaravarman_ii", "type": "RAIDED", "target": "g_dai_co_viet", "year": 1020, "year_to": null, "evidence_chunk_ids": ["c4-067"], "relation_id": "r4_166"}
+{"source": "p_ly_thai_tong", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 1020, "year_to": null, "evidence_chunk_ids": ["c4-067", "c4-070"], "note": "Lý Phật Mã cùng Đào Thạc Phu đánh ở trại Bố Chính, tướng Chiêm Bố Linh chết trận", "relation_id": "r4_167"}
+{"source": "p_dao_thac_phu", "type": "SERVED_UNDER", "target": "p_ly_thai_tong", "year": 1020, "year_to": null, "evidence_chunk_ids": ["c4-067"], "relation_id": "r4_168"}
+{"source": "p_vikrantavarman_iv", "type": "SUCCEEDED_BY", "target": "p_jaya_sinhavarman_ii", "year": 1041, "year_to": null, "evidence_chunk_ids": ["c4-068", "c4-069"], "relation_id": "r4_169"}
+{"source": "p_jaya_sinhavarman_ii", "type": "RAIDED", "target": "g_dai_viet", "year": 1043, "year_to": null, "evidence_chunk_ids": ["c4-069"], "relation_id": "r4_170"}
+{"source": "p_jaya_sinhavarman_ii", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-069"], "note": "dâng voi thuần ba con", "relation_id": "r4_171"}
+{"source": "g_chiem_thanh", "type": "BROKE_RELATIONS_WITH", "target": "g_nha_ly", "year": 1028, "year_to": 1043, "evidence_chunk_ids": ["c4-069"], "note": "tuyệt giao 16 năm", "relation_id": "r4_172"}
+{"source": "p_dao_xu_trung", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 1043, "year_to": null, "evidence_chunk_ids": ["c4-069"], "note": "dẹp yên 'giặc gió mùa'", "relation_id": "r4_173"}
+{"source": "p_ly_thai_tong", "type": "LED", "target": "e_danh_chiem_1044", "year": 1044, "year_to": null, "evidence_chunk_ids": ["c4-069", "c4-070"], "relation_id": "r4_174"}
+{"source": "p_quach_gia_di", "type": "KILLED", "target": "p_jaya_sinhavarman_ii", "year": 1044, "year_to": null, "evidence_chunk_ids": ["c4-070"], "note": "chém đầu vua Chiêm Sạ Đẩu tại trận", "relation_id": "r4_175"}
+{"source": "p_jaya_sinhavarman_ii", "type": "SUCCEEDED_BY", "target": "p_jaya_paramesvaravarman_i", "year": 1044, "year_to": null, "evidence_chunk_ids": ["c4-070"], "relation_id": "r4_176"}
+{"source": "g_chiem_thanh", "type": "TRIBUTARY_OF", "target": "g_dai_viet", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-070"], "note": "giữ lễ thần phục, triều cống sau 1044", "relation_id": "r4_177"}
+{"source": "p_rudravarman_iii", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": 1065, "year_to": null, "evidence_chunk_ids": ["c4-071"], "note": "hẹn cùng phối hợp tấn công Đại Việt", "relation_id": "r4_178"}
+{"source": "p_rudravarman_iii", "type": "OPPOSED", "target": "g_nha_ly", "year": 1065, "year_to": null, "evidence_chunk_ids": ["c4-071", "c4-072"], "note": "thôi triều cống từ 1065", "relation_id": "r4_179"}
+{"source": "p_ly_thanh_tong", "type": "LED", "target": "e_doi_ten_dai_viet_1054", "year": 1054, "year_to": null, "evidence_chunk_ids": ["c4-072"], "relation_id": "r4_180"}
+{"source": "g_dai_co_viet", "type": "RENAMED_TO", "target": "g_dai_viet", "year": 1054, "year_to": null, "evidence_chunk_ids": ["c4-067", "c4-072"], "note": "Lý Thánh Tông đổi tên nước thành Đại Việt", "relation_id": "r4_181"}
+{"source": "p_ly_thanh_tong", "type": "LED", "target": "e_danh_chiem_1069", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072"], "relation_id": "r4_182"}
+{"source": "p_ly_thanh_tong", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072"], "relation_id": "r4_183"}
+{"source": "p_ly_thanh_tong", "type": "APPOINTED", "target": "p_ly_thuong_kiet", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072"], "office": "Đại tướng quân kiêm Nguyên soái, chỉ huy quân tiên phong", "relation_id": "r4_184"}
+{"source": "p_ly_thanh_tong", "type": "ENTRUSTED", "target": "p_ly_dao_thanh", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072"], "note": "giao việc nước khi thân chinh", "relation_id": "r4_185"}
+{"source": "p_ly_thanh_tong", "type": "ENTRUSTED", "target": "p_y_lan", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072"], "relation_id": "r4_186"}
+{"source": "p_ly_thuong_kiet", "type": "CAPTURED", "target": "p_rudravarman_iii", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072"], "note": "bắt Chế Củ ở biên giới Chân Lạp", "relation_id": "r4_187"}
+{"source": "p_rudravarman_iii", "type": "CEDED_TERRITORY_TO", "target": "g_nha_ly", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072", "c4-073"], "note": "dâng đất ba châu Bố Chính, Địa Lý, Ma Linh", "relation_id": "r4_188"}
+{"source": "pl_bo_chinh", "type": "CEDED_TO", "target": "g_nha_ly", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072", "c4-073"], "relation_id": "r4_189"}
+{"source": "pl_dia_ly", "type": "CEDED_TO", "target": "g_nha_ly", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072", "c4-073"], "relation_id": "r4_190"}
+{"source": "pl_ma_linh", "type": "CEDED_TO", "target": "g_nha_ly", "year": 1069, "year_to": null, "evidence_chunk_ids": ["c4-072", "c4-073"], "relation_id": "r4_191"}
+{"source": "p_rudravarman_iii", "type": "SOUGHT_REFUGE_IN", "target": "g_dai_viet", "year": 1074, "year_to": null, "evidence_chunk_ids": ["c4-074"], "relation_id": "r4_192"}
+{"source": "p_rudravarman_iii", "type": "SUCCEEDED_BY", "target": "p_harivarman_iv", "year": 1074, "year_to": null, "evidence_chunk_ids": ["c4-074"], "relation_id": "r4_193"}
+{"source": "p_harivarman_iv", "type": "SUCCEEDED_BY", "target": "p_parmabodhisatva", "year": 1081, "year_to": null, "evidence_chunk_ids": ["c4-074"], "relation_id": "r4_194"}
+{"source": "p_parmabodhisatva", "type": "SUCCEEDED_BY", "target": "p_indravarman_ii", "year": 1086, "year_to": null, "evidence_chunk_ids": ["c4-074"], "relation_id": "r4_195"}
+{"source": "p_indravarman_ii", "type": "OPPOSED", "target": "g_nha_ly", "year": 1092, "year_to": null, "evidence_chunk_ids": ["c4-074", "c4-075"], "note": "ngầm muốn lấy lại ba châu", "relation_id": "r4_196"}
+{"source": "p_indravarman_ii", "type": "SENT_ENVOY_TO", "target": "g_nha_tong", "year": 1092, "year_to": null, "evidence_chunk_ids": ["c4-075"], "note": "định phối hợp tấn công Đại Việt nhưng Tống bận chống Kim, Liêu", "relation_id": "r4_197"}
+{"source": "p_mac_hien_tich", "type": "SENT_ENVOY_TO", "target": "g_chiem_thanh", "year": 1094, "year_to": null, "evidence_chunk_ids": ["c4-075"], "note": "Hàn lâm học sĩ sang nhắc nhở cống nạp", "relation_id": "r4_198"}
+{"source": "p_ly_thuong_kiet", "type": "LED", "target": "e_danh_chiem_1104", "year": 1104, "year_to": null, "evidence_chunk_ids": ["c4-075"], "relation_id": "r4_199"}
+{"source": "p_ly_thuong_kiet", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 1104, "year_to": null, "evidence_chunk_ids": ["c4-075"], "note": "quân Chiêm phải trả lại ba châu", "relation_id": "r4_200"}
+{"source": "p_indravarman_ii", "type": "SUCCEEDED_BY", "target": "p_harivarman_v", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-076"], "relation_id": "r4_201"}
+{"source": "g_cha_lap", "type": "THREATENED", "target": "g_chiem_thanh", "year": 1129, "year_to": null, "evidence_chunk_ids": ["c4-076"], "note": "uy hiếp, có lúc chiếm đóng Chiêm Thành", "relation_id": "r4_202"}
+{"source": "g_chiem_thanh", "type": "ALLIED_WITH", "target": "g_cha_lap", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-076"], "note": "có lúc câu kết đem quân cướp phá vùng giáp ranh Đại Việt", "relation_id": "r4_203"}
+{"source": "p_ly_cong_binh", "type": "DEFEATED", "target": "g_chiem_thanh", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-076"], "note": "Thái úy đi đánh dẹp nhiều lần", "relation_id": "r4_204"}
+{"source": "p_jaya_harivarman_i", "type": "DEFEATED", "target": "g_cha_lap", "year": 1160, "year_to": null, "evidence_chunk_ids": ["c4-076"], "note": "chống Chân Lạp, đến 1160 lập lại nền thống trị", "relation_id": "r4_205"}
+{"source": "p_jaya_harivarman_i", "type": "ALLIED_WITH", "target": "p_ly_anh_tong", "year": 1154, "year_to": null, "evidence_chunk_ids": ["c4-077"], "note": "tuyển thiếu nữ Chiêm dâng vua Lý", "relation_id": "r4_206"}
+{"source": "g_chiem_thanh", "type": "RAIDED", "target": "pl_nghe_an", "year": 1166, "year_to": 1218, "evidence_chunk_ids": ["c4-077", "c4-078"], "relation_id": "r4_207"}
+{"source": "p_ly_anh_tong", "type": "APPOINTED", "target": "p_to_hien_thanh", "year": 1167, "year_to": null, "evidence_chunk_ids": ["c4-077"], "office": "Thái úy, mang quân đi đánh Chiêm Thành", "relation_id": "r4_208"}
+{"source": "p_to_hien_thanh", "type": "LED", "target": "e_danh_chiem_1167", "year": 1167, "year_to": null, "evidence_chunk_ids": ["c4-077"], "relation_id": "r4_209"}
+{"source": "p_to_hien_thanh", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 1167, "year_to": null, "evidence_chunk_ids": ["c4-077"], "note": "đưa thư quở trách, vua Chiêm xin hòa", "relation_id": "r4_210"}
+{"source": "p_jaya_indravarman_iv", "type": "ATTACKED", "target": "g_cha_lap", "year": null, "year_to": null, "evidence_chunk_ids": ["c4-078"], "note": "đem quân đánh Chân Lạp, cướp phá", "relation_id": "r4_211"}
+{"source": "g_cha_lap", "type": "CAPTURED", "target": "p_jaya_indravarman_iv", "year": 1190, "year_to": null, "evidence_chunk_ids": ["c4-078"], "relation_id": "r4_212"}
+{"source": "p_bo_tri", "type": "SENT_ENVOY_TO", "target": "g_nha_ly", "year": 1194, "year_to": null, "evidence_chunk_ids": ["c4-078"], "relation_id": "r4_213"}
+{"source": "p_ly_cao_tong", "type": "APPOINTED", "target": "p_bo_tri", "year": 1199, "year_to": null, "evidence_chunk_ids": ["c4-078"], "note": "sai sứ sang phong cho Bố Trì", "relation_id": "r4_214"}
+{"source": "p_ly_bat_nhiem", "type": "DEFEATED", "target": "g_chiem_thanh", "year": 1216, "year_to": 1218, "evidence_chunk_ids": ["c4-078"], "note": "Châu bá Nghệ An đánh quân Chiêm và Chân Lạp cướp phá", "relation_id": "r4_215"}

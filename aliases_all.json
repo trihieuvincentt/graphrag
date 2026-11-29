@@ -1,0 +1,6228 @@
+{
+  "p_khuc_thua_du": {
+    "name": "Khúc Thừa Dụ",
+    "type": "Person",
+    "aliases": [
+      "Khúc Tiên chúa",
+      "Thừa Dụ"
+    ],
+    "description": "Hào trưởng Hồng Châu, năm 905 giành quyền tự chủ, đặt nền móng cho họ Khúc",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-011",
+      "c1-012",
+      "c1-018",
+      "c2-001"
+    ]
+  },
+  "p_khuc_hao": {
+    "name": "Khúc Hạo",
+    "type": "Person",
+    "aliases": [
+      "Khúc Trung chúa"
+    ],
+    "description": "Con Khúc Thừa Dụ, nối nghiệp năm 907, cải cách hành chính, thuế khoá",
+    "chapters": [
+      "c1",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-012",
+      "c1-013",
+      "c1-014",
+      "c1-016",
+      "c1-017",
+      "c1-018",
+      "c4-026",
+      "c4-027"
+    ]
+  },
+  "p_khuc_thua_my": {
+    "name": "Khúc Thừa Mỹ",
+    "type": "Person",
+    "aliases": [
+      "Khúc Hậu chúa",
+      "Hậu chúa",
+      "Thừa Mỹ"
+    ],
+    "description": "Con Khúc Hạo, bị Nam Hán đánh bại và bắt năm 930",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-016",
+      "c1-017",
+      "c1-018",
+      "c1-020"
+    ]
+  },
+  "p_duong_dinh_nghe": {
+    "name": "Dương Đình Nghệ",
+    "type": "Person",
+    "aliases": [
+      "Dương Diên Nghệ",
+      "Diên Nghệ",
+      "Đình Nghệ"
+    ],
+    "description": "Tướng họ Khúc, đánh đuổi Nam Hán năm 931, bị Kiều Công Tiễn giết năm 937",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-020",
+      "c1-021",
+      "c1-022",
+      "c1-023",
+      "c1-025",
+      "c1-026",
+      "c1-027",
+      "c1-033",
+      "c2-001",
+      "c2-005",
+      "c2-007",
+      "c2-010",
+      "c2-013",
+      "c2-030",
+      "c2-038"
+    ]
+  },
+  "p_kieu_cong_tien": {
+    "name": "Kiều Công Tiễn",
+    "type": "Person",
+    "aliases": [
+      "Công Tiễn"
+    ],
+    "description": "Nha tướng của Dương Đình Nghệ, giết chủ đoạt quyền năm 937, cầu cứu Nam Hán",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-022",
+      "c1-023",
+      "c1-026",
+      "c1-027",
+      "c1-028",
+      "c1-029",
+      "c1-030",
+      "c1-032",
+      "c1-033",
+      "c1-039",
+      "c2-010"
+    ]
+  },
+  "p_kieu_cong_han": {
+    "name": "Kiều Công Hãn",
+    "type": "Person",
+    "aliases": [
+      "Kiều Tam Chế"
+    ],
+    "description": "Hào trưởng châu Phong, cháu Kiều Công Tiễn nhưng theo Ngô Quyền",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c2-038"
+    ]
+  },
+  "p_ngo_quyen": {
+    "name": "Ngô Quyền",
+    "type": "Person",
+    "aliases": [
+      "Tiền Ngô vương",
+      "Tiền Ngô (vương)",
+      "Ngô Tiên chúa"
+    ],
+    "description": "Sinh năm 898 ở Đường Lâm, con rể Dương Đình Nghệ, thắng quân Nam Hán ở Bạch Đằng năm 938",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-022",
+      "c1-023",
+      "c1-024",
+      "c1-025",
+      "c1-026",
+      "c1-027",
+      "c1-028",
+      "c1-029",
+      "c1-030",
+      "c1-031",
+      "c1-032",
+      "c1-033",
+      "c1-034",
+      "c1-035",
+      "c1-036",
+      "c1-037",
+      "c1-038",
+      "c1-039",
+      "c1-040",
+      "c2-001",
+      "c2-002",
+      "c2-003",
+      "c2-004",
+      "c2-005",
+      "c2-006",
+      "c2-007",
+      "c2-009",
+      "c2-010",
+      "c2-011",
+      "c2-012",
+      "c2-013",
+      "c2-016",
+      "c2-020",
+      "c3-007",
+      "c3-010"
+    ]
+  },
+  "p_ngo_man": {
+    "name": "Ngô Mân",
+    "type": "Person",
+    "aliases": [],
+    "description": "Cha Ngô Quyền, Châu mục châu Đường Lâm",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-024"
+    ]
+  },
+  "p_ngo_xuong_ngap": {
+    "name": "Ngô Xương Ngập",
+    "type": "Person",
+    "aliases": [
+      "Xương Ngập",
+      "Thiên Sách vương"
+    ],
+    "description": "Con trai Ngô Quyền, chỉ huy cánh quân dọc sông Cấm",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-031",
+      "c1-035",
+      "c1-036",
+      "c2-006",
+      "c2-009",
+      "c2-011",
+      "c2-012",
+      "c2-015",
+      "c2-016"
+    ]
+  },
+  "p_duong_tam_kha": {
+    "name": "Dương Tam Kha",
+    "type": "Person",
+    "aliases": [
+      "Tam Kha",
+      "Bình vương",
+      "Trương Dương công"
+    ],
+    "description": "Con Dương Đình Nghệ, em vợ Ngô Quyền, chỉ huy thuỷ binh tả ngạn Bạch Đằng",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c1-031",
+      "c1-035",
+      "c1-036",
+      "c2-009",
+      "c2-010",
+      "c2-011",
+      "c2-012",
+      "c2-014",
+      "c2-016",
+      "c2-029",
+      "c3-028"
+    ]
+  },
+  "p_duong_phuong_lan": {
+    "name": "Dương Phương Lan",
+    "type": "Person",
+    "aliases": [],
+    "description": "Người bạn đời của Ngô Quyền",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-031"
+    ]
+  },
+  "p_dinh_cong_tru": {
+    "name": "Đinh Công Trứ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thứ sử Hoan Châu thời Dương Đình Nghệ, người Hoa Lư",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-022",
+      "c1-027",
+      "c2-007",
+      "c2-013"
+    ]
+  },
+  "p_pham_bach_ho": {
+    "name": "Phạm Bạch Hổ",
+    "type": "Person",
+    "aliases": [
+      "Phạm Phòng Át"
+    ],
+    "description": "Tướng theo Ngô Quyền, Đô chỉ huy sứ Tiền đạo tướng quân",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c1-031",
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c2-024",
+      "c2-030"
+    ]
+  },
+  "p_do_canh_thac": {
+    "name": "Đỗ Cảnh Thạc",
+    "type": "Person",
+    "aliases": [
+      "Đỗ Cảnh Công"
+    ],
+    "description": "Hào trưởng Đỗ Động, chỉ huy cánh quân hữu ngạn Bạch Đằng",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c1-031",
+      "c1-035",
+      "c1-036",
+      "c2-011",
+      "c2-016",
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c2-039"
+    ]
+  },
+  "p_la_minh": {
+    "name": "Lã Minh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thủ lĩnh ở Liễu Chữ/Siêu Loại, theo Ngô Quyền",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c1-031"
+    ]
+  },
+  "p_pham_chiem": {
+    "name": "Phạm Chiêm",
+    "type": "Person",
+    "aliases": [],
+    "description": "Đứng đầu dòng họ Phạm ở Nam Sách, theo Ngô Quyền",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-027"
+    ]
+  },
+  "p_nguyen_khoan": {
+    "name": "Nguyễn Khoan",
+    "type": "Person",
+    "aliases": [
+      "Nguyễn Thái Bình"
+    ],
+    "description": "Một trong ba anh em họ Nguyễn theo Ngô Quyền",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c4-064"
+    ]
+  },
+  "p_nguyen_thu_tiep": {
+    "name": "Nguyễn Thủ Tiệp",
+    "type": "Person",
+    "aliases": [
+      "Nguyễn Lệnh Công"
+    ],
+    "description": "Một trong ba anh em họ Nguyễn theo Ngô Quyền",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c2-030"
+    ]
+  },
+  "p_nguyen_sieu": {
+    "name": "Nguyễn Siêu",
+    "type": "Person",
+    "aliases": [
+      "Nguyễn Hữu Công"
+    ],
+    "description": "Một trong ba anh em họ Nguyễn theo Ngô Quyền",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c2-038"
+    ]
+  },
+  "p_nguyen_tat_to": {
+    "name": "Nguyễn Tất Tố",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thủ lĩnh trong bộ tham mưu kháng chiến (theo văn bản)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-031"
+    ]
+  },
+  "p_dao_nhuan": {
+    "name": "Đào Nhuận",
+    "type": "Person",
+    "aliases": [],
+    "description": "Dẫn đầu đội binh thuyền địa phương ở Bạch Đằng",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-031",
+      "c1-036"
+    ]
+  },
+  "p_man_thien": {
+    "name": "Man Thiện",
+    "type": "Person",
+    "aliases": [
+      "bà Man Thiện"
+    ],
+    "description": "Mẹ của Trưng Trắc, Trưng Nhị, người Đường Lâm",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-024"
+    ]
+  },
+  "p_trung_trac": {
+    "name": "Trưng Trắc",
+    "type": "Person",
+    "aliases": [],
+    "description": "Nữ anh hùng dân tộc đầu Công nguyên",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-024"
+    ]
+  },
+  "p_trung_nhi": {
+    "name": "Trưng Nhị",
+    "type": "Person",
+    "aliases": [],
+    "description": "Nữ anh hùng dân tộc đầu Công nguyên",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-024"
+    ]
+  },
+  "p_phung_hung": {
+    "name": "Phùng Hưng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Anh hùng người Đường Lâm, khởi nghĩa chống nhà Đường thế kỷ VIII",
+    "chapters": [
+      "c1",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-024",
+      "c4-008"
+    ]
+  },
+  "p_hung_vuong": {
+    "name": "Hùng Vương",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thời đại dựng nước đầu tiên",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-001",
+      "c1-040"
+    ]
+  },
+  "p_le_loi": {
+    "name": "Lê Lợi",
+    "type": "Person",
+    "aliases": [],
+    "description": "Anh hùng trung hưng thứ hai theo Phan Bội Châu",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-040"
+    ]
+  },
+  "p_cao_bien": {
+    "name": "Cao Biền",
+    "type": "Person",
+    "aliases": [
+      "Biền",
+      "Cao vương"
+    ],
+    "description": "Tướng nhà Đường, năm 865 đánh bại Nam Chiếu, xây lại thành Đại La",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-004",
+      "c1-005",
+      "c1-006",
+      "c1-007",
+      "c1-008",
+      "c1-009",
+      "c2-001",
+      "c4-008",
+      "c4-026"
+    ]
+  },
+  "p_cao_tam": {
+    "name": "Cao Tầm",
+    "type": "Person",
+    "aliases": [],
+    "description": "Cháu họ Cao Biền, Tiết độ sứ An Nam 875-878",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-008"
+    ]
+  },
+  "p_tang_con": {
+    "name": "Tăng Cổn",
+    "type": "Person",
+    "aliases": [
+      "Tăng Thượng thư"
+    ],
+    "description": "Tiết độ sứ An Nam 878-892, tác giả Giao Châu ký",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-008",
+      "c1-009"
+    ]
+  },
+  "p_chu_toan_duc": {
+    "name": "Chu Toàn Dục",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tiết độ sứ An Nam từ 892, anh của Chu Toàn Trung",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-009",
+      "c1-010"
+    ]
+  },
+  "p_chu_toan_trung": {
+    "name": "Chu Toàn Trung",
+    "type": "Person",
+    "aliases": [
+      "Chu Ôn"
+    ],
+    "description": "Tướng Hoàng Sào đầu hàng nhà Đường, sau lập nhà Hậu Lương",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-009",
+      "c1-012"
+    ]
+  },
+  "p_doc_co_ton": {
+    "name": "Độc Cô Tổn",
+    "type": "Person",
+    "aliases": [
+      "Ngục Thượng thư"
+    ],
+    "description": "Tiết độ sứ cuối cùng của nhà Đường ở An Nam (905)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-008",
+      "c1-009",
+      "c1-010"
+    ]
+  },
+  "p_thai_tap": {
+    "name": "Thái Tập",
+    "type": "Person",
+    "aliases": [],
+    "description": "Quan nhà Đường giữ thành Tống Bình, chết năm 863 khi Nam Chiếu hạ thành",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-003",
+      "c1-006"
+    ]
+  },
+  "p_phan_suoc": {
+    "name": "Phàn Sước",
+    "type": "Person",
+    "aliases": [],
+    "description": "Mạc phủ của Thái Tập, mang ấn chạy thoát",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-006"
+    ]
+  },
+  "p_truong_nhan": {
+    "name": "Trương Nhân",
+    "type": "Person",
+    "aliases": [],
+    "description": "Được nhà Đường cử sang An Nam năm 864, do dự chưa xuất quân",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-004"
+    ]
+  },
+  "p_duong_tu_tan": {
+    "name": "Dương Tư Tấn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng Nam Chiếu ở lại An Nam với 2 vạn quân",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-004"
+    ]
+  },
+  "p_hoang_sao": {
+    "name": "Hoàng Sào",
+    "type": "Person",
+    "aliases": [],
+    "description": "Lãnh tụ khởi nghĩa nông dân cuối đời Đường, tự xưng Hoàng đế",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-009",
+      "c1-010",
+      "c1-012"
+    ]
+  },
+  "p_luu_an": {
+    "name": "Lưu Ân",
+    "type": "Person",
+    "aliases": [],
+    "description": "Cát cứ Quảng Đông, Quảng Tây, mất năm 911",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-015",
+      "c1-016"
+    ]
+  },
+  "p_luu_nghiem": {
+    "name": "Lưu Nghiễm",
+    "type": "Person",
+    "aliases": [
+      "Lưu Nham",
+      "Lưu Cung",
+      "Nghiễm"
+    ],
+    "description": "Em Lưu Ân, xưng đế lập nhà Nam Hán năm 917",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-015",
+      "c1-016",
+      "c1-017",
+      "c1-021",
+      "c1-029",
+      "c1-037",
+      "c1-038",
+      "c1-040"
+    ]
+  },
+  "p_hoang_thao": {
+    "name": "Hoằng Tháo",
+    "type": "Person",
+    "aliases": [
+      "Lưu Hoằng Tháo",
+      "Vạn vương",
+      "Nam Giao vương"
+    ],
+    "description": "Con trai vua Nam Hán, chỉ huy hạm đội, bị Ngô Quyền giết ở Bạch Đằng 938",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-029",
+      "c1-031",
+      "c1-032",
+      "c1-036",
+      "c1-037",
+      "c1-038",
+      "c1-039"
+    ]
+  },
+  "p_luong_khac_trinh": {
+    "name": "Lương Khắc Trinh",
+    "type": "Person",
+    "aliases": [
+      "Lý Khắc Chính"
+    ],
+    "description": "Tướng Nam Hán bắt Khúc Thừa Mỹ năm 930 (Việt sử tiêu án chép tên Lý Khắc Chính)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-017",
+      "c1-018",
+      "c1-020"
+    ]
+  },
+  "p_ly_thu_dung": {
+    "name": "Lý Thủ Dung",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng tiên phong Nam Hán năm 930",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-017"
+    ]
+  },
+  "p_ly_tien": {
+    "name": "Lý Tiến",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thứ sử Nam Hán ở Giao Châu, bỏ chạy năm 931",
+    "chapters": [
+      "c1",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-018",
+      "c1-020",
+      "c1-021",
+      "c1-033",
+      "c4-070"
+    ]
+  },
+  "p_tran_bao": {
+    "name": "Trần Bảo",
+    "type": "Person",
+    "aliases": [
+      "Trình Bảo"
+    ],
+    "description": "Thừa chỉ Nam Hán, chết trận năm 931 (sử Trung Quốc chép Trình Bảo)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-021",
+      "c1-033"
+    ]
+  },
+  "p_tieu_ich": {
+    "name": "Tiêu Ích",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sùng văn sứ Nam Hán, khuyên vua thận trọng trước Ngô Quyền",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-029"
+    ]
+  },
+  "p_duong_y_tong": {
+    "name": "Đường Ý Tông",
+    "type": "Person",
+    "aliases": [
+      "Ý Tông"
+    ],
+    "description": "Vua Đường (860-873)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-005",
+      "c1-008"
+    ]
+  },
+  "p_duong_hy_tong": {
+    "name": "Đường Hy Tông",
+    "type": "Person",
+    "aliases": [
+      "Hy Tông"
+    ],
+    "description": "Vua Đường (874-879)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-008"
+    ]
+  },
+  "p_duong_ai_de": {
+    "name": "Đường Ai Đế",
+    "type": "Person",
+    "aliases": [
+      "Ai Đế"
+    ],
+    "description": "Vua Đường (904-907)",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-009"
+    ]
+  },
+  "p_le_van_huu": {
+    "name": "Lê Văn Hưu",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sử gia, đánh giá cao công lao Ngô Quyền",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-039",
+      "c2-005",
+      "c2-020",
+      "c3-013"
+    ]
+  },
+  "p_ngo_si_lien": {
+    "name": "Ngô Sĩ Liên",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sử gia, bàn về Ngô Quyền và Lưu Cung",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-040",
+      "c2-005",
+      "c2-010",
+      "c2-012",
+      "c4-034"
+    ]
+  },
+  "p_le_tung": {
+    "name": "Lê Tung",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Việt giám thông khảo tổng luận",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-018",
+      "c1-039"
+    ]
+  },
+  "p_phan_boi_chau": {
+    "name": "Phan Bội Châu",
+    "type": "Person",
+    "aliases": [],
+    "description": "Nhà yêu nước, xếp Ngô Quyền là vị tổ trung hưng",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-040"
+    ]
+  },
+  "p_le_quy_don": {
+    "name": "Lê Quý Đôn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Vân đài loại ngữ",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-011"
+    ]
+  },
+  "p_ngo_thi_si": {
+    "name": "Ngô Thì Sĩ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Việt sử tiêu án",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-020",
+      "c3-016",
+      "c3-018",
+      "c4-049"
+    ]
+  },
+  "p_dang_xuan_bang": {
+    "name": "Đặng Xuân Bảng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Sử học bị khảo",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-034"
+    ]
+  },
+  "p_cao_hung_trung": {
+    "name": "Cao Hùng Trưng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả An Nam chí nguyên",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-006"
+    ]
+  },
+  "p_le_tac": {
+    "name": "Lê Tắc",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả An Nam chí lược",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-016"
+    ]
+  },
+  "g_nha_duong": {
+    "name": "Nhà Đường",
+    "type": "Polity",
+    "aliases": [
+      "nhà Đường",
+      "đế chế Đường"
+    ],
+    "description": "Triều đại đô hộ An Nam, suy yếu từ giữa thế kỷ IX, mất năm 907",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-002",
+      "c1-003",
+      "c1-004",
+      "c1-005",
+      "c1-006",
+      "c1-007",
+      "c1-008",
+      "c1-009",
+      "c1-010",
+      "c1-011",
+      "c1-012",
+      "c1-013",
+      "c1-015",
+      "c1-016",
+      "c1-018",
+      "c1-024",
+      "c2-017",
+      "c3-013"
+    ]
+  },
+  "g_nam_chieu": {
+    "name": "Nam Chiếu",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Nước của các bộ lạc người Lão ở Vân Nam, nhiều lần đánh An Nam",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-002",
+      "c1-003",
+      "c1-004",
+      "c1-005",
+      "c1-006",
+      "c1-008",
+      "c1-009"
+    ]
+  },
+  "g_nam_han": {
+    "name": "Nam Hán",
+    "type": "Polity",
+    "aliases": [
+      "nhà Nam Hán",
+      "triều đình Nam Hán"
+    ],
+    "description": "Tiểu quốc cát cứ Quảng Đông, Quảng Tây (905-971), xâm lược 930 và 938",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-015",
+      "c1-016",
+      "c1-017",
+      "c1-018",
+      "c1-019",
+      "c1-020",
+      "c1-021",
+      "c1-022",
+      "c1-023",
+      "c1-025",
+      "c1-026",
+      "c1-028",
+      "c1-029",
+      "c1-030",
+      "c1-032",
+      "c1-033",
+      "c1-037",
+      "c1-038",
+      "c1-039",
+      "c2-001",
+      "c2-010",
+      "c2-012",
+      "c2-013",
+      "c2-014",
+      "c2-028",
+      "c2-041",
+      "c3-007",
+      "c4-061"
+    ]
+  },
+  "g_hau_luong": {
+    "name": "Hậu Lương",
+    "type": "Polity",
+    "aliases": [
+      "nhà Hậu Lương"
+    ],
+    "description": "Triều đại đầu tiên của Ngũ đại (907-923), do Chu Ôn lập",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-012",
+      "c1-015",
+      "c1-017"
+    ]
+  },
+  "g_ngu_dai": {
+    "name": "Ngũ đại thập quốc",
+    "type": "Polity",
+    "aliases": [
+      "Năm đời mười nước",
+      "Ngũ đại"
+    ],
+    "description": "Thời kỳ loạn lạc ở Trung Hoa (907-960)",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-012",
+      "c1-015",
+      "c1-016",
+      "c2-017",
+      "c3-004"
+    ]
+  },
+  "g_chiem_thanh": {
+    "name": "Chiêm Thành",
+    "type": "Polity",
+    "aliases": [
+      "Chămpa",
+      "người Chiêm",
+      "Champa"
+    ],
+    "description": "Quốc gia phía Nam, từng cướp phá An Nam",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-002",
+      "c1-005",
+      "c1-006",
+      "c1-018",
+      "c2-028",
+      "c2-040",
+      "c3-001",
+      "c3-007",
+      "c3-022",
+      "c3-023",
+      "c3-030",
+      "c3-031",
+      "c3-032",
+      "c3-033",
+      "c3-034",
+      "c3-035",
+      "c3-039",
+      "c3-044",
+      "c3-047",
+      "c4-051",
+      "c4-064",
+      "c4-065",
+      "c4-066",
+      "c4-067",
+      "c4-068",
+      "c4-069",
+      "c4-070",
+      "c4-071",
+      "c4-072",
+      "c4-073",
+      "c4-074",
+      "c4-075",
+      "c4-076",
+      "c4-077",
+      "c4-078"
+    ]
+  },
+  "g_cha_va": {
+    "name": "Chà Và",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Thế lực từng cướp phá An Nam thời Đường",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-002",
+      "c1-005",
+      "c1-006"
+    ]
+  },
+  "g_ho_khuc": {
+    "name": "Họ Khúc",
+    "type": "Polity",
+    "aliases": [
+      "họ Khúc"
+    ],
+    "description": "Dòng họ Hồng Châu lập chính quyền tự chủ đầu tiên (905-930)",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-011",
+      "c1-012",
+      "c1-013",
+      "c1-014",
+      "c1-015",
+      "c1-016",
+      "c1-018",
+      "c1-019",
+      "c1-020",
+      "c1-021",
+      "c1-022",
+      "c1-024",
+      "c1-025",
+      "c2-001",
+      "c2-004",
+      "c2-005",
+      "c2-025",
+      "c2-041",
+      "c4-026",
+      "c4-029"
+    ]
+  },
+  "g_ho_duong": {
+    "name": "Họ Dương",
+    "type": "Polity",
+    "aliases": [
+      "họ Dương"
+    ],
+    "description": "Dòng họ lớn ở Thanh Hoá/châu Ái",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-020",
+      "c1-023",
+      "c1-025",
+      "c1-026",
+      "c1-031",
+      "c2-004",
+      "c2-005",
+      "c2-008",
+      "c2-029",
+      "c2-041",
+      "c3-003",
+      "c4-028"
+    ]
+  },
+  "g_ho_ngo": {
+    "name": "Họ Ngô",
+    "type": "Polity",
+    "aliases": [
+      "họ Ngô"
+    ],
+    "description": "Dòng họ nắm giữ Đường Lâm",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c2-005",
+      "c2-010",
+      "c2-017",
+      "c4-033"
+    ]
+  },
+  "g_ho_kieu": {
+    "name": "Họ Kiều",
+    "type": "Polity",
+    "aliases": [
+      "họ Kiều"
+    ],
+    "description": "Dòng họ nắm giữ Phong Châu",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-028",
+      "c2-008"
+    ]
+  },
+  "g_ho_ly": {
+    "name": "Họ Lý",
+    "type": "Polity",
+    "aliases": [
+      "họ Lý"
+    ],
+    "description": "Dòng họ nắm giữ Cổ Pháp",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c2-008",
+      "c3-048",
+      "c4-004",
+      "c4-005",
+      "c4-030",
+      "c4-033",
+      "c4-034"
+    ]
+  },
+  "g_ho_dinh": {
+    "name": "Họ Đinh",
+    "type": "Polity",
+    "aliases": [
+      "họ Đinh"
+    ],
+    "description": "Dòng họ nắm giữ Hoa Lư",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c2-008",
+      "c2-023",
+      "c3-003",
+      "c3-006"
+    ]
+  },
+  "g_ho_le": {
+    "name": "Họ Lê",
+    "type": "Polity",
+    "aliases": [
+      "họ Lê"
+    ],
+    "description": "Dòng họ nắm giữ Bối Lý",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c2-008",
+      "c3-001",
+      "c4-028",
+      "c4-059"
+    ]
+  },
+  "a_an_nam_do_ho_phu": {
+    "name": "An Nam đô hộ phủ",
+    "type": "AdminUnit",
+    "aliases": [],
+    "description": "Cơ quan đô hộ của nhà Đường",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-004",
+      "c1-005",
+      "c1-015"
+    ]
+  },
+  "a_tinh_hai_quan": {
+    "name": "Tĩnh Hải quân",
+    "type": "AdminUnit",
+    "aliases": [
+      "Tĩnh Hải"
+    ],
+    "description": "Tên gọi từ 866 của An Nam đô hộ phủ; chức Tiết độ sứ",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-005",
+      "c1-009",
+      "c1-011",
+      "c1-012",
+      "c1-015",
+      "c2-012",
+      "c2-035",
+      "c3-026",
+      "c3-029"
+    ]
+  },
+  "pl_dai_la": {
+    "name": "Đại La",
+    "type": "Place",
+    "aliases": [
+      "La Thành",
+      "Tống Bình",
+      "thành Tống Bình"
+    ],
+    "description": "Phủ thành Tống Bình, tức thành Đại La (Hà Nội), trị sở chính quyền đô hộ",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-003",
+      "c1-005",
+      "c1-006",
+      "c1-007",
+      "c1-008",
+      "c1-011",
+      "c1-012",
+      "c1-018",
+      "c1-019",
+      "c1-020",
+      "c1-021",
+      "c1-022",
+      "c1-025",
+      "c1-026",
+      "c1-027",
+      "c1-028",
+      "c1-033",
+      "c2-001",
+      "c2-002",
+      "c2-010",
+      "c2-033",
+      "c3-011",
+      "c3-035",
+      "c3-039",
+      "c4-006",
+      "c4-007",
+      "c4-008",
+      "c4-009",
+      "c4-012",
+      "c4-013",
+      "c4-014",
+      "c4-015",
+      "c4-059"
+    ]
+  },
+  "pl_giao_chau": {
+    "name": "Giao Châu",
+    "type": "Place",
+    "aliases": [
+      "châu Giao"
+    ],
+    "description": "Tên gọi vùng đất An Nam/Việt Nam thời Bắc thuộc; tên gọi cũ của vùng đất Việt Nam",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-004",
+      "c1-006",
+      "c1-008",
+      "c1-010",
+      "c1-016",
+      "c1-017",
+      "c1-018",
+      "c1-019",
+      "c1-020",
+      "c1-021",
+      "c1-022",
+      "c1-026",
+      "c1-028",
+      "c1-029",
+      "c1-030",
+      "c2-016",
+      "c2-017",
+      "c3-005",
+      "c3-012",
+      "c3-026",
+      "c3-028",
+      "c3-029"
+    ]
+  },
+  "pl_an_nam": {
+    "name": "An Nam",
+    "type": "Place",
+    "aliases": [],
+    "description": "Tên gọi vùng đất dưới chính quyền đô hộ nhà Đường",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-003",
+      "c1-004",
+      "c1-005",
+      "c1-006",
+      "c1-007",
+      "c1-008",
+      "c1-009",
+      "c1-010",
+      "c1-012",
+      "c1-013",
+      "c1-015",
+      "c1-016",
+      "c3-004",
+      "c3-012",
+      "c3-026",
+      "c4-026"
+    ]
+  },
+  "pl_ai_chau": {
+    "name": "Ái Châu",
+    "type": "Place",
+    "aliases": [
+      "châu Ái",
+      "Ái Châu"
+    ],
+    "description": "Vùng Thanh Hoá, căn cứ của họ Dương và Ngô Quyền",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-018",
+      "c1-019",
+      "c1-020",
+      "c1-021",
+      "c1-022",
+      "c1-025",
+      "c1-026",
+      "c1-027",
+      "c1-028",
+      "c2-007",
+      "c2-008",
+      "c2-010",
+      "c2-016",
+      "c2-019",
+      "c2-021",
+      "c2-025",
+      "c2-029",
+      "c3-020",
+      "c3-023",
+      "c3-033",
+      "c3-035",
+      "c3-037",
+      "c3-041",
+      "c3-044",
+      "c4-023",
+      "c4-025",
+      "c4-027",
+      "c4-055",
+      "c4-060",
+      "c4-066"
+    ]
+  },
+  "pl_hoan_chau": {
+    "name": "Hoan Châu",
+    "type": "Place",
+    "aliases": [
+      "châu Hoan",
+      "Hoan châu"
+    ],
+    "description": "Vùng Nghệ An - Hà Tĩnh",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-018",
+      "c1-022",
+      "c1-027",
+      "c1-028",
+      "c2-007",
+      "c2-013",
+      "c2-025",
+      "c3-020",
+      "c3-023",
+      "c3-024",
+      "c3-033",
+      "c3-035",
+      "c3-040",
+      "c4-023",
+      "c4-060",
+      "c4-066"
+    ]
+  },
+  "pl_hong_chau": {
+    "name": "Hồng Châu",
+    "type": "Place",
+    "aliases": [],
+    "description": "Quê họ Khúc (Ninh Giang, Hải Dương)",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-011",
+      "c1-012",
+      "c2-036"
+    ]
+  },
+  "pl_duong_lam": {
+    "name": "Đường Lâm",
+    "type": "Place",
+    "aliases": [
+      "Cam Lâm"
+    ],
+    "description": "Quê Ngô Quyền, Sơn Tây",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-024",
+      "c2-011",
+      "c2-017"
+    ]
+  },
+  "pl_phong_chau": {
+    "name": "Phong Châu",
+    "type": "Place",
+    "aliases": [
+      "châu Phong"
+    ],
+    "description": "Vùng Vĩnh Tường, thuộc họ Kiều",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-027",
+      "c2-008",
+      "c2-016",
+      "c2-017",
+      "c2-025",
+      "c3-016",
+      "c3-020",
+      "c3-023",
+      "c3-024",
+      "c4-059"
+    ]
+  },
+  "pl_co_phap": {
+    "name": "Cổ Pháp",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Từ Sơn, Bắc Ninh, thuộc họ Lý",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c2-008",
+      "c3-020",
+      "c4-001",
+      "c4-002",
+      "c4-004",
+      "c4-006",
+      "c4-023",
+      "c4-025"
+    ]
+  },
+  "pl_hoa_lu": {
+    "name": "Hoa Lư",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Ninh Bình, thuộc họ Đinh",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-027",
+      "c2-008",
+      "c2-014",
+      "c2-015",
+      "c2-019",
+      "c2-021",
+      "c2-022",
+      "c2-023",
+      "c2-026",
+      "c2-032",
+      "c2-033",
+      "c2-034",
+      "c2-035",
+      "c2-036",
+      "c2-040",
+      "c2-041",
+      "c3-002",
+      "c3-003",
+      "c3-004",
+      "c3-006",
+      "c3-007",
+      "c3-008",
+      "c3-011",
+      "c3-013",
+      "c3-022",
+      "c3-026",
+      "c3-027",
+      "c3-033",
+      "c3-035",
+      "c3-038",
+      "c3-039",
+      "c3-043",
+      "c3-044",
+      "c3-045",
+      "c4-003",
+      "c4-006",
+      "c4-009",
+      "c4-016",
+      "c4-023"
+    ]
+  },
+  "pl_boi_ly": {
+    "name": "Bối Lý",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Đông Sơn, Thanh Hoá, thuộc họ Lê",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-019"
+    ]
+  },
+  "pl_duong_xa": {
+    "name": "Dương Xá",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Thiệu Hoá, Thanh Hoá, thuộc họ Dương",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-019"
+    ]
+  },
+  "pl_quang_chau": {
+    "name": "Quảng Châu",
+    "type": "Place",
+    "aliases": [],
+    "description": "Trung tâm Nam Hán",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-006",
+      "c1-015",
+      "c1-016",
+      "c1-017",
+      "c3-028",
+      "c4-063"
+    ]
+  },
+  "pl_ung_chau": {
+    "name": "Ung Châu",
+    "type": "Place",
+    "aliases": [
+      "Ung"
+    ],
+    "description": "Vùng Nam Ninh, đường vận chuyển sang An Nam",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-004",
+      "c1-006",
+      "c1-008",
+      "c3-004",
+      "c3-005",
+      "c3-009",
+      "c3-013",
+      "c3-029",
+      "c3-039",
+      "c4-063"
+    ]
+  },
+  "pl_hai_mon": {
+    "name": "Hải Môn trấn",
+    "type": "Place",
+    "aliases": [
+      "Hải Môn"
+    ],
+    "description": "Căn cứ ở Quảng Đông, nơi vua Nam Hán đóng quân hậu thuẫn năm 938",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-004",
+      "c1-029",
+      "c1-037"
+    ]
+  },
+  "pl_hai_nam": {
+    "name": "Hải Nam",
+    "type": "Place",
+    "aliases": [],
+    "description": "Nơi Độc Cô Tổn bị đưa đến",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-009"
+    ]
+  },
+  "pl_dai_hoa": {
+    "name": "Đại Hoà",
+    "type": "Place",
+    "aliases": [
+      "Đại Hòa"
+    ],
+    "description": "Kinh đô Nam Chiếu",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-003"
+    ]
+  },
+  "pl_bach_dang": {
+    "name": "Bạch Đằng",
+    "type": "Place",
+    "aliases": [
+      "sông Bạch Đằng",
+      "cửa sông Bạch Đằng"
+    ],
+    "description": "Cửa sông nơi diễn ra trận quyết chiến năm 938",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-031",
+      "c1-033",
+      "c1-034",
+      "c1-035",
+      "c1-036",
+      "c1-037",
+      "c1-038",
+      "c1-039",
+      "c1-040",
+      "c2-006",
+      "c2-010",
+      "c3-008",
+      "c3-009",
+      "c3-010",
+      "c3-011",
+      "c3-012",
+      "c3-013",
+      "c3-014",
+      "c3-027",
+      "c4-016"
+    ]
+  },
+  "pl_song_cam": {
+    "name": "Sông Cấm",
+    "type": "Place",
+    "aliases": [
+      "sông Cấm"
+    ],
+    "description": "Sông gần cửa Bạch Đằng, Hải Phòng",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-034",
+      "c1-036",
+      "c2-006"
+    ]
+  },
+  "pl_vanh_kieu": {
+    "name": "Thành Vành Kiệu",
+    "type": "Place",
+    "aliases": [
+      "Vành Kiệu"
+    ],
+    "description": "Thành đất cạnh cửa Bạch Đằng, nơi đặt chỉ huy sở",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-035"
+    ]
+  },
+  "pl_luong_xam": {
+    "name": "Lương Xâm",
+    "type": "Place",
+    "aliases": [],
+    "description": "Thôn thuộc An Hải, Hải Phòng",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-035",
+      "c1-036"
+    ]
+  },
+  "pl_do_dong": {
+    "name": "Đỗ Động",
+    "type": "Place",
+    "aliases": [
+      "Đỗ Động Giang",
+      "sông Đỗ Động"
+    ],
+    "description": "Vùng của Đỗ Cảnh Thạc (Thanh Oai, Quốc Oai)",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c1-031",
+      "c2-016",
+      "c2-017",
+      "c2-020",
+      "c3-016",
+      "c3-023"
+    ]
+  },
+  "pl_sieu_loai": {
+    "name": "Siêu Loại",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Bắc Ninh",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c1-031",
+      "c2-017",
+      "c4-025",
+      "c4-026"
+    ]
+  },
+  "pl_dang_chau": {
+    "name": "Đằng Châu",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng đất của Phạm Bạch Hổ",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-031",
+      "c2-017",
+      "c2-030",
+      "c3-016",
+      "c3-020"
+    ]
+  },
+  "s_dvsktt": {
+    "name": "Đại Việt sử ký toàn thư",
+    "type": "Source",
+    "aliases": [
+      "Toàn thư"
+    ],
+    "description": "Bộ chính sử",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-029",
+      "c1-033",
+      "c1-037",
+      "c1-039",
+      "c2-004",
+      "c2-009",
+      "c2-017",
+      "c2-021",
+      "c2-039",
+      "c3-002",
+      "c3-020",
+      "c3-033",
+      "c3-039",
+      "c4-001",
+      "c4-004",
+      "c4-018",
+      "c4-029",
+      "c4-040",
+      "c4-045",
+      "c4-050",
+      "c4-068"
+    ]
+  },
+  "s_viet_su_luoc": {
+    "name": "Việt sử lược",
+    "type": "Source",
+    "aliases": [],
+    "description": "Sử cổ",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-005",
+      "c1-006",
+      "c1-028",
+      "c3-020",
+      "c4-025",
+      "c4-070",
+      "c4-072"
+    ]
+  },
+  "s_cuong_muc": {
+    "name": "Khâm định Việt sử thông giám cương mục",
+    "type": "Source",
+    "aliases": [
+      "Cương mục",
+      "Việt sử thông giám"
+    ],
+    "description": "Sử của Quốc sử quán triều Nguyễn",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-011",
+      "c1-020",
+      "c1-033",
+      "c2-016",
+      "c3-009",
+      "c3-020",
+      "c4-038",
+      "c4-040"
+    ]
+  },
+  "s_an_nam_chi_nguyen": {
+    "name": "An Nam chí nguyên",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Cao Hùng Trưng",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-006",
+      "c1-007",
+      "c1-013",
+      "c3-012",
+      "c4-026"
+    ]
+  },
+  "s_an_nam_chi_luoc": {
+    "name": "An Nam chí lược",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Lê Tắc",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-016"
+    ]
+  },
+  "s_tu_tri_thong_giam": {
+    "name": "Tư trị thông giám",
+    "type": "Source",
+    "aliases": [],
+    "description": "Sử Trung Quốc",
+    "chapters": [
+      "c1",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-011",
+      "c3-012"
+    ]
+  },
+  "s_viet_giam": {
+    "name": "Việt giám thông khảo tổng luận",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Lê Tung",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-018"
+    ]
+  },
+  "s_viet_su_tieu_an": {
+    "name": "Việt sử tiêu án",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Ngô Thì Sĩ",
+    "chapters": [
+      "c1",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-020",
+      "c4-049"
+    ]
+  },
+  "s_su_hoc_bi_khao": {
+    "name": "Sử học bị khảo",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Đặng Xuân Bảng",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-034"
+    ]
+  },
+  "s_van_dai": {
+    "name": "Vân đài loại ngữ",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Lê Quý Đôn",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-011"
+    ]
+  },
+  "s_giao_chau_ky": {
+    "name": "Giao Châu ký",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Tăng Cổn, đã thất truyền",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-008"
+    ]
+  },
+  "s_than_tich_gia_vien": {
+    "name": "Thần tích đền Gia Viên",
+    "type": "Source",
+    "aliases": [],
+    "description": "Soạn năm 1572",
+    "chapters": [
+      "c1"
+    ],
+    "mentioned_in": [
+      "c1-035"
+    ]
+  },
+  "p_ngo_xuong_van": {
+    "name": "Ngô Xương Văn",
+    "type": "Person",
+    "aliases": [
+      "Xương Văn",
+      "Nam Tấn vương"
+    ],
+    "description": "Con thứ hai của Ngô Quyền, đánh úp Dương Tam Kha năm 950, xưng Nam Tấn vương, chết năm 965",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-009",
+      "c2-011",
+      "c2-012",
+      "c2-014",
+      "c2-015",
+      "c2-016",
+      "c2-017",
+      "c2-019"
+    ]
+  },
+  "p_ngo_xuong_xi": {
+    "name": "Ngô Xương Xí",
+    "type": "Person",
+    "aliases": [],
+    "description": "Con Ngô Xương Ngập, một trong 12 sứ quân, chiếm Bình Kiều",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-016",
+      "c2-017",
+      "c2-020"
+    ]
+  },
+  "p_ngo_nhat_khanh": {
+    "name": "Ngô Nhật Khánh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ quân chiếm Đường Lâm, sau theo Đinh; năm 980 dẫn người Chiêm vào cướp, chết đuối",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-017",
+      "c2-020",
+      "c2-024",
+      "c2-040",
+      "c3-030",
+      "c3-032"
+    ]
+  },
+  "p_duong_hau": {
+    "name": "Dương hậu",
+    "type": "Person",
+    "aliases": [
+      "Dương thị",
+      "Dương quốc mẫu"
+    ],
+    "description": "Hoàng hậu của Ngô Quyền, con gái Dương Đình Nghệ",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-004",
+      "c2-009"
+    ]
+  },
+  "p_duong_cat_loi": {
+    "name": "Dương Cát Lợi",
+    "type": "Person",
+    "aliases": [],
+    "description": "Chỉ huy sứ của Dương Tam Kha",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-011"
+    ]
+  },
+  "p_pham_lenh_cong": {
+    "name": "Phạm Lệnh Công",
+    "type": "Person",
+    "aliases": [],
+    "description": "Hào trưởng Trà Hương, cung cấp quân lương cho trận Bạch Đằng, che giấu Ngô Xương Ngập",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-006",
+      "c2-009",
+      "c2-011"
+    ]
+  },
+  "p_lu_xu_binh": {
+    "name": "Lữ Xử Bình",
+    "type": "Person",
+    "aliases": [],
+    "description": "Người giúp việc Ngô Xương Văn, tranh ngôi sau năm 965",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-016",
+      "c2-019"
+    ]
+  },
+  "p_kieu_tri_huu": {
+    "name": "Kiều Trí Hựu",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thứ sử Phong Châu, tranh ngôi sau năm 965",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-016",
+      "c2-019"
+    ]
+  },
+  "p_dinh_bo_linh": {
+    "name": "Đinh Bộ Lĩnh",
+    "type": "Person",
+    "aliases": [
+      "Đinh Tiên Hoàng",
+      "Bộ Lĩnh",
+      "Tiên Hoàng",
+      "Vạn Thắng vương",
+      "Đại Thắng vương",
+      "Đại Thắng Minh Hoàng Đế"
+    ],
+    "description": "Sinh năm 924 ở Đại Hoàng, dẹp 12 sứ quân, lên ngôi Hoàng đế năm 968, đặt quốc hiệu Đại Cồ Việt, đóng đô Hoa Lư",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-007",
+      "c2-013",
+      "c2-014",
+      "c2-015",
+      "c2-019",
+      "c2-020",
+      "c2-021",
+      "c2-022",
+      "c2-023",
+      "c2-024",
+      "c2-025",
+      "c2-026",
+      "c2-028",
+      "c2-029",
+      "c2-031",
+      "c2-036",
+      "c2-038",
+      "c2-039",
+      "c2-040",
+      "c2-041",
+      "c3-001",
+      "c3-002",
+      "c3-004",
+      "c3-016",
+      "c3-017",
+      "c3-018",
+      "c3-042",
+      "c4-006"
+    ]
+  },
+  "p_dam_thi": {
+    "name": "Đàm thị",
+    "type": "Person",
+    "aliases": [],
+    "description": "Mẹ Đinh Bộ Lĩnh",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-013"
+    ]
+  },
+  "p_dinh_lien": {
+    "name": "Đinh Liễn",
+    "type": "Person",
+    "aliases": [
+      "Nam Việt vương",
+      "Liễn"
+    ],
+    "description": "Con trưởng Đinh Bộ Lĩnh, Nam Việt vương, giết Hạng Lang năm 979, bị Đỗ Thích giết",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-014",
+      "c2-015",
+      "c2-019",
+      "c2-023",
+      "c2-028",
+      "c2-035",
+      "c2-039",
+      "c2-040",
+      "c3-001",
+      "c3-002",
+      "c3-004",
+      "c3-018"
+    ]
+  },
+  "p_dinh_toan": {
+    "name": "Đinh Toàn",
+    "type": "Person",
+    "aliases": [
+      "Vệ vương"
+    ],
+    "description": "Con út Đinh Tiên Hoàng, sinh năm 974, lên ngôi năm 979",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-039",
+      "c2-040",
+      "c3-001",
+      "c3-002",
+      "c3-003",
+      "c3-004",
+      "c3-006",
+      "c3-007",
+      "c3-015",
+      "c3-016",
+      "c3-026"
+    ]
+  },
+  "p_hang_lang": {
+    "name": "Hạng Lang",
+    "type": "Person",
+    "aliases": [],
+    "description": "Con nhỏ của Đinh Tiên Hoàng, Hoàng thái tử, bị Đinh Liễn giết năm 979",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-039",
+      "c2-040"
+    ]
+  },
+  "p_dinh_dien": {
+    "name": "Đinh Điền",
+    "type": "Person",
+    "aliases": [],
+    "description": "Ngoại giáp, cầm quân bên ngoài; cùng Nguyễn Bặc dấy binh chống Lê Hoàn",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-024",
+      "c2-038",
+      "c2-040",
+      "c3-013"
+    ]
+  },
+  "p_dinh_quang_dung": {
+    "name": "Đinh Quang Dũng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Trấn Đông tiết độ sứ, quản lý khai khẩn vùng Cửa Bố",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-031"
+    ]
+  },
+  "p_le_hoan": {
+    "name": "Lê Hoàn",
+    "type": "Person",
+    "aliases": [
+      "Lê Đại Hành"
+    ],
+    "description": "Thập đạo tướng quân, Phó vương nhiếp chính, lên ngôi năm 980 (Lê Đại Hành), lập nhà Tiền Lê, đánh bại quân Tống (981) và Champa (982), mất năm 1005",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-023",
+      "c2-024",
+      "c2-026",
+      "c2-040",
+      "c2-041",
+      "c3-001",
+      "c3-002",
+      "c3-003",
+      "c3-006",
+      "c3-007",
+      "c3-008",
+      "c3-009",
+      "c3-010",
+      "c3-012",
+      "c3-013",
+      "c3-014",
+      "c3-015",
+      "c3-016",
+      "c3-017",
+      "c3-018",
+      "c3-019",
+      "c3-020",
+      "c3-022",
+      "c3-023",
+      "c3-026",
+      "c3-027",
+      "c3-028",
+      "c3-029",
+      "c3-031",
+      "c3-032",
+      "c3-033",
+      "c3-034",
+      "c3-035",
+      "c3-037",
+      "c3-039",
+      "c3-040",
+      "c3-041",
+      "c3-042",
+      "c3-044",
+      "c3-045",
+      "c3-048",
+      "c4-003",
+      "c4-019",
+      "c4-064"
+    ]
+  },
+  "p_nguyen_bac": {
+    "name": "Nguyễn Bặc",
+    "type": "Person",
+    "aliases": [
+      "Định quốc công"
+    ],
+    "description": "Định quốc công đứng đầu ban văn, bắt chém Đỗ Thích, sau dấy binh chống Lê Hoàn",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-023",
+      "c2-024",
+      "c2-039",
+      "c2-040",
+      "c3-013"
+    ]
+  },
+  "p_pham_hap": {
+    "name": "Phạm Hạp",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vệ uý, cùng Nguyễn Bặc chống Lê Hoàn",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-024",
+      "c2-040"
+    ]
+  },
+  "p_pham_cu_lang": {
+    "name": "Phạm Cự Lạng",
+    "type": "Person",
+    "aliases": [
+      "Cự Lạng"
+    ],
+    "description": "Tướng cầm đầu quân sĩ tôn Lê Hoàn lên ngôi",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-024",
+      "c2-041",
+      "c3-001",
+      "c3-003",
+      "c3-007",
+      "c3-017",
+      "c3-018"
+    ]
+  },
+  "p_do_thich": {
+    "name": "Đỗ Thích",
+    "type": "Person",
+    "aliases": [],
+    "description": "Cháu Đỗ Cảnh Thạc, giết Đinh Tiên Hoàng và Đinh Liễn năm 979",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-024",
+      "c2-039",
+      "c2-040"
+    ]
+  },
+  "p_luu_co": {
+    "name": "Lưu Cơ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Đô hộ phủ sĩ sư, coi việc hình án",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-023",
+      "c2-024",
+      "c2-027"
+    ]
+  },
+  "p_trinh_tu": {
+    "name": "Trịnh Tú",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ quán, ban văn",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-019",
+      "c2-024"
+    ]
+  },
+  "p_hong_hien": {
+    "name": "Hồng Hiến",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thái sư, ban văn",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-024",
+      "c3-003",
+      "c3-007",
+      "c3-017",
+      "c3-018",
+      "c3-041",
+      "c3-043"
+    ]
+  },
+  "p_ngo_chan_luu": {
+    "name": "Ngô Chân Lưu",
+    "type": "Person",
+    "aliases": [
+      "Khuông Việt đại sư"
+    ],
+    "description": "Tăng thống, được ban hiệu Khuông Việt đại sư",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c2-024",
+      "c3-003",
+      "c3-007",
+      "c3-017",
+      "c3-042"
+    ]
+  },
+  "p_truong_ma_ni": {
+    "name": "Trương Ma Ni",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tăng lục",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c2-024"
+    ]
+  },
+  "p_dang_huyen_quang": {
+    "name": "Đặng Huyền Quang",
+    "type": "Person",
+    "aliases": [],
+    "description": "Đạo sĩ, Sùng chân uy nghi",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c2-024"
+    ]
+  },
+  "p_le_luong": {
+    "name": "Lê Lương",
+    "type": "Person",
+    "aliases": [],
+    "description": "Hào trưởng châu Ái, được Đinh Tiên Hoàng giao quản vùng đất rộng ở châu Ái",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-029",
+      "c2-031",
+      "c2-038"
+    ]
+  },
+  "p_pham_thi_tran": {
+    "name": "Phạm Thị Trân",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tổ sư nghề hát chèo, được phong Ưu Bà",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-036"
+    ]
+  },
+  "p_duong_thai_hau": {
+    "name": "Dương Thái hậu",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thái hậu nhà Đinh, mời Lê Hoàn lên ngôi",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-041",
+      "c3-001",
+      "c3-003",
+      "c3-007",
+      "c3-016"
+    ]
+  },
+  "p_tran_lam": {
+    "name": "Trần Lãm",
+    "type": "Person",
+    "aliases": [
+      "Trần Minh Công",
+      "Minh Công"
+    ],
+    "description": "Sứ quân ở Bố Hải Khẩu, nhận Đinh Bộ Lĩnh làm con nuôi, giao binh quyền",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-008",
+      "c2-017",
+      "c2-018",
+      "c2-019",
+      "c2-020",
+      "c2-024",
+      "c2-029"
+    ]
+  },
+  "p_tran_cong_man": {
+    "name": "Trần Công Mẫn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tuyển 1.000 người ở Nghĩa Hưng cho Đinh Bộ Lĩnh",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-019"
+    ]
+  },
+  "p_ly_khue": {
+    "name": "Lý Khuê",
+    "type": "Person",
+    "aliases": [
+      "Lý Lãng Công"
+    ],
+    "description": "Sứ quân chiếm Siêu Loại",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017",
+      "c2-020"
+    ]
+  },
+  "p_la_duong": {
+    "name": "Lã Đường",
+    "type": "Person",
+    "aliases": [
+      "Lã Tá Công"
+    ],
+    "description": "Sứ quân chiếm Tế Giang",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017",
+      "c2-018",
+      "c2-020",
+      "c2-031"
+    ]
+  },
+  "p_kieu_thuan": {
+    "name": "Kiều Thuận",
+    "type": "Person",
+    "aliases": [
+      "Kiều Lệnh Công"
+    ],
+    "description": "Sứ quân chiếm Hồi Hồ",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017",
+      "c2-020"
+    ]
+  },
+  "p_trieu_khuong_dan": {
+    "name": "Triệu Khuông Dận",
+    "type": "Person",
+    "aliases": [
+      "Tống Thái Tổ"
+    ],
+    "description": "Thái Tổ nhà Tống",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c3-004"
+    ]
+  },
+  "p_tong_thai_tong": {
+    "name": "Tống Thái Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Tống có âm mưu xâm lược phương Nam",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-041",
+      "c3-004",
+      "c3-006",
+      "c3-032"
+    ]
+  },
+  "p_nguyen_trai": {
+    "name": "Nguyễn Trãi",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Dư địa chí",
+    "chapters": [
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-004",
+      "c4-024"
+    ]
+  },
+  "g_nha_ngo": {
+    "name": "Nhà Ngô",
+    "type": "Polity",
+    "aliases": [
+      "nhà Ngô",
+      "vương triều Ngô",
+      "triều Ngô",
+      "nhà Tiền Ngô",
+      "triều đình Cổ Loa",
+      "Hậu Ngô vương"
+    ],
+    "description": "Vương triều Ngô (938-965): Tiền Ngô vương Ngô Quyền và thời Hậu Ngô vương, đóng đô Cổ Loa",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-004",
+      "c2-005",
+      "c2-006",
+      "c2-010",
+      "c2-011",
+      "c2-012",
+      "c2-013",
+      "c2-014",
+      "c2-016",
+      "c2-017",
+      "c2-018",
+      "c2-019",
+      "c2-020",
+      "c2-041",
+      "c3-048",
+      "c4-016",
+      "c4-026"
+    ]
+  },
+  "g_nha_dinh": {
+    "name": "Nhà Đinh",
+    "type": "Polity",
+    "aliases": [
+      "nhà Đinh",
+      "vương triều Đinh",
+      "triều Đinh",
+      "triều đình Hoa Lư"
+    ],
+    "description": "Vương triều Đinh (968-980), đóng đô Hoa Lư",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c2-024",
+      "c2-026",
+      "c2-027",
+      "c2-028",
+      "c2-029",
+      "c2-031",
+      "c2-033",
+      "c2-034",
+      "c2-035",
+      "c2-036",
+      "c2-039",
+      "c2-040",
+      "c2-041",
+      "c3-002",
+      "c3-003",
+      "c3-004",
+      "c3-006",
+      "c3-007",
+      "c3-026",
+      "c3-027",
+      "c3-033",
+      "c3-035",
+      "c3-039",
+      "c3-046",
+      "c4-023",
+      "c4-035",
+      "c4-043"
+    ]
+  },
+  "g_dai_co_viet": {
+    "name": "Đại Cồ Việt",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Quốc hiệu do Đinh Tiên Hoàng đặt năm 968",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-021",
+      "c2-023",
+      "c2-025",
+      "c2-028",
+      "c2-033",
+      "c2-034",
+      "c2-037",
+      "c2-038",
+      "c2-039",
+      "c2-040",
+      "c2-041",
+      "c3-001",
+      "c3-002",
+      "c3-003",
+      "c3-004",
+      "c3-005",
+      "c3-006",
+      "c3-008",
+      "c3-009",
+      "c3-011",
+      "c3-013",
+      "c3-014",
+      "c3-024",
+      "c3-026",
+      "c3-027",
+      "c3-028",
+      "c3-029",
+      "c3-030",
+      "c3-031",
+      "c3-032",
+      "c3-033",
+      "c3-034",
+      "c3-035",
+      "c3-039",
+      "c3-041",
+      "c3-042",
+      "c3-043",
+      "c3-044",
+      "c3-047",
+      "c3-048",
+      "c4-067",
+      "c4-068"
+    ]
+  },
+  "g_nha_tong": {
+    "name": "Nhà Tống",
+    "type": "Polity",
+    "aliases": [
+      "nhà Tống",
+      "Đại Tống",
+      "quân Tống",
+      "nước Tống",
+      "vua Tống"
+    ],
+    "description": "Triều đại thống nhất Trung Quốc, diệt Nam Hán năm 970",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c2-028",
+      "c2-032",
+      "c2-039",
+      "c2-041",
+      "c3-001",
+      "c3-003",
+      "c3-004",
+      "c3-005",
+      "c3-006",
+      "c3-007",
+      "c3-008",
+      "c3-009",
+      "c3-010",
+      "c3-012",
+      "c3-013",
+      "c3-014",
+      "c3-016",
+      "c3-017",
+      "c3-018",
+      "c3-019",
+      "c3-022",
+      "c3-025",
+      "c3-026",
+      "c3-027",
+      "c3-028",
+      "c3-029",
+      "c3-030",
+      "c3-031",
+      "c3-032",
+      "c3-038",
+      "c3-039",
+      "c3-043",
+      "c3-044",
+      "c3-047",
+      "c4-051",
+      "c4-055",
+      "c4-061",
+      "c4-063",
+      "c4-064",
+      "c4-065",
+      "c4-066",
+      "c4-067",
+      "c4-069",
+      "c4-071",
+      "c4-073",
+      "c4-074",
+      "c4-075",
+      "c4-076"
+    ]
+  },
+  "g_ai_lao": {
+    "name": "Ai Lao",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Nước láng giềng phía Tây",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-028"
+    ]
+  },
+  "g_au_lac": {
+    "name": "Âu Lạc",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Nước thời An Dương Vương, kinh đô Cổ Loa",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-001",
+      "c2-002"
+    ]
+  },
+  "g_ho_ho": {
+    "name": "Họ Hồ",
+    "type": "Polity",
+    "aliases": [
+      "họ Hồ"
+    ],
+    "description": "Dòng họ thổ hào ở Quỳnh Lưu",
+    "chapters": [
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-008",
+      "c4-055"
+    ]
+  },
+  "g_ho_pham": {
+    "name": "Họ Phạm",
+    "type": "Polity",
+    "aliases": [
+      "họ Phạm"
+    ],
+    "description": "Dòng họ thổ hào ở Ngọc Đường",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-008",
+      "c3-014",
+      "c4-001"
+    ]
+  },
+  "g_ho_vu": {
+    "name": "Họ Vũ",
+    "type": "Polity",
+    "aliases": [
+      "họ Vũ"
+    ],
+    "description": "Dòng họ thổ hào ở Mộ Trạch",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-008"
+    ]
+  },
+  "g_ho_do": {
+    "name": "Họ Đỗ",
+    "type": "Polity",
+    "aliases": [
+      "họ Đỗ"
+    ],
+    "description": "Dòng họ thổ hào ở Bảo Đà",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-008",
+      "c3-042"
+    ]
+  },
+  "pl_co_loa": {
+    "name": "Cổ Loa",
+    "type": "Place",
+    "aliases": [],
+    "description": "Kinh đô nhà Ngô, thành 3 vòng (Đông Anh, Hà Nội), cũng là kinh đô Âu Lạc",
+    "chapters": [
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-001",
+      "c2-002",
+      "c2-004",
+      "c2-005",
+      "c2-006",
+      "c2-010",
+      "c2-011",
+      "c2-012",
+      "c2-013",
+      "c2-014",
+      "c2-016",
+      "c2-019",
+      "c2-020",
+      "c2-034",
+      "c2-041",
+      "c4-008"
+    ]
+  },
+  "pl_dai_hoang": {
+    "name": "Đại Hoàng",
+    "type": "Place",
+    "aliases": [
+      "châu Đại Hoàng"
+    ],
+    "description": "Quê Đinh Bộ Lĩnh (Gia Viễn, Ninh Bình)",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-013",
+      "c2-014",
+      "c3-020",
+      "c4-047",
+      "c4-049",
+      "c4-050",
+      "c4-056"
+    ]
+  },
+  "pl_truong_chau": {
+    "name": "Trường Châu",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Hoa Lư, Ninh Bình, căn cứ họ Đinh",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-008",
+      "c2-025",
+      "c3-020",
+      "c3-027"
+    ]
+  },
+  "pl_quynh_luu": {
+    "name": "Quỳnh Lưu",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Nghệ An, căn cứ họ Hồ",
+    "chapters": [
+      "c2",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c2-008",
+      "c3-040"
+    ]
+  },
+  "pl_ngoc_duong": {
+    "name": "Ngọc Đường",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Kim Động, Hưng Yên, căn cứ họ Phạm",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-008"
+    ]
+  },
+  "pl_mo_trach": {
+    "name": "Mộ Trạch",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Bình Giang, Hải Dương, căn cứ họ Vũ",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-008"
+    ]
+  },
+  "pl_bao_da": {
+    "name": "Bảo Đà",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Quốc Oai, Hà Nội, căn cứ họ Đỗ",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-008"
+    ]
+  },
+  "pl_bo_hai_khau": {
+    "name": "Bố Hải Khẩu",
+    "type": "Place",
+    "aliases": [
+      "Cửa Bố"
+    ],
+    "description": "Vùng Thái Bình, căn cứ Trần Lãm",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-008",
+      "c2-017",
+      "c2-018",
+      "c2-019",
+      "c2-031"
+    ]
+  },
+  "pl_tra_huong": {
+    "name": "Trà Hương",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Nam Sách, Hải Dương, đất của Phạm Lệnh Công",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-006",
+      "c2-009",
+      "c2-011"
+    ]
+  },
+  "pl_binh_kieu": {
+    "name": "Bình Kiều",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Triệu Sơn, Thanh Hoá, căn cứ Ngô Xương Xí",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-027",
+      "c2-016",
+      "c2-017"
+    ]
+  },
+  "pl_tam_dai": {
+    "name": "Tam Đái",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Vĩnh Tường, căn cứ Nguyễn Khoan",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017"
+    ]
+  },
+  "pl_giao_thuy": {
+    "name": "Giao Thuỷ",
+    "type": "Place",
+    "aliases": [
+      "Giao Thủy"
+    ],
+    "description": "Vùng Nam Định",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017",
+      "c2-019"
+    ]
+  },
+  "pl_tien_du": {
+    "name": "Tiên Du",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Bắc Ninh, căn cứ Nguyễn Thủ Tiệp",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017",
+      "c2-030"
+    ]
+  },
+  "pl_te_giang": {
+    "name": "Tế Giang",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Hưng Yên, căn cứ Lã Đường",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017"
+    ]
+  },
+  "pl_phu_liet": {
+    "name": "Phù Liệt",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Thanh Trì, căn cứ Nguyễn Siêu",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017"
+    ]
+  },
+  "pl_hoi_ho": {
+    "name": "Hồi Hồ",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Cẩm Khê, Phú Thọ, căn cứ Kiều Thuận",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-017"
+    ]
+  },
+  "pl_dong_lo": {
+    "name": "Đông Lỗ",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Thiệu Hoá - Yên Định, trang trại họ Dương",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-029"
+    ]
+  },
+  "pl_ap_rang": {
+    "name": "ấp Ràng",
+    "type": "Place",
+    "aliases": [
+      "làng Ràng"
+    ],
+    "description": "Ấp ở Thanh Hoá, trại ấp của Dương Đình Nghệ",
+    "chapters": [
+      "c1",
+      "c2"
+    ],
+    "mentioned_in": [
+      "c1-020",
+      "c2-030"
+    ]
+  },
+  "s_du_dia_chi": {
+    "name": "Dư địa chí",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Nguyễn Trãi",
+    "chapters": [
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-004",
+      "c4-024"
+    ]
+  },
+  "s_ngoc_pha_hau_ngo": {
+    "name": "Hậu Ngô vương Thiên tử ngọc phả lục",
+    "type": "Source",
+    "aliases": [],
+    "description": "Ngọc phả ở đền Quang Hàm, An Hải",
+    "chapters": [
+      "c2"
+    ],
+    "mentioned_in": [
+      "c2-006"
+    ]
+  },
+  "p_dang_thi": {
+    "name": "Đặng thị",
+    "type": "Person",
+    "aliases": [],
+    "description": "Mẹ Lê Hoàn, mất khi ông mới 2 tuổi",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-001"
+    ]
+  },
+  "p_le_long_thau": {
+    "name": "Long Thâu",
+    "type": "Person",
+    "aliases": [
+      "Kinh Thiện Đại vương"
+    ],
+    "description": "Con trưởng Lê Đại Hành, Thái tử, mất trước vua cha",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-016",
+      "c3-019"
+    ]
+  },
+  "p_le_long_tich": {
+    "name": "Long Tích",
+    "type": "Person",
+    "aliases": [
+      "Đông Thành vương",
+      "Đông Thành Đại vương"
+    ],
+    "description": "Con thứ hai Lê Đại Hành, chống Long Việt, bị người châu Thạch Hà giết",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-016",
+      "c3-019",
+      "c3-023"
+    ]
+  },
+  "p_le_long_viet": {
+    "name": "Lê Long Việt",
+    "type": "Person",
+    "aliases": [
+      "Long Việt",
+      "Lê Trung Tông",
+      "Nam Phong vương"
+    ],
+    "description": "Con thứ ba Lê Đại Hành, lên ngôi 3 ngày năm 1005 thì bị Long Đĩnh giết",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-015",
+      "c3-016",
+      "c3-019",
+      "c3-023",
+      "c3-033",
+      "c3-048",
+      "c4-003"
+    ]
+  },
+  "p_le_long_dinh_ngu_man": {
+    "name": "Long Đinh",
+    "type": "Person",
+    "aliases": [
+      "Ngự Man vương",
+      "Ngự Man Đại vương"
+    ],
+    "description": "Con thứ tư Lê Đại Hành, trấn trị Phong Châu, nổi lên chống rồi đầu hàng Long Đĩnh",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-016",
+      "c3-023",
+      "c3-024"
+    ]
+  },
+  "p_le_ngoa_trieu": {
+    "name": "Lê Long Đĩnh",
+    "type": "Person",
+    "aliases": [
+      "Lê Ngọa Triều",
+      "Ngọa Triều",
+      "Long Đĩnh",
+      "Khai Minh vương",
+      "Khai Minh Đại vương"
+    ],
+    "description": "Con thứ năm Lê Đại Hành, giết Long Việt cướp ngôi năm 1005, mất năm 1009 khi 24 tuổi",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-015",
+      "c3-016",
+      "c3-018",
+      "c3-019",
+      "c3-023",
+      "c3-024",
+      "c3-025",
+      "c3-029",
+      "c3-039",
+      "c3-041",
+      "c3-043",
+      "c3-047",
+      "c3-048",
+      "c4-003",
+      "c4-004",
+      "c4-005"
+    ]
+  },
+  "p_le_long_ngan": {
+    "name": "Long Ngân",
+    "type": "Person",
+    "aliases": [
+      "Long Ngận",
+      "Ngự Bắc vương"
+    ],
+    "description": "Hoàng tử trấn trị Phù Lan, chống Long Đĩnh nhưng được tha",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-016",
+      "c3-024"
+    ]
+  },
+  "p_le_long_kinh": {
+    "name": "Long Kính",
+    "type": "Person",
+    "aliases": [
+      "Trung Quốc vương"
+    ],
+    "description": "Hoàng tử giữ Phù Lan, bị Long Ngận bắt nộp và bị giết",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-016",
+      "c3-024"
+    ]
+  },
+  "p_le_minh_de": {
+    "name": "Minh Đề",
+    "type": "Person",
+    "aliases": [
+      "Hành Quân vương",
+      "Long Đề"
+    ],
+    "description": "Hoàng tử đi sứ Tống, phải ở lại Quảng Châu đến năm 1006",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-016",
+      "c3-028"
+    ]
+  },
+  "p_le_minh_xuong": {
+    "name": "Minh Xưởng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Em Lê Long Đĩnh, sang Tống xin kinh Đại tạng năm 1007",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-029",
+      "c3-043"
+    ]
+  },
+  "p_tu_muc": {
+    "name": "Từ Mục",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ thần sang Champa, năm 986 được phong Tổng quản tri quân dân sự",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-007",
+      "c3-017",
+      "c3-031"
+    ]
+  },
+  "p_ngo_tu_canh": {
+    "name": "Ngô Tử Canh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ thần sang Champa cùng Từ Mục, bị bắt giữ",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-007",
+      "c3-031"
+    ]
+  },
+  "p_giang_cu_vong": {
+    "name": "Giang Cự Vọng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ thần sang Tống dâng biểu cầu phong cho Đinh Toàn lần hai",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-006"
+    ]
+  },
+  "p_vuong_thieu_to": {
+    "name": "Vương Thiệu Tộ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ thần cùng Giang Cự Vọng sang Tống",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-006"
+    ]
+  },
+  "p_pham_quang": {
+    "name": "Phạm Quảng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Người Mỹ Đường, hiến kế chọn Hoa Chương làm nơi đóng quân",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-010",
+      "c3-014"
+    ]
+  },
+  "p_dao_cong_my": {
+    "name": "Đào Công Mỹ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Đô dịch sứ phụ trách thư tín với quân Tống, giúp mưu giả hàng",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-014"
+    ]
+  },
+  "p_dinh_thua_chinh": {
+    "name": "Đinh Thừa Chính",
+    "type": "Person",
+    "aliases": [],
+    "description": "Nha nội chỉ huy sứ, dẫn thuyền đón sứ Tống Cảo năm 990",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-022",
+      "c3-027"
+    ]
+  },
+  "p_ngo_tu_an": {
+    "name": "Ngô Tử An",
+    "type": "Person",
+    "aliases": [],
+    "description": "Phụ quốc, mở đường bộ ven biển năm 992",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-041"
+    ]
+  },
+  "p_hoang_thanh_nha": {
+    "name": "Hoàng Thành Nhã",
+    "type": "Person",
+    "aliases": [],
+    "description": "Chưởng thư ký, sang Tống cùng Minh Xưởng năm 1007",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-029",
+      "c3-043"
+    ]
+  },
+  "p_duong_tien_loc": {
+    "name": "Dương Tiến Lộc",
+    "type": "Person",
+    "aliases": [],
+    "description": "Quản giáp, năm 989 đem hai châu Hoan, Ái theo Chiêm Thành, bị Lê Đại Hành giết",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-023",
+      "c3-030",
+      "c3-033",
+      "c3-035"
+    ]
+  },
+  "p_luu_ke_tong": {
+    "name": "Lưu Kế Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Quản giáp bỏ sang Champa, tự xưng vua Champa, bị bắt chém năm 983",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-030",
+      "c3-032",
+      "c3-033"
+    ]
+  },
+  "p_phap_thuan": {
+    "name": "Pháp Thuận",
+    "type": "Person",
+    "aliases": [
+      "Đỗ Pháp Thuận",
+      "Đỗ Pháp sư"
+    ],
+    "description": "Thiền sư (915-990), cố vấn chiến lược của Lê Đại Hành",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-003",
+      "c3-007",
+      "c3-017",
+      "c3-042"
+    ]
+  },
+  "p_van_hanh": {
+    "name": "Vạn Hạnh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thiền sư, được Lê Đại Hành tôn kính, đoán giặc tất lui",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-007",
+      "c3-017",
+      "c4-002",
+      "c4-004",
+      "c4-043"
+    ]
+  },
+  "p_ma_ha": {
+    "name": "Ma Ha",
+    "type": "Person",
+    "aliases": [
+      "Thiền sư Ma Ha"
+    ],
+    "description": "Thiền sư truyền đạo Phật ở châu Ái",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-017",
+      "c3-044"
+    ]
+  },
+  "p_ly_cong_uan": {
+    "name": "Lý Công Uẩn",
+    "type": "Person",
+    "aliases": [
+      "Lý Thái Tổ"
+    ],
+    "description": "Lý Thái Tổ, sinh 974 ở Cổ Pháp, Tả thân vệ Điện tiền chỉ huy sứ nhà Tiền Lê, lên ngôi cuối 1009, dời đô ra Thăng Long năm 1010",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-048",
+      "c4-001",
+      "c4-002",
+      "c4-003",
+      "c4-004",
+      "c4-005",
+      "c4-006",
+      "c4-007",
+      "c4-009",
+      "c4-010",
+      "c4-012",
+      "c4-013",
+      "c4-015",
+      "c4-016",
+      "c4-017",
+      "c4-019",
+      "c4-020",
+      "c4-023",
+      "c4-025",
+      "c4-031",
+      "c4-032",
+      "c4-034",
+      "c4-047",
+      "c4-051",
+      "c4-055",
+      "c4-058",
+      "c4-060",
+      "c4-064",
+      "c4-065",
+      "c4-067",
+      "c4-069"
+    ]
+  },
+  "p_dao_cam_moc": {
+    "name": "Đào Cam Mộc",
+    "type": "Person",
+    "aliases": [],
+    "description": "Chỉ hậu, tổ chức khôn khéo việc Lý Công Uẩn lên ngôi",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-048",
+      "c4-005",
+      "c4-034"
+    ]
+  },
+  "p_hau_nhan_bao": {
+    "name": "Hầu Nhân Bảo",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tri Ung Châu, Tổng chỉ huy quân Tống xâm lược, bị Lê Hoàn trá hàng bắt chém năm 981",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-004",
+      "c3-005",
+      "c3-009",
+      "c3-010",
+      "c3-011",
+      "c3-012",
+      "c3-013"
+    ]
+  },
+  "p_ton_toan_hung": {
+    "name": "Tôn Toàn Hưng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Phó tổng chỉ huy quân Tống, án binh ở Hoa Bộ, về nước bị giết",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-005",
+      "c3-009",
+      "c3-010",
+      "c3-011",
+      "c3-012",
+      "c3-013"
+    ]
+  },
+  "p_tran_kham_to": {
+    "name": "Trần Khâm Tộ",
+    "type": "Person",
+    "aliases": [
+      "Khâm Tộ"
+    ],
+    "description": "Tướng Tống, thua to ở Tây Kết",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-005",
+      "c3-009",
+      "c3-010",
+      "c3-011",
+      "c3-013"
+    ]
+  },
+  "p_luu_trung": {
+    "name": "Lưu Trừng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng Tống, chỉ huy thủy quân, chết vì ốm",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-005",
+      "c3-009",
+      "c3-010",
+      "c3-011",
+      "c3-012",
+      "c3-013"
+    ]
+  },
+  "p_quach_quan_bien": {
+    "name": "Quách Quân Biện",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng Tống bị bắt, năm 986 được trao trả",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-013",
+      "c3-026"
+    ]
+  },
+  "p_trieu_phung_huan": {
+    "name": "Triệu Phụng Huân",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng Tống bị bắt, năm 986 được trao trả",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-013",
+      "c3-026"
+    ]
+  },
+  "p_vuong_soan": {
+    "name": "Vương Soạn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng Tống, về nước bị giết ở Ung Châu",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-005",
+      "c3-013"
+    ]
+  },
+  "p_lu_da_ton": {
+    "name": "Lư Đa Tốn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tể tướng Tống chủ trương đánh úp Đại Cồ Việt",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-004",
+      "c3-006"
+    ]
+  },
+  "p_truong_tong_quyen": {
+    "name": "Trương Tông Quyền",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ Tống đưa thư buộc Lê Đại Hành đầu hàng",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-006"
+    ]
+  },
+  "p_ly_nhuoc_chuyet": {
+    "name": "Lý Nhược Chuyết",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ Tống sang phong chức năm 986 và 995",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-026",
+      "c3-028"
+    ]
+  },
+  "p_ly_giac": {
+    "name": "Lý Giác",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ Tống sang phong chức năm 986",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-026"
+    ]
+  },
+  "p_tong_cao": {
+    "name": "Tống Cảo",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ Tống sang năm 990, tác giả ghi chép trong Tống sử",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-022",
+      "c3-025",
+      "c3-027",
+      "c3-044"
+    ]
+  },
+  "p_vuong_the_tac": {
+    "name": "Vương Thế Tắc",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ Tống năm 990 và 993",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-027"
+    ]
+  },
+  "p_thieu_viep": {
+    "name": "Thiệu Việp",
+    "type": "Person",
+    "aliases": [],
+    "description": "An phủ sứ Tống, dâng địa đồ khuyên đánh Đại Cồ Việt",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-028",
+      "c3-029"
+    ]
+  },
+  "p_be_mi_thue": {
+    "name": "Bề Mi Thuế",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Champa, chết tại trận năm 982",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-031",
+      "c3-032"
+    ]
+  },
+  "p_indravarman_iv": {
+    "name": "Indravarman IV",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Champa kế vị Bề Mi Thuế, chạy về phía Nam",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-032"
+    ]
+  },
+  "p_che_cai": {
+    "name": "Chế Cai",
+    "type": "Person",
+    "aliases": [],
+    "description": "Cháu vua Champa vào chầu làm con tin năm 994",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-033"
+    ]
+  },
+  "p_ly_dao_tai": {
+    "name": "Lý Đào Tài",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Tục tư trị thông giám",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-012"
+    ]
+  },
+  "p_dao_duy_anh": {
+    "name": "Đào Duy Anh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Nhà nghiên cứu địa danh",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-020"
+    ]
+  },
+  "g_nha_tien_le": {
+    "name": "Nhà Tiền Lê",
+    "type": "Polity",
+    "aliases": [
+      "nhà Tiền Lê",
+      "vương triều Tiền Lê",
+      "triều Tiền Lê"
+    ],
+    "description": "Vương triều (980-1009) do Lê Đại Hành lập, 3 vua, đóng đô Hoa Lư",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-025",
+      "c3-001",
+      "c3-003",
+      "c3-015",
+      "c3-017",
+      "c3-018",
+      "c3-019",
+      "c3-021",
+      "c3-022",
+      "c3-023",
+      "c3-026",
+      "c3-028",
+      "c3-029",
+      "c3-032",
+      "c3-033",
+      "c3-038",
+      "c3-039",
+      "c3-042",
+      "c3-046",
+      "c3-048",
+      "c4-003",
+      "c4-004",
+      "c4-005",
+      "c4-016",
+      "c4-031",
+      "c4-067"
+    ]
+  },
+  "g_nha_ly": {
+    "name": "Nhà Lý",
+    "type": "Polity",
+    "aliases": [
+      "nhà Lý",
+      "vương triều Lý",
+      "triều Lý",
+      "thời Lý"
+    ],
+    "description": "Vương triều do Lý Công Uẩn lập năm 1009",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-027",
+      "c3-048",
+      "c4-001",
+      "c4-003",
+      "c4-004",
+      "c4-005",
+      "c4-006",
+      "c4-009",
+      "c4-011",
+      "c4-012",
+      "c4-013",
+      "c4-014",
+      "c4-015",
+      "c4-016",
+      "c4-017",
+      "c4-018",
+      "c4-019",
+      "c4-020",
+      "c4-021",
+      "c4-022",
+      "c4-023",
+      "c4-024",
+      "c4-025",
+      "c4-026",
+      "c4-027",
+      "c4-028",
+      "c4-029",
+      "c4-030",
+      "c4-031",
+      "c4-034",
+      "c4-035",
+      "c4-036",
+      "c4-037",
+      "c4-038",
+      "c4-039",
+      "c4-040",
+      "c4-041",
+      "c4-042",
+      "c4-043",
+      "c4-044",
+      "c4-045",
+      "c4-046",
+      "c4-047",
+      "c4-048",
+      "c4-049",
+      "c4-050",
+      "c4-051",
+      "c4-052",
+      "c4-053",
+      "c4-054",
+      "c4-055",
+      "c4-056",
+      "c4-057",
+      "c4-058",
+      "c4-059",
+      "c4-060",
+      "c4-061",
+      "c4-063",
+      "c4-064",
+      "c4-065",
+      "c4-066",
+      "c4-067",
+      "c4-069",
+      "c4-070",
+      "c4-072",
+      "c4-075",
+      "c4-076",
+      "c4-077",
+      "c4-078"
+    ]
+  },
+  "g_bac_han": {
+    "name": "Bắc Hán",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Bị Tống Thái Tông chinh phục năm 979",
+    "chapters": [
+      "c1",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-015",
+      "c3-004"
+    ]
+  },
+  "g_khiet_dan": {
+    "name": "Khiết Đan",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Mối họa phía Bắc của nhà Tống",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-004"
+    ]
+  },
+  "pl_kha_lap": {
+    "name": "Khả Lập",
+    "type": "Place",
+    "aliases": [
+      "sách Khả Lập"
+    ],
+    "description": "Quê Lê Hoàn (Thọ Xuân, Thanh Hoá)",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-001"
+    ]
+  },
+  "pl_bien_kinh": {
+    "name": "Biện Kinh",
+    "type": "Place",
+    "aliases": [],
+    "description": "Kinh đô nhà Tống",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-006"
+    ]
+  },
+  "pl_lien_chau": {
+    "name": "Liêm Châu",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng Quảng Đông, nơi đón sứ Tống và chợ biên giới",
+    "chapters": [
+      "c1",
+      "c3"
+    ],
+    "mentioned_in": [
+      "c1-004",
+      "c3-011",
+      "c3-027",
+      "c3-039"
+    ]
+  },
+  "pl_hoa_bo": {
+    "name": "Hoa Bộ",
+    "type": "Place",
+    "aliases": [],
+    "description": "Nơi Tôn Toàn Hưng đóng quân (Thủy Nguyên, Hải Phòng)",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-009",
+      "c3-011",
+      "c3-012",
+      "c3-013"
+    ]
+  },
+  "pl_tay_ket": {
+    "name": "Tây Kết",
+    "type": "Place",
+    "aliases": [],
+    "description": "Nơi Trần Khâm Tộ bị đánh bại",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-009",
+      "c3-010",
+      "c3-011",
+      "c3-013",
+      "c3-026"
+    ]
+  },
+  "pl_phu_lan": {
+    "name": "Phù Lan",
+    "type": "Place",
+    "aliases": [],
+    "description": "Trại Phù Lan (Hưng Yên)",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-011",
+      "c3-016",
+      "c3-024"
+    ]
+  },
+  "pl_do_lo": {
+    "name": "Đồ Lỗ",
+    "type": "Place",
+    "aliases": [],
+    "description": "Cửa sông Đồ Lỗ, nơi giao chiến lớn năm 981",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-011"
+    ]
+  },
+  "pl_lang_son": {
+    "name": "Lạng Sơn",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vùng biên giới phía Bắc",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-006",
+      "c3-009",
+      "c3-010",
+      "c3-020",
+      "c4-058",
+      "c4-060",
+      "c4-061"
+    ]
+  },
+  "pl_dong_duong": {
+    "name": "Đồng Dương",
+    "type": "Place",
+    "aliases": [
+      "Indrapura"
+    ],
+    "description": "Kinh đô Champa bị Lê Đại Hành chiếm năm 982",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-030",
+      "c3-031"
+    ]
+  },
+  "pl_binh_lo": {
+    "name": "Bình Lỗ",
+    "type": "Place",
+    "aliases": [],
+    "description": "Thành lũy chặn quân Tống trên đường bộ",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-008"
+    ]
+  },
+  "pl_doi_son": {
+    "name": "Đọi Sơn",
+    "type": "Place",
+    "aliases": [],
+    "description": "Nơi vua cày ruộng tịch điền năm 987 (Duy Tiên, Hà Nam)",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-037",
+      "c4-021"
+    ]
+  },
+  "pl_dong_co": {
+    "name": "Đồng Cổ",
+    "type": "Place",
+    "aliases": [],
+    "description": "Đầu tuyến kênh Đồng Cổ - Bà Hòa (Yên Định, Thanh Hoá)",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-037",
+      "c3-039",
+      "c3-040"
+    ]
+  },
+  "pl_ba_hoa": {
+    "name": "Bà Hòa",
+    "type": "Place",
+    "aliases": [],
+    "description": "Cuối tuyến kênh (Tĩnh Gia, Thanh Hoá)",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-037",
+      "c3-039",
+      "c3-040"
+    ]
+  },
+  "pl_da_cai": {
+    "name": "Đa Cái",
+    "type": "Place",
+    "aliases": [],
+    "description": "Kênh đào năm 1003 ở Hưng Nguyên, Nghệ An",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-037",
+      "c3-040"
+    ]
+  },
+  "pl_nhat_tru": {
+    "name": "Chùa Nhất Trụ",
+    "type": "Place",
+    "aliases": [
+      "Nhất Trụ"
+    ],
+    "description": "Chùa ở Hoa Lư, có cột kinh đá năm 995",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-045"
+    ]
+  },
+  "pl_nhu_hong": {
+    "name": "Như Hồng",
+    "type": "Place",
+    "aliases": [],
+    "description": "Trấn biên giới phía Tống, nơi xảy ra vụ cướp năm 995",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-028",
+      "c3-039"
+    ]
+  },
+  "s_tuc_tu_tri_thong_giam": {
+    "name": "Tục tư trị thông giám",
+    "type": "Source",
+    "aliases": [],
+    "description": "Của Lý Đào Tài",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-012"
+    ]
+  },
+  "s_tong_su": {
+    "name": "Tống sử",
+    "type": "Source",
+    "aliases": [],
+    "description": "Sử Trung Quốc",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-012",
+      "c3-025",
+      "c4-071"
+    ]
+  },
+  "s_thien_uyen_tap_anh": {
+    "name": "Thiền uyển tập anh",
+    "type": "Source",
+    "aliases": [],
+    "description": "Sách về các thiền sư",
+    "chapters": [
+      "c3"
+    ],
+    "mentioned_in": [
+      "c3-044"
+    ]
+  },
+  "p_ly_thai_tong": {
+    "name": "Lý Thái Tông",
+    "type": "Person",
+    "aliases": [
+      "Lý Phật Mã",
+      "Khai Thiên vương"
+    ],
+    "description": "Con Lý Thái Tổ, vua thứ hai nhà Lý (1028-1054), ban Hình thư, đánh Chiêm Thành 1044, dẹp họ Nùng",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-010",
+      "c4-019",
+      "c4-020",
+      "c4-025",
+      "c4-027",
+      "c4-028",
+      "c4-032",
+      "c4-034",
+      "c4-035",
+      "c4-045",
+      "c4-047",
+      "c4-048",
+      "c4-050",
+      "c4-051",
+      "c4-053",
+      "c4-055",
+      "c4-056",
+      "c4-058",
+      "c4-059",
+      "c4-060",
+      "c4-062",
+      "c4-064",
+      "c4-065",
+      "c4-067",
+      "c4-069",
+      "c4-070"
+    ]
+  },
+  "p_ly_thanh_tong": {
+    "name": "Lý Thánh Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua nhà Lý (1054-1072), đổi tên nước thành Đại Việt (1054), thân chinh đánh Chiêm Thành 1069",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-022",
+      "c4-033",
+      "c4-045",
+      "c4-047",
+      "c4-054",
+      "c4-059",
+      "c4-064",
+      "c4-065",
+      "c4-070",
+      "c4-071",
+      "c4-072"
+    ]
+  },
+  "p_ly_nhan_tong": {
+    "name": "Lý Nhân Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua thứ tư nhà Lý (1072-1127), mở khoa thi 1075, lập Hàn lâm viện",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-010",
+      "c4-018",
+      "c4-019",
+      "c4-020",
+      "c4-021",
+      "c4-031",
+      "c4-033",
+      "c4-042",
+      "c4-047",
+      "c4-050",
+      "c4-051",
+      "c4-056",
+      "c4-059",
+      "c4-064",
+      "c4-065"
+    ]
+  },
+  "p_ly_than_tong": {
+    "name": "Lý Thần Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua nhà Lý (1128-1138), đặt lệ ngụ binh ư nông",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-018",
+      "c4-033",
+      "c4-035",
+      "c4-049"
+    ]
+  },
+  "p_ly_anh_tong": {
+    "name": "Lý Anh Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua nhà Lý, trong triều có Tô Hiến Thành, Đỗ Anh Vũ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-033",
+      "c4-034",
+      "c4-042",
+      "c4-050",
+      "c4-054",
+      "c4-057",
+      "c4-077"
+    ]
+  },
+  "p_ly_cao_tong": {
+    "name": "Lý Cao Tông",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua nhà Lý (1176-1210)",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-021",
+      "c4-033",
+      "c4-042",
+      "c4-050",
+      "c4-078"
+    ]
+  },
+  "p_ly_thuong_kiet": {
+    "name": "Lý Thường Kiệt",
+    "type": "Person",
+    "aliases": [],
+    "description": "Họ Ngô, được ban họ Lý; Tể tướng; chỉ huy cấm quân kháng chiến chống Tống 1075-1077, đánh Chiêm 1069, 1104",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-024",
+      "c4-033",
+      "c4-048",
+      "c4-051",
+      "c4-072",
+      "c4-075"
+    ]
+  },
+  "p_ly_dao_thanh": {
+    "name": "Lý Đạo Thành",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thái sư, Tể tướng suốt từ Lý Thánh Tông đến Lý Nhân Tông",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-033",
+      "c4-072"
+    ]
+  },
+  "p_to_hien_thanh": {
+    "name": "Tô Hiến Thành",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tể tướng, Thái úy dưới Lý Anh Tông, đánh Chiêm Thành 1167",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-033",
+      "c4-050",
+      "c4-077"
+    ]
+  },
+  "p_do_anh_vu": {
+    "name": "Đỗ Anh Vũ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Em Đỗ Thái hậu, ngoại thích quyền thế dưới Lý Anh Tông, bị dẹp năm 1150",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-033",
+      "c4-034",
+      "c4-048"
+    ]
+  },
+  "p_mac_hien_tich": {
+    "name": "Mạc Hiển Tích",
+    "type": "Person",
+    "aliases": [],
+    "description": "Đỗ đầu khoa thi 1086, Hàn lâm học sĩ, sau là Thượng thư; sang sứ Chiêm Thành 1094",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-018",
+      "c4-020",
+      "c4-039",
+      "c4-040",
+      "c4-075"
+    ]
+  },
+  "p_le_van_thinh": {
+    "name": "Lê Văn Thịnh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Người khai khoa, đỗ đầu khoa thi Minh kinh bác học năm 1075",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-038",
+      "c4-040"
+    ]
+  },
+  "p_le_phung_hieu": {
+    "name": "Lê Phụng Hiểu",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vũ vệ tướng quân, dẹp loạn Tam vương 1028, bảo vệ ngôi cho Lý Thái Tông",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-025",
+      "c4-027",
+      "c4-035",
+      "c4-048"
+    ]
+  },
+  "p_ly_cong_binh": {
+    "name": "Lý Công Bình",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tể tướng nhiều chục năm dưới Lý Anh Tông và Lý Cao Tông, Thái úy đánh Chiêm",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-033",
+      "c4-076"
+    ]
+  },
+  "p_phi_cong_tin": {
+    "name": "Phí Công Tín",
+    "type": "Person",
+    "aliases": [
+      "Lý Công Tín"
+    ],
+    "description": "Vốn họ Phí, được đổi họ Lý, cùng Tô Hiến Thành tuyển dân đinh 1160",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-018",
+      "c4-033",
+      "c4-050"
+    ]
+  },
+  "p_do_kinh_tu": {
+    "name": "Đỗ Kính Tu",
+    "type": "Person",
+    "aliases": [
+      "Lý Kính Tu"
+    ],
+    "description": "Được ban quốc tính họ Lý, cùng Tô Hiến Thành làm phụ chính cho Lý Anh Tông",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-033"
+    ]
+  },
+  "p_mau_du_do": {
+    "name": "Mâu Du Đô",
+    "type": "Person",
+    "aliases": [],
+    "description": "Phò giúp Lý Thần Tông lên ngôi, Gián nghị đại phu, được mang họ Lý",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-033",
+      "c4-035"
+    ]
+  },
+  "p_dao_thac_phu": {
+    "name": "Đào Thạc Phu",
+    "type": "Person",
+    "aliases": [],
+    "description": "Công thần Lý Thái Tổ (Thái bảo), cùng Khai Thiên vương đánh Chiêm 1020",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-034",
+      "c4-064",
+      "c4-067"
+    ]
+  },
+  "p_ly_nhan_nghia": {
+    "name": "Lý Nhân Nghĩa",
+    "type": "Person",
+    "aliases": [],
+    "description": "Hữu phúc tâm dưới Lý Thái Tông, sứ sang Tống 1011, dẹp loạn Tam vương",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-035",
+      "c4-055",
+      "c4-064"
+    ]
+  },
+  "p_dao_khanh_van": {
+    "name": "Đào Khánh Văn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Sứ sang Tống 1011, trốn ở lại, bị trả về và xử đánh gậy chết",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-055",
+      "c4-064"
+    ]
+  },
+  "p_nguyen_khanh_dinh_thang": {
+    "name": "Nguyễn Khánh",
+    "type": "Person",
+    "aliases": [
+      "Định Thắng vương",
+      "Định Thắng đại vương"
+    ],
+    "description": "Định Thắng vương, cấu kết nhà sư họ Hồ mưu phản năm 1035, bị xử xẻ thịt",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-035",
+      "c4-055"
+    ]
+  },
+  "p_tran_cao": {
+    "name": "Trần Cảo",
+    "type": "Person",
+    "aliases": [],
+    "description": "Công thần được Lý Thái Tổ cho làm Tướng công (Tể tướng)",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-034"
+    ]
+  },
+  "p_ly_nhat_quang": {
+    "name": "Lý Nhật Quang",
+    "type": "Person",
+    "aliases": [
+      "Uy Minh vương"
+    ],
+    "description": "Tôn thất, Tri châu Nghệ An 16 năm dưới Lý Thái Tông",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-025",
+      "c4-027",
+      "c4-028"
+    ]
+  },
+  "p_nguyen_cong_bat": {
+    "name": "Nguyễn Công Bật",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thượng thư dưới Lý Nhân Tông, soạn văn bia chùa Long Đọi",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020",
+      "c4-021"
+    ]
+  },
+  "p_dao_xu_trung": {
+    "name": "Đào Xử Trung",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thái bảo; năm 1043 đánh dẹp quân Chiêm 'giặc gió mùa'",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-035",
+      "c4-069"
+    ]
+  },
+  "p_quach_gia_di": {
+    "name": "Quách Gia Di",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng chém vua Chiêm Sạ Đẩu năm 1044",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-070"
+    ]
+  },
+  "p_quach_dinh_dat": {
+    "name": "Quách Đình Dật",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thái úy đánh Nùng Trí Cao năm 1048",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-063"
+    ]
+  },
+  "p_ly_khanh_van": {
+    "name": "Lý Khánh Văn",
+    "type": "Person",
+    "aliases": [],
+    "description": "Nhà sư chùa Cổ Pháp nhận Lý Công Uẩn làm con nuôi",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-002"
+    ]
+  },
+  "p_pham_thi_nga": {
+    "name": "Phạm Thị Ngà",
+    "type": "Person",
+    "aliases": [],
+    "description": "Mẹ Lý Công Uẩn theo tài liệu địa phương ở làng Dương Lôi",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-001"
+    ]
+  },
+  "p_y_lan": {
+    "name": "Ỷ Lan",
+    "type": "Person",
+    "aliases": [
+      "Nguyên phi Ỷ Lan"
+    ],
+    "description": "Nguyên phi, cùng Lý Đạo Thành giữ việc nước khi vua thân chinh 1069",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-026",
+      "c4-072"
+    ]
+  },
+  "p_nguyen_de": {
+    "name": "Nguyễn Đê",
+    "type": "Person",
+    "aliases": [],
+    "description": "Hữu điện tiền chỉ huy sứ, cùng Lý Công Uẩn làm Túc vệ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-005"
+    ]
+  },
+  "p_khai_quoc_vuong": {
+    "name": "Khai Quốc vương",
+    "type": "Person",
+    "aliases": [
+      "Hoàng tử Bồ"
+    ],
+    "description": "Hoàng tử Bồ con Lý Thái Tổ, ở phủ Trường Yên, bị Lý Thái Tông đánh dẹp 1028",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-032",
+      "c4-048"
+    ]
+  },
+  "p_ly_bat_nhiem": {
+    "name": "Lý Bất Nhiễm",
+    "type": "Person",
+    "aliases": [],
+    "description": "Châu bá Nghệ An đánh quân Chiêm, Chân Lạp 1216, 1218",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-078"
+    ]
+  },
+  "p_phan_huy_chu": {
+    "name": "Phan Huy Chú",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tác giả Lịch triều hiến chương loại chí, được dẫn nhiều trong chương",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020",
+      "c4-030",
+      "c4-031",
+      "c4-034",
+      "c4-036",
+      "c4-037",
+      "c4-040",
+      "c4-043",
+      "c4-051"
+    ]
+  },
+  "p_chuong_dinh": {
+    "name": "Chương Dĩnh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Chuyển vận sứ Quảng Tây sang điếu tang Lý Thái Tổ năm 1029",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-065"
+    ]
+  },
+  "p_to_yen_the": {
+    "name": "Tô Yên Thế",
+    "type": "Person",
+    "aliases": [],
+    "description": "Chuyển vận sứ Quảng Tây sang điếu Lý Thái Tông năm 1055",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-065"
+    ]
+  },
+  "p_khang_ve": {
+    "name": "Khang Vệ",
+    "type": "Person",
+    "aliases": [],
+    "description": "Chuyển vận sứ Quảng Tây sang điếu Lý Thánh Tông năm 1073",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-065"
+    ]
+  },
+  "p_dich_thanh": {
+    "name": "Địch Thanh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Tướng Tống đánh bại Nùng Trí Cao năm 1053",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-063"
+    ]
+  },
+  "p_nung_ton_phuc": {
+    "name": "Nùng Tồn Phúc",
+    "type": "Person",
+    "aliases": [],
+    "description": "Thủ lĩnh châu Thảng Do, năm 1038 xưng Chiêu Thánh hoàng đế, bị Lý Thái Tông bắt chém",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-061",
+      "c4-062"
+    ]
+  },
+  "p_nung_tri_cao": {
+    "name": "Nùng Trí Cao",
+    "type": "Person",
+    "aliases": [],
+    "description": "Con Nùng Tồn Phúc, nổi dậy nhiều lần, năm 1052 chiếm Ung Châu, bị Địch Thanh đánh bại",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-060",
+      "c4-062",
+      "c4-063"
+    ]
+  },
+  "p_a_nung": {
+    "name": "A Nùng",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vợ Nùng Tồn Phúc, mẹ Nùng Trí Cao, bị quân Tống bắt giết",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-061",
+      "c4-062",
+      "c4-063"
+    ]
+  },
+  "p_nung_dan_phu": {
+    "name": "Nùng Dân Phú",
+    "type": "Person",
+    "aliases": [],
+    "description": "Được Nam Hán phong thủ lĩnh 10 châu ở Quảng Nguyên (thế kỷ X)",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-061"
+    ]
+  },
+  "p_giap_thua_quy": {
+    "name": "Giáp Thừa Quý",
+    "type": "Person",
+    "aliases": [
+      "Thân Thừa Quý"
+    ],
+    "description": "Tù trưởng động Giáp ở Lạng Châu, con rể Lý Thái Tổ, đổi sang họ Thân",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-058"
+    ]
+  },
+  "p_than_thieu_thai": {
+    "name": "Thân Thiệu Thái",
+    "type": "Person",
+    "aliases": [],
+    "description": "Con Thừa Quý, Châu mục Lạng Châu, được gả công chúa Bình Dương năm 1029",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-058"
+    ]
+  },
+  "p_than_dao_nguyen": {
+    "name": "Thân Đạo Nguyên",
+    "type": "Person",
+    "aliases": [],
+    "description": "Con Thiệu Thái, kết hôn công chúa Thiên Thành năm 1066",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-058"
+    ]
+  },
+  "p_le_tong_thuan": {
+    "name": "Lê Tông Thuận",
+    "type": "Person",
+    "aliases": [],
+    "description": "Châu mục châu Phong, được gả công chúa Kim Thành năm 1036",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-059"
+    ]
+  },
+  "p_ha_thien_lam": {
+    "name": "Hà Thiện Lãm",
+    "type": "Person",
+    "aliases": [],
+    "description": "Châu mục châu Thượng Oai, được gả công chúa Trường Ninh năm 1036",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-059"
+    ]
+  },
+  "p_ha_di_khanh": {
+    "name": "Hà Di Khánh",
+    "type": "Person",
+    "aliases": [],
+    "description": "Châu mục châu Vị Long, được gả công chúa Khâm Thánh năm 1082",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-059"
+    ]
+  },
+  "p_dao_dai_di": {
+    "name": "Đào Đại Di",
+    "type": "Person",
+    "aliases": [],
+    "description": "Hào trưởng châu Chân Đăng, con gái được Lý Thái Tông lấy làm phi",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-059"
+    ]
+  },
+  "p_harivarman_iii": {
+    "name": "Harivarman III",
+    "type": "Person",
+    "aliases": [
+      "Harivarmandeva III"
+    ],
+    "description": "Vua Chiêm Thành lên ngôi 1010, giữ quan hệ hữu hảo",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-067"
+    ]
+  },
+  "p_paramesvaravarman_ii": {
+    "name": "Paramesvaravarman II",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành lên ngôi 1020, nhiều lần quấy phá biên giới",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-067"
+    ]
+  },
+  "p_vikrantavarman_iv": {
+    "name": "Vikrantavarman IV",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành (khoảng 1030-1041), trong nước rối loạn",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-068",
+      "c4-069"
+    ]
+  },
+  "p_jaya_sinhavarman_ii": {
+    "name": "Jaya Sinhavarman II",
+    "type": "Person",
+    "aliases": [
+      "Sạ Đẩu"
+    ],
+    "description": "Vua Chiêm Thành lên ngôi 1041, tuyệt giao với nhà Lý, bị Quách Gia Di chém năm 1044",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-068",
+      "c4-069",
+      "c4-070"
+    ]
+  },
+  "p_jaya_paramesvaravarman_i": {
+    "name": "Jaya Paramesvaravarman I",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành sau 1044, giữ lễ triều cống 20 năm",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-070"
+    ]
+  },
+  "p_rudravarman_iii": {
+    "name": "Rudravarman III",
+    "type": "Person",
+    "aliases": [
+      "Chế Củ"
+    ],
+    "description": "Vua Chiêm Thành từ 1065, hẹn phối hợp với Tống, bị bắt năm 1069, dâng ba châu",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-071",
+      "c4-072",
+      "c4-074"
+    ]
+  },
+  "p_harivarman_iv": {
+    "name": "Harivarman IV",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành (1074-1080), quan hệ tốt với Tống và Đại Việt",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-074"
+    ]
+  },
+  "p_parmabodhisatva": {
+    "name": "Parmabodhisatva",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành lên ngôi năm 1081, thân thiện với Đại Việt",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-074"
+    ]
+  },
+  "p_indravarman_ii": {
+    "name": "Jaya Indravarman II",
+    "type": "Person",
+    "aliases": [
+      "Chế Ma Na"
+    ],
+    "description": "Vua Chiêm Thành (1086-1113), ngầm muốn lấy lại ba châu, bị Lý Thường Kiệt đánh 1104",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-074",
+      "c4-075",
+      "c4-076"
+    ]
+  },
+  "p_harivarman_v": {
+    "name": "Harivarman V",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành, giữ quan hệ thân thiện với Tống và Lý đến 1129",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-076"
+    ]
+  },
+  "p_jaya_harivarman_i": {
+    "name": "Jaya Harivarman I",
+    "type": "Person",
+    "aliases": [
+      "Chế Bì La Bút"
+    ],
+    "description": "Vua Chiêm Thành lên ngôi khoảng 1147, thống nhất 1160, chống Chân Lạp",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-076",
+      "c4-077"
+    ]
+  },
+  "p_jaya_indravarman_iv": {
+    "name": "Jaya Indravarman IV",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành (1170-1190), bị Chân Lạp bắt sống năm 1190",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-078"
+    ]
+  },
+  "p_bo_tri": {
+    "name": "Bố Trì",
+    "type": "Person",
+    "aliases": [],
+    "description": "Vua Chiêm Thành thống nhất lại đất nước, được Lý Cao Tông phong năm 1199",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-078"
+    ]
+  },
+  "g_dai_viet": {
+    "name": "Đại Việt",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Tên nước từ năm 1054 (Lý Thánh Tông)",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-009",
+      "c4-015",
+      "c4-016",
+      "c4-021",
+      "c4-045",
+      "c4-048",
+      "c4-053",
+      "c4-058",
+      "c4-059",
+      "c4-061",
+      "c4-063",
+      "c4-064",
+      "c4-065",
+      "c4-066",
+      "c4-067",
+      "c4-068",
+      "c4-069",
+      "c4-070",
+      "c4-071",
+      "c4-072",
+      "c4-073",
+      "c4-074",
+      "c4-075",
+      "c4-076",
+      "c4-077",
+      "c4-078"
+    ]
+  },
+  "g_cha_lap": {
+    "name": "Chân Lạp",
+    "type": "Polity",
+    "aliases": [],
+    "description": "Nước láng giềng phía Nam Chiêm Thành, thường xâm phạm Nghệ An",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-025",
+      "c4-072",
+      "c4-076",
+      "c4-077",
+      "c4-078"
+    ]
+  },
+  "g_dai_ly": {
+    "name": "Đại Lý",
+    "type": "Polity",
+    "aliases": [
+      "nước Đại Lý"
+    ],
+    "description": "Nước ở Vân Nam, nơi Nùng Trí Cao bị chém đầu",
+    "chapters": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-003",
+      "c2-004",
+      "c4-063"
+    ]
+  },
+  "g_ho_nung": {
+    "name": "Họ Nùng",
+    "type": "Polity",
+    "aliases": [
+      "họ Nùng"
+    ],
+    "description": "Dòng họ lớn nhất châu Quảng Nguyên (Cao Bằng)",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-028",
+      "c4-060",
+      "c4-061",
+      "c4-062",
+      "c4-063"
+    ]
+  },
+  "g_ho_than": {
+    "name": "Họ Thân",
+    "type": "Polity",
+    "aliases": [
+      "họ Thân"
+    ],
+    "description": "Dòng họ tù trưởng Lạng Châu, thông gia với nhà Lý",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-028",
+      "c4-058",
+      "c4-059"
+    ]
+  },
+  "g_ho_ha": {
+    "name": "Họ Hà",
+    "type": "Polity",
+    "aliases": [
+      "họ Hà"
+    ],
+    "description": "Dòng họ tù trưởng châu Vị Long",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-028",
+      "c4-059"
+    ]
+  },
+  "pl_thang_long": {
+    "name": "Thăng Long",
+    "type": "Place",
+    "aliases": [
+      "kinh thành Thăng Long"
+    ],
+    "description": "Kinh đô nhà Lý từ 1010, trên nền thành Đại La (Hà Nội)",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-038",
+      "c3-043",
+      "c3-048",
+      "c4-006",
+      "c4-009",
+      "c4-011",
+      "c4-012",
+      "c4-013",
+      "c4-014",
+      "c4-015",
+      "c4-016",
+      "c4-023",
+      "c4-024",
+      "c4-030",
+      "c4-045",
+      "c4-062",
+      "c4-072"
+    ]
+  },
+  "pl_thien_duc": {
+    "name": "Thiên Đức",
+    "type": "Place",
+    "aliases": [
+      "phủ Thiên Đức"
+    ],
+    "description": "Tên mới (1010) của châu Cổ Pháp, quê hương nhà Lý",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-023"
+    ]
+  },
+  "pl_truong_yen": {
+    "name": "Trường Yên",
+    "type": "Place",
+    "aliases": [
+      "phủ Trường Yên"
+    ],
+    "description": "Vùng Hoa Lư cũ, đổi thành phủ Trường Yên năm 1010",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-021",
+      "c2-022",
+      "c3-020",
+      "c3-045",
+      "c4-006",
+      "c4-023",
+      "c4-024",
+      "c4-032",
+      "c4-035",
+      "c4-048"
+    ]
+  },
+  "pl_nghe_an": {
+    "name": "Nghệ An",
+    "type": "Place",
+    "aliases": [
+      "châu Nghệ An"
+    ],
+    "description": "Châu trại xa kinh đô, vùng Nghệ An - Hà Tĩnh",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-007",
+      "c2-008",
+      "c3-020",
+      "c3-033",
+      "c3-037",
+      "c3-040",
+      "c4-023",
+      "c4-024",
+      "c4-025",
+      "c4-027",
+      "c4-028",
+      "c4-067",
+      "c4-077",
+      "c4-078"
+    ]
+  },
+  "pl_thanh_hoa": {
+    "name": "Thanh Hóa",
+    "type": "Place",
+    "aliases": [
+      "Thanh Hoá",
+      "phủ Thanh Hóa"
+    ],
+    "description": "Tên phủ thay châu Ái",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-019",
+      "c1-020",
+      "c1-027",
+      "c1-031",
+      "c2-007",
+      "c2-008",
+      "c2-017",
+      "c2-019",
+      "c2-029",
+      "c2-030",
+      "c2-040",
+      "c3-001",
+      "c3-016",
+      "c3-020",
+      "c3-023",
+      "c3-033",
+      "c3-037",
+      "c3-040",
+      "c3-041",
+      "c3-042",
+      "c3-044",
+      "c4-023",
+      "c4-024",
+      "c4-025",
+      "c4-055"
+    ]
+  },
+  "pl_lang_chau": {
+    "name": "Lạng Châu",
+    "type": "Place",
+    "aliases": [
+      "châu Lạng"
+    ],
+    "description": "Vùng Bắc Giang, nam Lạng Sơn, đất họ Thân",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-020",
+      "c4-028",
+      "c4-058",
+      "c4-059"
+    ]
+  },
+  "pl_quang_nguyen": {
+    "name": "Quảng Nguyên",
+    "type": "Place",
+    "aliases": [
+      "châu Quảng Nguyên"
+    ],
+    "description": "Vùng Cao Bằng, nhiều khoáng sản, đất họ Nùng",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-028",
+      "c4-061",
+      "c4-062"
+    ]
+  },
+  "pl_nhu_nguyet": {
+    "name": "Như Nguyệt",
+    "type": "Place",
+    "aliases": [],
+    "description": "Chiến trường quyết chiến chiến lược năm 1077",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-048"
+    ]
+  },
+  "pl_bo_chinh": {
+    "name": "Bố Chính",
+    "type": "Place",
+    "aliases": [],
+    "description": "Một trong ba châu Chiêm Thành dâng năm 1069",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-067",
+      "c4-068",
+      "c4-072",
+      "c4-074"
+    ]
+  },
+  "pl_dia_ly": {
+    "name": "Địa Lý",
+    "type": "Place",
+    "aliases": [],
+    "description": "Một trong ba châu Chiêm Thành dâng năm 1069",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-072",
+      "c4-073",
+      "c4-074"
+    ]
+  },
+  "pl_ma_linh": {
+    "name": "Ma Linh",
+    "type": "Place",
+    "aliases": [],
+    "description": "Một trong ba châu Chiêm Thành dâng năm 1069",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-072",
+      "c4-074"
+    ]
+  },
+  "pl_vi_long": {
+    "name": "Vị Long",
+    "type": "Place",
+    "aliases": [
+      "châu Vị Long"
+    ],
+    "description": "Châu miền núi (Chiêm Hóa, Tuyên Quang), đất họ Hà",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-020",
+      "c3-024",
+      "c4-028",
+      "c4-059",
+      "c4-060"
+    ]
+  },
+  "pl_long_thanh": {
+    "name": "Long Thành",
+    "type": "Place",
+    "aliases": [
+      "Phượng Thành"
+    ],
+    "description": "Vòng thành thứ hai của Thăng Long thời Lý",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-011",
+      "c4-012",
+      "c4-013"
+    ]
+  },
+  "pl_cam_thanh": {
+    "name": "Cấm Thành",
+    "type": "Place",
+    "aliases": [],
+    "description": "Vòng thành trong cùng, nơi ở của vua và hoàng tộc",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-012",
+      "c4-013",
+      "c4-047"
+    ]
+  },
+  "pl_bac_dich_truong": {
+    "name": "Bạc dịch trường",
+    "type": "Place",
+    "aliases": [],
+    "description": "Địa điểm trao đổi hằng ngày giữa Tống và Lý ở biên giới",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-065"
+    ]
+  },
+  "i_han_lam_vien": {
+    "name": "Hàn lâm viện",
+    "type": "Institution",
+    "aliases": [
+      "Viện Hàn lâm"
+    ],
+    "description": "Lập từ thời Lý (Lý Nhân Tông), soạn chế, cáo, chiếu chỉ của vua",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-017",
+      "c4-018",
+      "c4-039"
+    ]
+  },
+  "i_quoc_tu_giam": {
+    "name": "Quốc tử giám",
+    "type": "Institution",
+    "aliases": [
+      "Văn miếu Quốc tử giám"
+    ],
+    "description": "Cơ quan chuyên môn đầu tiên, lập năm 1076, trông coi giáo dục",
+    "chapters": [
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c3-026",
+      "c4-022",
+      "c4-031",
+      "c4-039"
+    ]
+  },
+  "i_khu_mat_vien": {
+    "name": "Khu mật viện",
+    "type": "Institution",
+    "aliases": [],
+    "description": "Lập từ thời Lý, bàn việc cơ mật, đứng đầu là Tả sứ và Hữu sứ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020"
+    ]
+  },
+  "i_thuong_thu_sanh": {
+    "name": "Thượng thư sảnh",
+    "type": "Institution",
+    "aliases": [],
+    "description": "Sảnh giúp việc bên cạnh vua",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-018",
+      "c4-044"
+    ]
+  },
+  "i_trung_thu_sanh": {
+    "name": "Trung thư sảnh",
+    "type": "Institution",
+    "aliases": [],
+    "description": "Sảnh giúp việc bên cạnh vua",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-018"
+    ]
+  },
+  "i_luc_bo": {
+    "name": "Sáu Bộ",
+    "type": "Institution",
+    "aliases": [
+      "sáu Bộ",
+      "sáu bộ",
+      "các Bộ"
+    ],
+    "description": "Hộ, Lễ, Lại, Binh, Hình, Công; thời Lý đã có đủ theo văn bia",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020",
+      "c4-021"
+    ]
+  },
+  "i_bo_ho": {
+    "name": "Bộ Hộ",
+    "type": "Institution",
+    "aliases": [
+      "Hộ bộ"
+    ],
+    "description": "Một trong sáu Bộ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020"
+    ]
+  },
+  "i_bo_le": {
+    "name": "Bộ Lễ",
+    "type": "Institution",
+    "aliases": [
+      "Lễ bộ"
+    ],
+    "description": "Một trong sáu Bộ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020"
+    ]
+  },
+  "i_bo_lai": {
+    "name": "Bộ Lại",
+    "type": "Institution",
+    "aliases": [
+      "Lại bộ"
+    ],
+    "description": "Một trong sáu Bộ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020",
+      "c4-021"
+    ]
+  },
+  "i_bo_binh": {
+    "name": "Bộ Binh",
+    "type": "Institution",
+    "aliases": [
+      "Binh bộ"
+    ],
+    "description": "Một trong sáu Bộ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-021",
+      "c4-051"
+    ]
+  },
+  "i_bo_hinh": {
+    "name": "Bộ Hình",
+    "type": "Institution",
+    "aliases": [
+      "Hình bộ"
+    ],
+    "description": "Một trong sáu Bộ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-021",
+      "c4-053",
+      "c4-055",
+      "c4-056",
+      "c4-057"
+    ]
+  },
+  "i_bo_cong": {
+    "name": "Bộ Công",
+    "type": "Institution",
+    "aliases": [
+      "Công bộ"
+    ],
+    "description": "Một trong sáu Bộ",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-021"
+    ]
+  },
+  "i_cam_quan": {
+    "name": "Cấm quân",
+    "type": "Institution",
+    "aliases": [
+      "cấm binh",
+      "quân cấm vệ"
+    ],
+    "description": "Quân trong, đóng ở kinh thành, bảo vệ vua; hưởng lương lộc triều đình",
+    "chapters": [
+      "c2",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-026",
+      "c4-046",
+      "c4-047",
+      "c4-048",
+      "c4-049",
+      "c4-050"
+    ]
+  },
+  "i_quan_dia_phuong": {
+    "name": "Quân ở các phủ, lộ, châu",
+    "type": "Institution",
+    "aliases": [
+      "lộ quân",
+      "sương quân",
+      "ngoại binh"
+    ],
+    "description": "Quân ngoài, chính binh và phiên binh, tự túc theo chế độ ngụ binh ư nông",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-003",
+      "c4-046",
+      "c4-049"
+    ]
+  },
+  "i_tang_quan": {
+    "name": "Tăng quan",
+    "type": "Institution",
+    "aliases": [
+      "Tăng thống",
+      "Tăng lục"
+    ],
+    "description": "Tổ chức cao tăng giúp vua quản lý tăng đồ, kế thừa Đinh - Tiền Lê",
+    "chapters": [
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c2-023",
+      "c2-024",
+      "c3-017",
+      "c3-042",
+      "c4-043"
+    ]
+  },
+  "o_te_tuong": {
+    "name": "Tể tướng",
+    "type": "Office",
+    "aliases": [],
+    "description": "Chức đứng đầu triều; thời Lý gồm Phụ quốc Thái úy, Thái phó Bình chương quân quốc trọng sự",
+    "chapters": [
+      "c1",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-009",
+      "c3-004",
+      "c4-019",
+      "c4-020",
+      "c4-024",
+      "c4-033"
+    ]
+  },
+  "o_a_tuong": {
+    "name": "Á tướng",
+    "type": "Office",
+    "aliases": [
+      "Phó tướng"
+    ],
+    "description": "Chức thứ hai sau Tể tướng: Tả, Hữu tham tri chính sự",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019",
+      "c4-020"
+    ]
+  },
+  "o_hanh_khien": {
+    "name": "Hành khiển",
+    "type": "Office",
+    "aliases": [],
+    "description": "Chức sau Tể tướng, dùng hoạn quan",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-019"
+    ]
+  },
+  "o_thuong_thu": {
+    "name": "Thượng thư",
+    "type": "Office",
+    "aliases": [],
+    "description": "Đứng đầu Bộ, bắt đầu đặt từ thời Lý",
+    "chapters": [
+      "c1",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-008",
+      "c1-009",
+      "c4-017",
+      "c4-018",
+      "c4-020",
+      "c4-021",
+      "c4-044"
+    ]
+  },
+  "o_thi_lang": {
+    "name": "Thị lang",
+    "type": "Office",
+    "aliases": [],
+    "description": "Chức dưới Thượng thư, đặt năm 1118",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-020",
+      "c4-021",
+      "c4-035",
+      "c4-044"
+    ]
+  },
+  "o_tri_chau": {
+    "name": "Tri châu",
+    "type": "Office",
+    "aliases": [],
+    "description": "Đứng đầu cấp châu",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-025",
+      "c4-027",
+      "c4-028",
+      "c4-037",
+      "c4-044"
+    ]
+  },
+  "o_huyen_lenh": {
+    "name": "Huyện lệnh",
+    "type": "Office",
+    "aliases": [],
+    "description": "Đứng đầu cấp huyện",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-024",
+      "c4-025",
+      "c4-029"
+    ]
+  },
+  "o_quan_giap": {
+    "name": "Quản giáp",
+    "type": "Office",
+    "aliases": [],
+    "description": "Quan cai quản đơn vị giáp, kiêm thu thuế",
+    "chapters": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "mentioned_in": [
+      "c1-013",
+      "c1-018",
+      "c2-025",
+      "c3-023",
+      "c3-032",
+      "c3-033",
+      "c3-035",
+      "c4-027",
+      "c4-029",
+      "c4-035",
+      "c4-050",
+      "c4-051",
+      "c4-056"
+    ]
+  },
+  "l_hinh_thu": {
+    "name": "Hình thư",
+    "type": "Law",
+    "aliases": [],
+    "description": "Bộ luật thành văn đầu tiên (1042), 3 quyển, nay thất truyền",
+    "chapters": [
+      "c4"
+    ],
+    "mentioned_in": [
+      "c4-053",
+      "c4-054",
+      "c4-055",
+      "c4-056",
+      "c4-057"
+    ]
+  }
+}
