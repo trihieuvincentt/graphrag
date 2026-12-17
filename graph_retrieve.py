@@ -4,6 +4,7 @@
 """
 import os, re, sys
 import requests
+import time
 from qdrant_client import QdrantClient, models
 from fastembed import SparseTextEmbedding
 from graph_common import DIM, embed, get_driver, read_jsonl, strip_accents
@@ -90,14 +91,25 @@ def _rerank(question, candidates, top_n):
     if not candidates:
         return []
     api_key = os.environ["JINA_API_KEY"]
-    response = requests.post(
-        "https://api.jina.ai/v1/rerank",
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        json={"model": "jina-reranker-v3.5", "query": question,
-              "documents": [c["text"] for c in candidates], "top_n": min(top_n, len(candidates))},
-        timeout=60,
-    )
-    response.raise_for_status()
+    last_error = None
+    for attempt in range(3):
+        try:
+            response = requests.post(
+                "https://api.jina.ai/v1/rerank",
+                headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+                json={"model": "jina-reranker-v3.5", "query": question,
+                      "documents": [c["text"] for c in candidates], "top_n": min(top_n, len(candidates))},
+                timeout=60,
+            )
+            response.raise_for_status()
+            break
+        except requests.HTTPError as exc:
+            last_error = exc
+            if response.status_code != 429 or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+    else:
+        raise last_error
     results = response.json()["results"]
     reranked = []
     for result in results:
@@ -118,10 +130,11 @@ def retrieve(question, k=5, candidate_k=30, max_graph_chunks=4, max_facts=30, wi
             facts = s.run("""
               MATCH (a:Entity)-[r]->(b:Entity)
               WHERE r.relation_id IS NOT NULL AND (a.entity_id IN $ids OR b.entity_id IN $ids)
-              RETURN a.name AS src, type(r) AS rel, b.name AS tgt, r.year AS year, r.year_to AS year_to,
+              WITH a, r, b, type(r) AS relation_type
+              RETURN a.name AS src, relation_type AS rel, b.name AS tgt, r.year AS year, r.year_to AS year_to,
                      r.office AS office, r.role AS role, r.note AS note, r.outcome AS outcome,
                      r.evidence_chunk_ids AS ev, r.relation_id AS rid
-              ORDER BY CASE WHEN type(r) IN ['CONTRIBUTED_TO','LED_TO','MANIFESTED_IN','ENABLED'] THEN 0 ELSE 1 END,
+              ORDER BY CASE WHEN relation_type IN ['CONTRIBUTED_TO','LED_TO','MANIFESTED_IN','ENABLED'] THEN 0 ELSE 1 END,
                        coalesce(r.year, 9999), r.relation_id
               LIMIT $lim""", ids=ent_ids, lim=max_facts).data()
         graph_ids = list({cid for f in facts for cid in (f["ev"] or [])} - set(selected_ids))
@@ -173,7 +186,7 @@ def build_prompt(question, res):
     return PROMPT.format(facts=facts, context=context, question=question)
 
 
-def generate_answer(question, res=None, model=None):
+def generate_answer(question, res=None, model=None, return_usage=False):
     """Generate a grounded Vietnamese answer from retrieved chunks and graph facts."""
     from google import genai
 
@@ -184,7 +197,18 @@ def generate_answer(question, res=None, model=None):
         model=model or os.getenv("GEMINI_GENERATION_MODEL", "gemini-2.5-flash"),
         contents=build_prompt(question, res),
     )
-    return response.text or "Không tạo được câu trả lời từ ngữ cảnh hiện có."
+    answer = response.text or "Không tạo được câu trả lời từ ngữ cảnh hiện có."
+    if not return_usage:
+        return answer
+    usage = getattr(response, "usage_metadata", None)
+    return {
+        "answer": answer,
+        "usage": {
+            "input_tokens": getattr(usage, "prompt_token_count", None),
+            "output_tokens": getattr(usage, "candidates_token_count", None),
+        },
+        "model": model or os.getenv("GEMINI_GENERATION_MODEL", "gemini-2.5-flash"),
+    }
 
 
 if __name__ == "__main__":

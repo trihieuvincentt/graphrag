@@ -23,6 +23,7 @@ app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")
 class ChatRequest(BaseModel):
     message: str = Field(min_length=1)
     mode: Literal["auto", "search"] = "auto"
+    strategy: Literal["A", "B", "C", "D", "E", "F"] = "C"
 
     @field_validator("message")
     @classmethod
@@ -33,10 +34,15 @@ class ChatRequest(BaseModel):
         return value
 
 
-def generate_rag_answer(message: str, mode: str = "auto") -> dict[str, Any]:
-    from graph_retrieve import fact_line, generate_answer, retrieve
+def generate_rag_answer(
+    message: str,
+    mode: str = "auto",
+    strategy: Literal["A", "B", "C", "D", "E", "F"] = "C",
+) -> dict[str, Any]:
+    from graph_retrieve import fact_line, generate_answer
+    from retrieval import retrieve
 
-    result = retrieve(message)
+    result = retrieve(message, strategy=strategy)
     if mode == "search":
         sections = []
         if result["facts"]:
@@ -115,7 +121,12 @@ async def rag_health() -> dict[str, str]:
 @app.post("/api/chat")
 async def chat(request: ChatRequest) -> dict[str, Any]:
     try:
-        return await asyncio.to_thread(generate_rag_answer, request.message, request.mode)
+        return await asyncio.to_thread(
+            generate_rag_answer,
+            request.message,
+            request.mode,
+            request.strategy,
+        )
     except Exception as exc:
         logger.exception("RAG request failed")
         raise HTTPException(

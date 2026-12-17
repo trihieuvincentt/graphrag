@@ -73,6 +73,18 @@
             </select>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
           </div>
+          <div class="model-picker">
+            <label class="visually-hidden" for="retrieval-strategy">Retrieval strategy</label>
+            <select id="retrieval-strategy" aria-label="Choose retrieval strategy">
+              <option value="A">A - Dense</option>
+              <option value="B">B - Hybrid</option>
+              <option value="C" selected>C - Hybrid + Graph</option>
+              <option value="D">D - Dense + Reranker</option>
+              <option value="E">E - Hybrid no Reranker</option>
+              <option value="F">F - Hybrid + Reranker + Graph</option>
+            </select>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </div>
         </div>
         <div class="topbar-status" id="topbar-status">Trợ lý lịch sử Việt Nam</div>
       </header>

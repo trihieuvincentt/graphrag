@@ -2,6 +2,7 @@ from fastapi.testclient import TestClient
 
 import app as app_module
 import graph_retrieve
+import retrieval
 
 
 client = TestClient(app_module.app)
@@ -17,9 +18,10 @@ def test_root_serves_web_ui_and_assets():
 
 
 def test_chat_passes_message_and_mode_to_rag(monkeypatch):
-    def fake_rag(message, mode):
+    def fake_rag(message, mode, strategy):
         assert message == "Nhà Đường suy yếu vì sao?"
         assert mode == "search"
+        assert strategy == "C"
         return {
             "reply": "Đoạn nguồn [c1].",
             "sources": [{"id": "c1", "breadcrumb": "Lịch sử Trung Quốc", "score": 0.9}],
@@ -60,7 +62,7 @@ def test_search_mode_returns_retrieved_material_without_generation(monkeypatch):
         "chunks": [{"id": "c1", "breadcrumb": "Chương 1", "text": "Đoạn nguồn", "score": 0.8}],
         "matched_entities": ["entity-1"],
     }
-    monkeypatch.setattr(graph_retrieve, "retrieve", lambda message: retrieved)
+    monkeypatch.setattr(retrieval, "retrieve", lambda message, strategy="C": retrieved)
     monkeypatch.setattr(graph_retrieve, "fact_line", lambda fact: "Quan hệ có dẫn chứng [c1].")
     monkeypatch.setattr(
         graph_retrieve,

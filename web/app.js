@@ -63,11 +63,12 @@
       return {
         theme: saved.theme === "dark" ? "dark" : "light",
         mode: saved.mode === "search" ? "search" : "auto",
+        strategy: ["A", "B", "C", "D", "E", "F"].includes(saved.strategy) ? saved.strategy : "C",
         collapsed: saved.collapsed === true,
       };
     } catch (error) {
       console.warn("Could not restore saved preferences.", error);
-      return { theme: "light", mode: "auto", collapsed: false };
+      return { theme: "light", mode: "auto", strategy: "C", collapsed: false };
     }
   }
 
@@ -286,6 +287,7 @@
     renderHistory();
     renderConversation();
     $("#response-mode").value = settings.mode;
+    $("#retrieval-strategy").value = settings.strategy;
     resizeInput();
   }
 
@@ -333,7 +335,7 @@
       const response = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: query, mode: settings.mode }),
+        body: JSON.stringify({ message: query, mode: settings.mode, strategy: settings.strategy }),
         signal: request.controller.signal,
       });
       const data = await readJson(response);
@@ -521,6 +523,12 @@
   });
   $("#response-mode").addEventListener("change", (event) => {
     settings.mode = event.target.value === "search" ? "search" : "auto";
+    saveSettings();
+  });
+  $("#retrieval-strategy").addEventListener("change", (event) => {
+    settings.strategy = ["A", "B", "C", "D", "E", "F"].includes(event.target.value)
+      ? event.target.value
+      : "C";
     saveSettings();
   });
 

@@ -12,6 +12,7 @@ def test_ui_uses_project_chat_api_and_rag_modes():
     assert "message: query, mode: settings.mode" in js
     assert 'option value="auto"' in html
     assert 'option value="search"' in html
+    assert 'id="retrieval-strategy"' in html
     assert "data.reply" in js
     assert "data.sources" in js
 
